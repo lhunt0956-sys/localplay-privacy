@@ -1,15 +1,15 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2026-11-30T15:30:45.101315+08:00",
+  "generated_at": "2026-12-01T23:24:06.395629+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 16,
+  "count": 18,
   "items": [
     {
       "title": "人类/克劳德：公告",
       "link": "https://www.anthropic.com/news/announcements",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-11-30T07:31:02+00:00",
+      "published": "2026-12-01T15:24:25+00:00",
       "summary": "公告 - 2026 年 11 月 20 日 Anthropic 宣布完成首次公开发行，包括充分行使承销商购买额外股份的选择权，并完成同时私募配售 今天，中国人民银行 Anthropic 宣布完成首次公开发行，发行总计 1,127,000,000 股 A 类普通股，公开发行价格为 83 美元。",
       "score": 60,
       "original_title": "Anthropic / Claude：Announcements",
@@ -18,17 +18,17 @@
       "uid": "1c262b0ddbb0"
     },
     {
-      "title": "GPT-6 模型展示了内在的蛋白质设计能力",
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "title": "Netomi 为企业解锁代理网络",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
-      "published": "2026-11-24T13:00:00+00:00",
-      "summary": "GPT-6 模型展示了内在的蛋白质设计能力 - 我们的 GPT-6 模型系列可以仅使用推理和代码来设计新的蛋白质形状及其化学构建模块的序列，而无需调用专门的生物学模型来生成这些设计。 - 内部研究模型在许多蛋白质设计任务上匹配或优于专门模型。",
-      "score": 50,
-      "original_title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "published": "2026-11-30T08:00:00+00:00",
+      "summary": "Netomi 为企业解锁代理网络 Netomi 的 Agentic 数字体验工作室使用 OpenAI 的前沿智能，在每个客户探索时塑造品牌的数字世界。 对于全球企业来说，为数百万客户提供服务需要分工。 营销、商业和服务各自属于这种关系的一部分，并根据各自的目标来衡量成功。",
+      "score": 60,
+      "original_title": "Netomi unlocks the agentic web for the enterprise",
       "translated": true,
       "priority": 0,
-      "uid": "89819dcb83a9"
+      "uid": "b30110a8f77b"
     },
     {
       "title": "从光谱到结构：利用 Google Antigravity 的质谱技能识别分子",
@@ -44,11 +44,24 @@
       "uid": "a1ac49db0458"
     },
     {
-      "title": "人类/克劳德：投资公益",
+      "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
+      "link": "https://www.ithome.com/1/035/371.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-01T14:56:22+00:00",
+      "summary": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。同样，Megaspeed 也已否认存在向中国转运芯片的行为。在这份长达 5 页的声明中，黄仁勋还回顾了自己的成长经历、英伟达的发展历程，并阐述了美国人工智能产业竞争和芯片出口管制政策方面的立场。在谈及个人生活时，黄仁勋公开承认自己曾对妻子不忠，并向妻子、子女和家人道歉。",
+      "score": 105,
+      "original_title": "",
+      "translated": false,
+      "priority": 65,
+      "uid": "d79d20c6a1e6"
+    },
+    {
+      "title": "Anthropic / 克劳德：投资公益",
       "link": "https://www.anthropic.com/news/public-benefit-fund",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-11-30T07:31:02+00:00",
+      "published": "2026-12-01T15:24:25+00:00",
       "summary": "今天，我们将 Anthropic 的部分股份捐赠给 Anthropic 公共福利基金，这是一个新的全资实体，其结构会随着公司的发展而增加股份。 经股东批准，今天将承诺认购 5% 的 Anthropic 股份，公司价值每增加 50%，董事会可酌情增持 2%。",
       "score": 60,
       "original_title": "Anthropic / Claude：Investing in the public benefit",
@@ -57,108 +70,134 @@
       "uid": "c34aebdbb449"
     },
     {
-      "title": "与 Astra 一起寻找遥远的行星",
-      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "title": "人们必须保持对未来的控制",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
-      "published": "2026-11-24T11:00:00+00:00",
-      "summary": "使用 Astra 寻找遥远的行星 两名业余天文学家使用 Codex 和 Astra 在公共望远镜数据中寻找行星的迹象。 现在，他们为专业天文学家提供了一些可以更仔细观察的地方。 自 1992 年宣布第一批行星(opens in a new window)以来，天文学家已确认太阳系外存在 6,400 多颗行星(opens in a new window)。",
-      "score": 50,
-      "original_title": "Searching for distant planets with Astra",
+      "published": "2026-11-30T00:00:00+00:00",
+      "summary": "人们必须保持对未来的控制我们的核心信念是人工智能应该最大限度地赋予人类权力，并确保人们保持对未来的控制。 这既是继续构建人工智能的原因，也是对超级智能与人类的关系进行限制的原因。",
+      "score": 60,
+      "original_title": "People must remain in control of the future",
       "translated": true,
       "priority": 0,
-      "uid": "0f933ea24efb"
+      "uid": "80dbfa877102"
     },
     {
-      "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
-      "link": "https://www.solidot.org/story?sid=86019",
-      "source": "Solidot·通信",
+      "title": "小米多款产品调价：REDMI Turbo 5 标准版累计已从 1999 元涨至 3299 元起",
+      "link": "https://www.ithome.com/1/035/346.htm",
+      "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-11-28T15:03:53+00:00",
-      "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几乎不可能在合理的时间内解决。如果一种算法能在多项式时间内解决这些问题，情况将会彻底改变，互联网所依赖的安全基础可能随之动摇。最坏的情况将是 P = NP 被证明。",
-      "score": 35,
+      "published": "2026-12-01T14:21:36+00:00",
+      "summary": "IT之家 12 月 1 日消息，经用户反馈，小米 REDMI Turbo 5 系列今日开启新一轮价格调整。其中 Turbo 5 标准版： 12GB+256GB 版本由首发价 1999 元升至 3299 元， 16GB+256GB 由 2299 元升至 3599 元， 12GB+512GB 由 2299 元升至 3799 元， 16GB+512GB 由 2599 元升至 4099 元。相比 2026 年 1 月发布时的定价，四个版本累计上涨 1300 元至 1500 元。京东 小米（MI）小米 REDMI Turbo 5 天玑 8500-Ultra 1.5K 阳光屏 6.59\" 黄金尺寸 12+256 祥云白 3299 元 直达链接 REDMI Turbo 5 Max 现价为： 12GB+256GB 版本由首发价 2199 元升至 3599 元， 16GB+256GB 由 2499 元升至 3899 元， 12GB+512GB 由 2499 元升至 4099 元， 16GB+512GB 由 2799 元升至 4399 元。",
+      "score": 50,
       "original_title": "",
       "translated": false,
-      "priority": 0,
-      "uid": "7618dca7b620"
+      "priority": 25,
+      "uid": "b0fb391a26ed"
     },
     {
-      "title": "交通运输部：明年邮轮无目的地海上游有望实现常态化运营",
-      "link": "https://www.ithome.com/1/034/422.htm",
+      "title": "联想来酷推出 FlowClip 耳夹式蓝牙耳机，499 元",
+      "link": "https://www.ithome.com/1/035/330.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-01T13:25:13+00:00",
+      "summary": "IT之家 12 月 1 日消息，联想来酷现已推出 FlowClip 耳夹式蓝牙耳机。新品采用 12mm 双磁钛动圈，支持 AI 同传翻译，提供曜石黑 / 星沐金两种配色， 售价 499 元 。 据介绍，这款耳机搭载恒玄旗舰芯片，配备 12mm 双磁钛动圈，号称“三频均衡”，支持双麦克风 +VPU 骨传导拾音降噪。 同时，该耳机采用 0.5mm 钛丝 C 桥，单耳重量仅 5.5g，支持亚秒级 AI 同声传译，支持 100+ 语言边说边译。采用蓝牙 6.0 连接，续航可达 45 小时。 IT之家附该产品详细参数如下： 目前该产品已在京东开启预约，售价 499 元。 京东 来酷（Lecoo）FlowClip 耳夹式蓝牙耳机 499 元 直达链接",
+      "score": 50,
+      "original_title": "",
+      "translated": false,
+      "priority": 25,
+      "uid": "fb59b46f98a1"
+    },
+    {
+      "title": "石油市场对霍尔木兹海峡军事升级再度升级不以为然",
+      "link": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Shrug-Off-Renewed-Military-Escalation-in-the-Strait-of-Hormuz.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-01T15:00:00+00:00",
+      "summary": "近日来，霍尔木兹海峡地区发生更多针锋相对的爆炸和军事行动。 PVM Oil Associates 分析师约翰·埃文斯 (John Evans) 简要解释了为什么原油价格尚未上涨，尽管油轮起火现在在这些水域每天都会发生。 地区媒体援引他的话说：“目前，我们仍然希望布伦特原油价格保持在每桶 87 美元至 97 美元之间。”",
+      "score": 15,
+      "original_title": "Oil Markets Shrug Off Renewed Military Escalation in the Strait of Hormuz",
+      "translated": true,
+      "priority": 0,
+      "uid": "c17b5e47a0a4"
+    },
+    {
+      "title": "伊朗通过新项目增加天然气供应",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Boosts-Gas-Supply-with-New-Projects.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-01T14:30:00+00:00",
+      "summary": "伊朗媒体报道，由于最近启动了 10 个战略石油和天然气项目，伊朗正在增加天然气供应，柴油价格和利润率……特朗普对泽伦斯基的意愿表示欢迎。 这十个石油和天然气项目估计价值 3.5 亿美元，总计为该国每天增加 3200 万立方米的天然气产能。",
+      "score": 15,
+      "original_title": "Iran Boosts Gas Supply with New Projects",
+      "translated": true,
+      "priority": 0,
+      "uid": "6481a6afffdc"
+    },
+    {
+      "title": "安克推出 160W 六合一胶囊桌面充电站：4C + 2A、屏幕提供时钟功能，559 元",
+      "link": "https://www.ithome.com/1/035/347.htm",
       "source": "IT之家·出行",
       "category": "健康生活",
-      "published": "2026-11-30T06:34:54+00:00",
-      "summary": "IT之家 11 月 30 日消息，在今天（30 日）的交通运输部举行 11 月例行新闻发布会上，交通运输部新闻发言人田华介绍了 1—10 月交通运输经济运行情况，并回答记者提问。 发布会上，交通运输部相关负责人介绍，今年以来，多地先后落地邮轮无目的地海上游试点。从试点结果来看，旅客对邮轮产品和服务评价良好。 明年邮轮无目的地海上游有望实现常态化运营 。 IT之家从新闻发布会文字实录获悉，近日，我国第二艘国产大型豪华邮轮“爱达 · 花城号”交付投用， 明年 2 月将在广州开展无目的地海上游试点航次 ，这也是广州的第一个无目的地海上游试点航次。预计明年，邮轮无目的地海上游将基本实现常态化运营。下一步，交通运输部将继续研究争取更加便利和开放的政策，持续研究 丰富邮轮航线和产品 的有力举措，推动我国邮轮运输市场健康有序发展，促进邮轮消费。 本月 22 日，第二艘国产大型邮轮“爱达 · 花城号”开启 6 天 5 晚的商业首航，从广州南沙国际邮轮母港驶向中国香港与越南顺化。 相关阅读： 《 6 天 5 晚，第二艘国产大型邮轮爱达 · 花城号今日商业首航 》",
-      "score": 30,
-      "original_title": "",
-      "translated": false,
-      "priority": 15,
-      "uid": "54d0ad0e188b"
-    },
-    {
-      "title": "曝韩国考虑延长互联网日志保存期限至 1 年，旨在打击 AI 作弊行为",
-      "link": "https://www.ithome.com/1/034/432.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-11-30T06:57:30+00:00",
-      "summary": "IT之家 11 月 30 日消息，据韩媒 Etnews 今天报道，韩国政府正在研究修法，意图将互联网日志记录的保存期限由 3 个月延长至 1 年，希望通过此举查处更多 AI 作弊行为。据政府部门及通信行业消息，韩国科学技术情报通信部正在研究修订《通信秘密保护法实施令》，以制定防范利用 AI 进行高考作弊的措施。据悉，此次讨论的核心是延长该法案 41 条规定的通信事实确认资料保存期限。在利用 AI 请求解答试题的过程中，系统会留下互联网日志记录。政府希望将这类记录的保存期限，从目前的 3 个月延长至 1 年。韩国政府已经和韩国三大电信运营商负责人讨论了目前的记录保存情况，以及修法可能带来的影响。调查机构可以出于刑事调查目的，取得法院签发的令状，要求通信运营商提供通话记录、短信、互联网日志记录、互联网接入位置等通信事实确认资料。",
-      "score": 30,
+      "published": "2026-12-01T14:23:14+00:00",
+      "summary": "IT之家 12 月 1 日消息，安克现已在京东上架一款 Anker 胶囊桌面充电站，该产品是一款总输出为 160W 的六合一桌面供电设备，定价为 559 元。 京东 ANKER 安克 160W 胶囊桌面充电站 559 元 直达链接 该产品采用圆润胶囊造型，提供黑、白两种配色，表面触感细腻。产品含底座尺寸为 128×102.46×54.26mm，净重 653g。正面配备 2 英寸仰角设计彩屏，可实时显示各口功率，同时提供时钟样式、自定义屏保、日程提醒与每日首次唤醒随机动画功能。 该机侧面配备一根 0.7 米 100W USB-C 线缆及一根 1 米 100W USB-C 线缆，背面提供 1 个 USB-C 100W、1 个 USB-C 15W、2 个 USB-A 12W 接口。 官方强调，用户可通过配套应用设定昼夜自适应护机时段，夜间切换为低功率模式以延缓电池健康衰减，联动手机后还可在适配的 iPhone 灵动岛上双端查看状态。 IT之家附产品参数：",
+      "score": 15,
       "original_title": "",
       "translated": false,
       "priority": 0,
-      "uid": "ffeb99e1ccf4"
+      "uid": "a8ed8ea8bb1a"
     },
     {
-      "title": "消息称华为 Pura X View 阔直板手机出货量突破 150 万台",
-      "link": "https://www.ithome.com/1/034/431.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-11-30T06:54:20+00:00",
-      "summary": "IT之家 11 月 30 日消息，据界面新闻消息，截止 11 月 29 日，华为 Pura X View 阔直板手机 出货量突破 150 万台 。 博主 @数码闲聊站 曾在 10 月透露， 该机为今年势头最猛的国产旗舰 ，实销均价 7000 元左右，其中约 30％用户来自苹果用户。 据IT之家此前报道， 华为 Pura X View 于 9 月 9 日开启首销 ，搭载麒麟 9030S 处理器，售价 5999 元起。 12GB + 256GB：5999 元 12GB + 512GB：6999 元 12GB + 1TB：8499 元 华为 Pura X View 阔直板手机搭载了一块 6.39 英寸 2232 × 1320 分辨率屏幕（比例 16:9.5），四等边黑边宽度均为 1.05mm，屏占比达 96.1%。屏幕支持 120Hz 刷新率、2160Hz 高频 PWM 调光及 6500nits 局部峰值亮度，覆盖昆仑玻璃。",
-      "score": 20,
+      "title": "英伟达发布 Game Ready 621.47 驱动：支持《流放之路 2》，修复《仁王 3》色彩异常",
+      "link": "https://www.ithome.com/1/035/328.htm",
+      "source": "IT之家·出行",
+      "category": "健康生活",
+      "published": "2026-12-01T13:18:45+00:00",
+      "summary": "IT之家 12 月 1 日消息，NVIDIA（英伟达）今日发布 GeForce & RTX Spark Game Ready 621.47 版显卡驱动。官方表示，该驱动为近期多款支持 DLSS 与 RTX 技术的新游戏提供优化，旨在提供更佳的游戏体验。新游戏支持与性能优化 针对《 流放之路 2 》《雷曼：传奇再叙》《神力科莎 EVO》等近期新作或更新提供 Game Ready 优化，相关作品支持 DLSS 与 RTX 技术。问题修复 游戏修复：《仁王 3》在升级至 620 版本驱动后，游玩过程中可能出现颜色显示不正确的问题 [Bug 编号 7100570]。通用修复：部分笔记本在仅使用 NVIDIA GPU 输出显示模式下，显示屏可能无法从睡眠状态唤醒（即“独显直连睡死”）[Bug 编号 6913523]。",
+      "score": 15,
       "original_title": "",
       "translated": false,
       "priority": 0,
-      "uid": "ec397ae5792a"
+      "uid": "88baa49d1fa7"
     },
     {
-      "title": "伊拉克要求提高石油产量配额，OPEC+陷入僵局",
-      "link": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-11-30T06:35:00+00:00",
-      "summary": "OPEC+周日决定维持明年第一季度石油产量目标不变，但未能根据审查后的各成员国产能就进一步目标达成一致。 今年早些时候启动的审查旨在提高生产目标的准确性，但伊拉克要求上调其配额，反映出其更大的生产能力，从而成为主要的干扰者。",
+      "title": "Netflix 聘请经验丰富的 WBD 高管打造新电影品牌",
+      "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "source": "CNBC",
+      "category": "A股与宏观",
+      "published": "2026-11-30T20:58:36+00:00",
+      "summary": "华纳兄弟探索频道与 Skydance 合并后，帕姆·阿布迪和迈克·德·卢卡离开华纳兄弟探索频道近两个月后，现已加盟 Netflix。 制片二人组将在这家流媒体巨头组建一个新的电影厂牌，向该公司新任首席内容官彼得·赖斯汇报。 赖斯在 CNBC 获得的一份内部备忘录中写道，两人每年将制作五部电影，涵盖“各种类型、规模和预算”。",
       "score": 15,
-      "original_title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
+      "original_title": "Netflix taps seasoned WBD execs for new film label",
       "translated": true,
       "priority": 0,
-      "uid": "8aff4e66439d"
+      "uid": "7b45a981ba23"
     },
     {
-      "title": "尽管中东紧张局势升级，油价仍将出现月度下跌",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-11-30T06:30:00+00:00",
-      "summary": "活跃的总人数……特朗普保留了广泛的外交政策，并且……尽管由于供应过剩的预测而导致长期下跌，但近期出现反弹，但原油价格预计将出现月度下跌。 截至撰写本文时，布伦特原油交易价格为 96 美元。 每桶 31 美元，西德克萨斯中质原油价格为 84 美元。 每桶 14 个。 两者均高于 11 月初触及的低点，但显着低于 10 月的峰值...",
+      "title": "代理如何重塑软件工程",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI Blog",
+      "category": "AI与科技",
+      "published": "2026-11-30T17:00:00+00:00",
+      "summary": "代理如何重塑软件工程 Varun Mohan 花了数年时间为开发人员构建工具，现在领导 Google DeepMind 的 Google Antigravity。 在过去的几周里，他的团队在反重力中推出了 Gemini 4 Neon、Hydrogen 和 Carbon，以及新的代理功能，包括 Orchestrator、/swarm 和 Remote Agents。",
       "score": 15,
-      "original_title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
+      "original_title": "How agents are reshaping software engineering",
       "translated": true,
       "priority": 0,
-      "uid": "83539f174ba6"
+      "uid": "7debae7dd58e"
     },
     {
-      "title": "阿塞拜疆的石油衰退正在改变欧洲最喜欢的石油桶",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-11-30T00:00:00+00:00",
-      "summary": "11 月份，从 Ceyhan 运往欧洲的阿塞拜疆 BTC 装载量预计将达到 16 个月以来的最高水平，约为 48 万桶/日，其中意大利预计将装载约 35 万桶/日，占总量的近四分之三。 此次上涨是在该等级 10 月份表现强劲之后出现的，当时其相对即期布伦特原油的溢价在月中创下了约 20 美元/桶的纪录。",
+      "title": "我们正在推出针对搜索服务历史记录的新模型培训控制。",
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI Blog",
+      "category": "AI与科技",
+      "published": "2026-11-30T15:00:00+00:00",
+      "summary": "我们正在推出针对搜索服务历史记录的新模型培训控制。 我们推出了一项新设置，让您可以更精细地控制数据。 通过此更新，您可以保留搜索服务历史记录，并选择不再将搜索服务（包括 Google 搜索、地图和购物）中的活动用于训练生成式 AI 模型。",
       "score": 15,
-      "original_title": "Azerbaijan’s Oil Decline Is Changing Europe’s Favourite Barrel",
+      "original_title": "We're rolling out a new model training control for Search Services History.",
       "translated": true,
       "priority": 0,
-      "uid": "6972b5c276c7"
+      "uid": "05f7c58661a6"
     },
     {
       "title": "Netflix 的游戏策略日趋成熟。 它会得到回报吗？",
@@ -166,25 +205,12 @@
       "source": "CNBC",
       "category": "A股与宏观",
       "published": "2026-11-29T13:00:01+00:00",
-      "summary": "在 2019 年 1 月的一封股东信中，Netflix 写道：“我们与《堡垒之夜》的竞争和输给《堡垒之夜》的次数比 HBO 还要多。”其含义很明确：视频游戏夺走了 Netflix 希望赢得的用户时间份额。 根据尼尔森的数据，到 2026 年，美国人每天在电视上玩视频游戏的时间累计超过 20 亿分钟。 Take-Two 期待已久的侠盗猎车手 VI 已于 11 月 12 日发布。",
+      "summary": "在 2019 年 1 月的一封股东信中，Netflix 写道：“我们与《堡垒之夜》的竞争和输给《堡垒之夜》的次数比 HBO 还要多。”其含义很明确：视频游戏夺走了 Netflix 希望赢得的用户时间份额。 根据尼尔森的数据，到 2026 年，美国人每天在电视上玩视频游戏的时间累计超过 20 亿分钟。 Take-Two 期待已久的 Grand Theft Auto VI 已于 11 月 12 日发布。",
       "score": 15,
       "original_title": "Netflix's gaming strategy is maturing. Will it pay off?",
       "translated": true,
       "priority": 0,
       "uid": "3ce84ec41880"
-    },
-    {
-      "title": "通货膨胀促使购物者追求价值。 这对黑色星期五来说是个好兆头",
-      "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "source": "CNBC",
-      "category": "A股与宏观",
-      "published": "2026-11-27T22:00:57+00:00",
-      "summary": "经济逆风使消费者更加谨慎，但零售商的新数据和报告描绘了黑色星期五及以后假日消费强劲的景象。 宏观经济环境挤压了钱包。 高通胀、波动的汽油价格和劳动力的不确定性削弱了消费者信心，导致支出缩减。",
-      "score": 15,
-      "original_title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "translated": true,
-      "priority": 0,
-      "uid": "cdeef66e829e"
     },
     {
       "title": "双子座如何为金州勇士队的组织和球迷改变比赛。",
@@ -200,48 +226,48 @@
       "uid": "788c863ee8f8"
     },
     {
-      "title": "更适合您的 Google 搜索",
-      "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "source": "Google AI Blog",
-      "category": "AI与科技",
-      "published": "2026-11-23T17:00:00+00:00",
-      "summary": "更适合您的 Google 搜索最有用的搜索体验将世界上丰富的信息与与您独特相关的见解结合在一起。 如今，搜索变得更加定制化，能够将更多应用程序连接到个人智能 - 我们正在引入更多与个人相关的响应，因此您可以更轻松地找到您需要的内容。",
-      "score": 15,
-      "original_title": "A more tailored Google Search that’s uniquely yours",
+      "title": "由于现货液化天然气套利有利于欧洲而非亚洲，TTF 跌至 91 美元",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/TTF-Falls-to-91-as-Spot-LNG-Arbitrage-Favors-Europe-Over-Asia.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-01T13:30:00+00:00",
+      "summary": "挪威电网运营商 Statnett 暂停... EasyJet 首席执行官肯顿·贾维斯 (Kenton Jarvis)... 周二凌晨，欧洲基准天然气价格在阿姆斯特丹下跌 2%，因为现货液化天然气供应套利继续坚定地指向欧洲而不是亚洲，这增强了交易商的信心，即欧洲目前正在吸引大部分非霍尔木兹现货供应。 荷兰产权转让机构 (TTF) 的前月价格是欧洲的基准...",
+      "score": 10,
+      "original_title": "TTF Falls to $91 as Spot LNG Arbitrage Favors Europe Over Asia",
       "translated": true,
       "priority": 0,
-      "uid": "ff8ef139e78f"
+      "uid": "e0cca594044e"
     }
   ],
   "market": {
     "indices": [
       {
         "name": "上证指数",
-        "price": 3674.4922,
-        "change": 68.0054,
-        "pct": 1.89,
-        "amount_yi": 10948.2
+        "price": 3653.2225,
+        "change": -21.2697,
+        "pct": -0.58,
+        "amount_yi": 8872.96
       },
       {
         "name": "深证成指",
-        "price": 11153.74,
-        "change": 339.718,
-        "pct": 3.14,
-        "amount_yi": 12289.24
+        "price": 11001.46,
+        "change": -152.277,
+        "pct": -1.37,
+        "amount_yi": 10122.68
       },
       {
         "name": "创业板指",
-        "price": 2542.18,
-        "change": 98.217,
-        "pct": 4.02,
-        "amount_yi": 2996.49
+        "price": 2469.09,
+        "change": -73.09,
+        "pct": -2.88,
+        "amount_yi": 2179.83
       },
       {
         "name": "沪深300",
-        "price": 4114.3166,
-        "change": 51.2526,
-        "pct": 1.26,
-        "amount_yi": 7031.19
+        "price": 4082.2679,
+        "change": -32.0487,
+        "pct": -0.78,
+        "amount_yi": 5076.22
       }
     ],
     "holdings": [
@@ -250,11 +276,11 @@
         "symbol": "601088",
         "shares": 100,
         "cost": 31.7264,
-        "price": 50.35,
-        "market_value": 5035.0,
-        "pnl": 1862.36,
-        "pnl_pct": 58.7,
-        "weight_hint": "44.0%",
+        "price": 49.97,
+        "market_value": 4997.0,
+        "pnl": 1824.36,
+        "pnl_pct": 57.5,
+        "weight_hint": "43.7%",
         "note": "",
         "available": true
       },
@@ -263,11 +289,11 @@
         "symbol": "600900",
         "shares": 100,
         "cost": 26.9641,
-        "price": 31.03,
-        "market_value": 3103.0,
-        "pnl": 406.59,
-        "pnl_pct": 15.08,
-        "weight_hint": "27.1%",
+        "price": 31.26,
+        "market_value": 3126.0,
+        "pnl": 429.59,
+        "pnl_pct": 15.93,
+        "weight_hint": "27.3%",
         "note": "",
         "available": true
       },
@@ -276,11 +302,11 @@
         "symbol": "601398",
         "shares": 300,
         "cost": 6.2584,
-        "price": 9.0,
-        "market_value": 2700.0,
-        "pnl": 822.48,
-        "pnl_pct": 43.81,
-        "weight_hint": "23.6%",
+        "price": 9.07,
+        "market_value": 2721.0,
+        "pnl": 843.48,
+        "pnl_pct": 44.93,
+        "weight_hint": "23.8%",
         "note": "",
         "available": true
       },
@@ -289,10 +315,10 @@
         "symbol": "159995",
         "shares": 200,
         "cost": 1.59,
-        "price": 0.92,
-        "market_value": 184.0,
-        "pnl": -134.0,
-        "pnl_pct": -42.14,
+        "price": 0.916,
+        "market_value": 183.2,
+        "pnl": -134.8,
+        "pnl_pct": -42.39,
         "weight_hint": "1.6%",
         "note": "代码按芯片ETF近似跟踪，可按实际持仓代码修改",
         "available": true
@@ -302,11 +328,11 @@
         "symbol": "510300",
         "shares": 100,
         "cost": 4.97,
-        "price": 4.183,
-        "market_value": 418.3,
-        "pnl": -78.7,
-        "pnl_pct": -15.84,
-        "weight_hint": "3.7%",
+        "price": 4.159,
+        "market_value": 415.9,
+        "pnl": -81.1,
+        "pnl_pct": -16.32,
+        "weight_hint": "3.6%",
         "note": "",
         "available": true
       },
@@ -326,110 +352,109 @@
     ],
     "sectors": [
       {
-        "name": "半导体/电子 · 半导体设备",
-        "pct": 10.42,
-        "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": 32.1,
+        "name": "电力/公用 · 电力行业",
+        "pct": 1.0988527008875,
+        "why": "对应长江电力，关注来水与股息稳定性",
+        "main_flow_yi": null,
+        "source": "新浪行业"
+      },
+      {
+        "name": "煤炭 · 煤炭行业",
+        "pct": 0.97642295784711,
+        "why": "对应中国神华，关注煤价与高股息逻辑",
+        "main_flow_yi": null,
+        "source": "新浪行业"
+      },
+      {
+        "name": "煤炭 · 煤炭",
+        "pct": 0.93,
+        "why": "对应中国神华，关注煤价与高股息逻辑",
+        "main_flow_yi": 3.22,
         "source": "东财行业"
       },
       {
-        "name": "半导体/电子 · 半导体材料",
-        "pct": 8.59,
-        "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": 13.94,
-        "source": "东财行业"
-      },
-      {
-        "name": "新能源/光伏 · 燃料电池",
-        "pct": 6.49,
-        "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": -0.0,
-        "source": "东财行业"
-      },
-      {
-        "name": "新能源/光伏 · 光伏加工设备",
-        "pct": 6.17,
-        "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": 2.18,
+        "name": "电力/公用 · 电力",
+        "pct": 0.23,
+        "why": "对应长江电力，关注来水与股息稳定性",
+        "main_flow_yi": -2.83,
         "source": "东财行业"
       },
       {
         "name": "石油 · 石油行业",
-        "pct": 1.3768061124139,
+        "pct": 0.074621296918141,
         "why": "能源价格联动，影响通胀与高股息板块风险偏好",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
         "name": "金融/银行 · 金融行业",
-        "pct": 0.80722144998409,
+        "pct": -0.69941687571645,
         "why": "对应工商银行，关注净息差与分红",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
-        "name": "煤炭 · 煤炭行业",
-        "pct": 0.80019204609106,
-        "why": "对应中国神华，关注煤价与高股息逻辑",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      },
-      {
-        "name": "电力/公用 · 电力行业",
-        "pct": 0.73425022182786,
-        "why": "对应长江电力，关注来水与股息稳定性",
+        "name": "半导体/电子 · 电子信息",
+        "pct": -1.7685814422037,
+        "why": "对应半导体ETF，关注景气与政策",
         "main_flow_yi": null,
         "source": "新浪行业"
       }
     ],
     "policy_news": [
       {
-        "title": "*ST瑞茂遭证监会立案 投资者或可索赔",
-        "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-11-30/doc-inkapcik9994963.shtml",
+        "title": "嘉和美康：涉嫌信披违法违规被证监会立案",
+        "link": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-01/doc-inkarxcw7384422.shtml",
+        "level": "高",
+        "tag": "政策"
+      },
+      {
+        "title": "688246，被证监会立案！",
+        "link": "https://finance.sina.com.cn/stock/s/2026-12-01/doc-inkarxcz2904807.shtml",
         "level": "高",
         "tag": "政策"
       }
     ],
     "industry_news": [
       {
-        "title": "收评：创业板指涨4.02% 半导体板块持续强势",
-        "link": "https://finance.sina.com.cn/stock/roll/2026-11-30/doc-inkapcie7921488.shtml",
+        "title": "美股半导体、芯片股，全线上涨",
+        "link": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarxea9729364.shtml",
         "level": "中",
         "tag": "行业"
       }
     ],
     "market_news": [
       {
-        "title": "韩国股市大涨逾6%，科技股反弹及市场稳定基金预期提振情绪",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanwzh3595582.shtml",
+        "title": "开盘：12月交易开门红，AI板块带动美股走高",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcz2944996.shtml",
         "level": "中",
         "tag": "股市"
       },
       {
-        "title": "上海2宗宅地49.7亿元成交 最高溢价率24.86%",
-        "link": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkanwzh3597486.shtml",
+        "title": "利好来了！A股市场，回购阵营继续扩容！",
+        "link": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-01/doc-inkarxcz2928496.shtml",
         "level": "中",
         "tag": "股市"
       }
     ],
-    "total_market_value": 11440.3,
-    "total_pnl": 2878.73,
-    "total_amount_yi": 23237.44,
-    "bias": "偏多",
-    "volume_note": "量能：两市合计约 23237 亿元（接口口径），成交偏活跃",
-    "sector_note": "行业分化：偏强 半导体设备、半导体材料、燃料电池；偏弱 暂无",
+    "total_market_value": 11443.1,
+    "total_pnl": 2881.53,
+    "total_amount_yi": 18995.64,
+    "bias": "偏空",
+    "volume_note": "量能：两市合计约 18996 亿元（接口口径），成交偏活跃",
+    "sector_note": "行业分化：偏强 电力行业、煤炭行业、煤炭；偏弱 金融行业、电子信息",
     "tip": "一条政策新闻短期可能反应过度，等市场消化1-3天再判断方向",
     "errors": []
   },
   "learning": {
-    "title": "什么是指数",
-    "body": "沪深300（Shanghai-Shenzhen 300 Index，沪深两市规模大、流动性好的300家公司）像“大盘平均分”。你买的300ETF，本质上就是在跟踪这个平均分。",
+    "title": "PE（市盈率）",
+    "body": "PE = 股价 ÷ 每股收益，粗看股票贵不贵。银行/能源股常见区间更低；神华这类更常结合股息率一起看，别只看PE。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "通信铁塔",
-    "text": "今儿聊【通信铁塔】。这铁塔往山上一立，跟个钢筋仙鹤似的，鹤不飞，人得爬。领导说“顺便看看点位”，这顺便俩字一出，你就知道中午泡面泡不上了。缆没拉上先拉上脸色，链路没通先把汇报通了。社会经验：凡写着“现场简单勘察”的，背包里都得备双袜子。"
+    "topic": "A股开盘",
+    "text": "今儿聊【A股开盘】。早盘像相亲：看着挺热闹，真心没几个。神华长江电力坐那儿跟老干部似的，不吵不闹，偶尔点个头；主题炒作跟广场舞大妈似的，音箱一响全场跟。社会经验：能吃息的先吃息，能睡觉的别盯盘——盯盘不涨，只涨血压。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [

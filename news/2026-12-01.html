@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hunt 每日简报</title>
+  <style>
+    :root {
+      --ink: #1a1f2e;
+      --muted: #5c6578;
+      --paper: #f6f3ec;
+      --panel: rgba(255,255,255,0.78);
+      --accent: #0e7c66;
+      --line: rgba(26,31,46,0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #d7efe8 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #f2e6c9 0%, transparent 50%),
+        linear-gradient(180deg, #eef2f0 0%, var(--paper) 40%, #ebe6dc 100%);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    header {
+      margin-bottom: 36px;
+      animation: rise 0.7s ease both;
+    }
+    .brand {
+      font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin: 0 0 10px;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 36em;
+    }
+    .cat {
+      background: var(--panel);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      animation: rise 0.8s ease both;
+    }
+    .humor, .learning, .market {
+      border-color: rgba(14,124,102,0.25);
+      background: linear-gradient(180deg, rgba(14,124,102,0.08), var(--panel));
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    li:first-child { border-top: 0; padding-top: 0; }
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      line-height: 1.45;
+    }
+    a:hover { color: var(--accent); }
+    .meta {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .sum {
+      margin: 10px 0 0;
+      color: #3d4556;
+      font-size: 0.95rem;
+      line-height: 1.75;
+      white-space: normal;
+    }
+    .disclaimer {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.6;
+    }
+    .errors {
+      margin-top: 24px;
+      color: #8a5a00;
+      font-size: 0.9rem;
+    }
+    .empty { color: var(--muted); }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: none; }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="brand">Hunt 每日简报</p>
+      <p class="sub">stock-learning · 通信安防 · ChatGPT/Claude · 健康 · 2026年12月01日 23:24 · 共 18 条</p>
+    </header>
+    <section class="cat market"><h2>📈 A股晨间雷达</h2><p class='sum'><strong>结论：</strong>今日整体倾向 偏空；量能：两市合计约 18996 亿元（接口口径），成交偏活跃；行业分化：偏强 电力行业、煤炭行业、煤炭；偏弱 金融行业、电子信息</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 指数</h3><ul><li><strong>上证指数</strong> 3653.22 <span style='color:#b42318'>-0.58%</span> · 约8873亿</li><li><strong>深证成指</strong> 11001.46 <span style='color:#b42318'>-1.37%</span> · 约10123亿</li><li><strong>创业板指</strong> 2469.09 <span style='color:#b42318'>-2.88%</span> · 约2180亿</li><li><strong>沪深300</strong> 4082.27 <span style='color:#b42318'>-0.78%</span> · 约5076亿</li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 你关注的板块</h3><ul><li><strong>电力/公用 · 电力行业</strong> <span style='color:#0e7c66'>+1.10%</span><div class='meta'>对应长江电力，关注来水与股息稳定性</div></li><li><strong>煤炭 · 煤炭行业</strong> <span style='color:#0e7c66'>+0.98%</span><div class='meta'>对应中国神华，关注煤价与高股息逻辑</div></li><li><strong>煤炭 · 煤炭</strong> <span style='color:#0e7c66'>+0.93%</span> · 净流入约3.22亿<div class='meta'>对应中国神华，关注煤价与高股息逻辑</div></li><li><strong>电力/公用 · 电力</strong> <span style='color:#0e7c66'>+0.23%</span> · 净流入约-2.83亿<div class='meta'>对应长江电力，关注来水与股息稳定性</div></li><li><strong>石油 · 石油行业</strong> <span style='color:#0e7c66'>+0.07%</span><div class='meta'>能源价格联动，影响通胀与高股息板块风险偏好</div></li><li><strong>金融/银行 · 金融行业</strong> <span style='color:#b42318'>-0.70%</span><div class='meta'>对应工商银行，关注净息差与分红</div></li><li><strong>半导体/电子 · 电子信息</strong> <span style='color:#b42318'>-1.77%</span><div class='meta'>对应半导体ETF，关注景气与政策</div></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>持仓快照</h3><ul><li><strong>中国神华</strong>（601088） 现价 49.970 · 盈亏 <span style='color:#0e7c66'>+1824.36（+57.50%）</span> · 仓位约 43.7%</li><li><strong>长江电力</strong>（600900） 现价 31.260 · 盈亏 <span style='color:#0e7c66'>+429.59（+15.93%）</span> · 仓位约 27.3%</li><li><strong>工商银行</strong>（601398） 现价 9.070 · 盈亏 <span style='color:#0e7c66'>+843.48（+44.93%）</span> · 仓位约 23.8%</li><li><strong>半导体ETF</strong>（159995） 现价 0.916 · 盈亏 <span style='color:#b42318'>-134.80（-42.39%）</span> · 仓位约 1.6%</li><li><strong>300ETF</strong>（510300） 现价 4.159 · 盈亏 <span style='color:#b42318'>-81.10（-16.32%）</span> · 仓位约 3.6%</li><li>新能源ETF博时（516580）：暂无报价</li></ul><p class='sum'>持仓合计约 11443.10 元，浮动盈亏约 +2881.53 元。</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>政策面 · 值得关注</h3><ul><li>【高】<a href='https://finance.sina.com.cn/stock/relnews/cn/2026-12-01/doc-inkarxcw7384422.shtml' target='_blank' rel='noopener'>嘉和美康：涉嫌信披违法违规被证监会立案</a></li><li>【高】<a href='https://finance.sina.com.cn/stock/s/2026-12-01/doc-inkarxcz2904807.shtml' target='_blank' rel='noopener'>688246，被证监会立案！</a></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 相关资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/wm/2026-12-01/doc-inkarxea9729364.shtml' target='_blank' rel='noopener'>美股半导体、芯片股，全线上涨</a></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 市场资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcz2944996.shtml' target='_blank' rel='noopener'>开盘：12月交易开门红，AI板块带动美股走高</a></li><li>【中】<a href='https://finance.sina.com.cn/stock/relnews/cn/2026-12-01/doc-inkarxcz2928496.shtml' target='_blank' rel='noopener'>利好来了！A股市场，回购阵营继续扩容！</a></li></ul><p class='sum'>新手提醒：一条政策新闻短期可能反应过度，等市场消化1-3天再判断方向</p></section>
+    
+    <section class="cat"><h2>A股与宏观</h2><ul><li><a href="https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html" target="_blank" rel="noopener">Netflix 聘请经验丰富的 WBD 高管打造新电影品牌</a><div class="meta">CNBC · 12-01 04:58</div><p class="sum">华纳兄弟探索频道与 Skydance 合并后，帕姆·阿布迪和迈克·德·卢卡离开华纳兄弟探索频道近两个月后，现已加盟 Netflix。 制片二人组将在这家流媒体巨头组建一个新的电影厂牌，向该公司新任首席内容官彼得·赖斯汇报。 赖斯在 CNBC 获得的一份内部备忘录中写道，两人每年将制作五部电影，涵盖“各种类型、规模和预算”。</p></li><li><a href="https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html" target="_blank" rel="noopener">Netflix 的游戏策略日趋成熟。 它会得到回报吗？</a><div class="meta">CNBC · 11-29 21:00</div><p class="sum">在 2019 年 1 月的一封股东信中，Netflix 写道：“我们与《堡垒之夜》的竞争和输给《堡垒之夜》的次数比 HBO 还要多。”其含义很明确：视频游戏夺走了 Netflix 希望赢得的用户时间份额。 根据尼尔森的数据，到 2026 年，美国人每天在电视上玩视频游戏的时间累计超过 20 亿分钟。 Take-Two 期待已久的 Grand Theft Auto VI 已于 11 月 12 日发布。</p></li></ul></section><section class="cat"><h2>能源与电力</h2><ul><li><a href="https://oilprice.com/Energy/Energy-General/Oil-Markets-Shrug-Off-Renewed-Military-Escalation-in-the-Strait-of-Hormuz.html" target="_blank" rel="noopener">石油市场对霍尔木兹海峡军事升级再度升级不以为然</a><div class="meta">OilPrice · 12-01 23:00</div><p class="sum">近日来，霍尔木兹海峡地区发生更多针锋相对的爆炸和军事行动。 PVM Oil Associates 分析师约翰·埃文斯 (John Evans) 简要解释了为什么原油价格尚未上涨，尽管油轮起火现在在这些水域每天都会发生。 地区媒体援引他的话说：“目前，我们仍然希望布伦特原油价格保持在每桶 87 美元至 97 美元之间。”</p></li><li><a href="https://oilprice.com/Latest-Energy-News/World-News/Iran-Boosts-Gas-Supply-with-New-Projects.html" target="_blank" rel="noopener">伊朗通过新项目增加天然气供应</a><div class="meta">OilPrice · 12-01 22:30</div><p class="sum">伊朗媒体报道，由于最近启动了 10 个战略石油和天然气项目，伊朗正在增加天然气供应，柴油价格和利润率……特朗普对泽伦斯基的意愿表示欢迎。 这十个石油和天然气项目估计价值 3.5 亿美元，总计为该国每天增加 3200 万立方米的天然气产能。</p></li><li><a href="https://oilprice.com/Latest-Energy-News/World-News/TTF-Falls-to-91-as-Spot-LNG-Arbitrage-Favors-Europe-Over-Asia.html" target="_blank" rel="noopener">由于现货液化天然气套利有利于欧洲而非亚洲，TTF 跌至 91 美元</a><div class="meta">OilPrice · 12-01 21:30</div><p class="sum">挪威电网运营商 Statnett 暂停... EasyJet 首席执行官肯顿·贾维斯 (Kenton Jarvis)... 周二凌晨，欧洲基准天然气价格在阿姆斯特丹下跌 2%，因为现货液化天然气供应套利继续坚定地指向欧洲而不是亚洲，这增强了交易商的信心，即欧洲目前正在吸引大部分非霍尔木兹现货供应。 荷兰产权转让机构 (TTF) 的前月价格是欧洲的基准...</p></li></ul></section><section class="cat"><h2>通信与安防</h2><ul><li><a href="https://www.ithome.com/1/035/371.htm" target="_blank" rel="noopener">英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片</a><div class="meta">IT之家·通信安防 · 12-01 22:56</div><p class="sum">IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。同样，Megaspeed 也已否认存在向中国转运芯片的行为。在这份长达 5 页的声明中，黄仁勋还回顾了自己的成长经历、英伟达的发展历程，并阐述了美国人工智能产业竞争和芯片出口管制政策方面的立场。在谈及个人生活时，黄仁勋公开承认自己曾对妻子不忠，并向妻子、子女和家人道歉。</p></li><li><a href="https://www.ithome.com/1/035/346.htm" target="_blank" rel="noopener">小米多款产品调价：REDMI Turbo 5 标准版累计已从 1999 元涨至 3299 元起</a><div class="meta">IT之家·通信安防 · 12-01 22:21</div><p class="sum">IT之家 12 月 1 日消息，经用户反馈，小米 REDMI Turbo 5 系列今日开启新一轮价格调整。其中 Turbo 5 标准版： 12GB+256GB 版本由首发价 1999 元升至 3299 元， 16GB+256GB 由 2299 元升至 3599 元， 12GB+512GB 由 2299 元升至 3799 元， 16GB+512GB 由 2599 元升至 4099 元。相比 2026 年 1 月发布时的定价，四个版本累计上涨 1300 元至 1500 元。京东 小米（MI）小米 REDMI Turbo 5 天玑 8500-Ultra 1.5K 阳光屏 6.59&quot; 黄金尺寸 12+256 祥云白 3299 元 直达链接 REDMI Turbo 5 Max 现价为： 12GB+256GB 版本由首发价 2199 元升至 3599 元， 16GB+256GB 由 2499 元升至 3899 元， 12GB+512GB 由 2499 元升至 4099 元， 16GB+512GB 由 2799 元升至 4399 元。</p></li><li><a href="https://www.ithome.com/1/035/330.htm" target="_blank" rel="noopener">联想来酷推出 FlowClip 耳夹式蓝牙耳机，499 元</a><div class="meta">IT之家·通信安防 · 12-01 21:25</div><p class="sum">IT之家 12 月 1 日消息，联想来酷现已推出 FlowClip 耳夹式蓝牙耳机。新品采用 12mm 双磁钛动圈，支持 AI 同传翻译，提供曜石黑 / 星沐金两种配色， 售价 499 元 。 据介绍，这款耳机搭载恒玄旗舰芯片，配备 12mm 双磁钛动圈，号称“三频均衡”，支持双麦克风 +VPU 骨传导拾音降噪。 同时，该耳机采用 0.5mm 钛丝 C 桥，单耳重量仅 5.5g，支持亚秒级 AI 同声传译，支持 100+ 语言边说边译。采用蓝牙 6.0 连接，续航可达 45 小时。 IT之家附该产品详细参数如下： 目前该产品已在京东开启预约，售价 499 元。 京东 来酷（Lecoo）FlowClip 耳夹式蓝牙耳机 499 元 直达链接</p></li></ul></section><section class="cat"><h2>头部AI动态</h2><ul><li><a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">人类/克劳德：公告</a><div class="meta">Anthropic / Claude · 12-01 23:24</div><p class="sum">公告 - 2026 年 11 月 20 日 Anthropic 宣布完成首次公开发行，包括充分行使承销商购买额外股份的选择权，并完成同时私募配售 今天，中国人民银行 Anthropic 宣布完成首次公开发行，发行总计 1,127,000,000 股 A 类普通股，公开发行价格为 83 美元。</p></li><li><a href="https://openai.com/business/customer-stories/netomi-2026" target="_blank" rel="noopener">Netomi 为企业解锁代理网络</a><div class="meta">OpenAI / ChatGPT · 11-30 16:00</div><p class="sum">Netomi 为企业解锁代理网络 Netomi 的 Agentic 数字体验工作室使用 OpenAI 的前沿智能，在每个客户探索时塑造品牌的数字世界。 对于全球企业来说，为数百万客户提供服务需要分工。 营销、商业和服务各自属于这种关系的一部分，并根据各自的目标来衡量成功。</p></li><li><a href="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/" target="_blank" rel="noopener">从光谱到结构：利用 Google Antigravity 的质谱技能识别分子</a><div class="meta">Google DeepMind · 11-24 21:07</div><p class="sum">从光谱到结构：利用 Google 反重力的 Mass Spec Skills 识别分子 与分析化学家合作并使用社区开发的工具，Mass Spec Skills 使科学家能够使用 Google Antigravity 来解释串联质谱、列出化学证据，并即使在轻量级模型下也能达到前沿水平的检索精度。</p></li><li><a href="https://www.anthropic.com/news/public-benefit-fund" target="_blank" rel="noopener">Anthropic / 克劳德：投资公益</a><div class="meta">Anthropic / Claude · 12-01 23:24</div><p class="sum">今天，我们将 Anthropic 的部分股份捐赠给 Anthropic 公共福利基金，这是一个新的全资实体，其结构会随着公司的发展而增加股份。 经股东批准，今天将承诺认购 5% 的 Anthropic 股份，公司价值每增加 50%，董事会可酌情增持 2%。</p></li><li><a href="https://openai.com/index/people-must-remain-in-control-of-the-future" target="_blank" rel="noopener">人们必须保持对未来的控制</a><div class="meta">OpenAI / ChatGPT · 11-30 08:00</div><p class="sum">人们必须保持对未来的控制我们的核心信念是人工智能应该最大限度地赋予人类权力，并确保人们保持对未来的控制。 这既是继续构建人工智能的原因，也是对超级智能与人类的关系进行限制的原因。</p></li></ul></section><section class="cat"><h2>AI与科技</h2><ul><li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" target="_blank" rel="noopener">代理如何重塑软件工程</a><div class="meta">Google AI Blog · 12-01 01:00</div><p class="sum">代理如何重塑软件工程 Varun Mohan 花了数年时间为开发人员构建工具，现在领导 Google DeepMind 的 Google Antigravity。 在过去的几周里，他的团队在反重力中推出了 Gemini 4 Neon、Hydrogen 和 Carbon，以及新的代理功能，包括 Orchestrator、/swarm 和 Remote Agents。</p></li><li><a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" target="_blank" rel="noopener">我们正在推出针对搜索服务历史记录的新模型培训控制。</a><div class="meta">Google AI Blog · 11-30 23:00</div><p class="sum">我们正在推出针对搜索服务历史记录的新模型培训控制。 我们推出了一项新设置，让您可以更精细地控制数据。 通过此更新，您可以保留搜索服务历史记录，并选择不再将搜索服务（包括 Google 搜索、地图和购物）中的活动用于训练生成式 AI 模型。</p></li><li><a href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/" target="_blank" rel="noopener">双子座如何为金州勇士队的组织和球迷改变比赛。</a><div class="meta">Google AI Blog · 11-25 00:00</div><p class="sum">双子座如何为金州勇士队的组织和球迷改变比赛。 今天，我们正在扩大与金州勇士队的合作伙伴关系，让 Google Gemini 成为勇士队、2026 年 WNBA 冠军 Valkyries 和 Chase Center 的官方人工智能助理合作伙伴和官方生成人工智能和企业法学硕士合作伙伴。 此次合作将 Gemini 整合到整个特许经营生态系统中。</p></li></ul></section><section class="cat"><h2>健康生活</h2><ul><li><a href="https://www.ithome.com/1/035/347.htm" target="_blank" rel="noopener">安克推出 160W 六合一胶囊桌面充电站：4C + 2A、屏幕提供时钟功能，559 元</a><div class="meta">IT之家·出行 · 12-01 22:23</div><p class="sum">IT之家 12 月 1 日消息，安克现已在京东上架一款 Anker 胶囊桌面充电站，该产品是一款总输出为 160W 的六合一桌面供电设备，定价为 559 元。 京东 ANKER 安克 160W 胶囊桌面充电站 559 元 直达链接 该产品采用圆润胶囊造型，提供黑、白两种配色，表面触感细腻。产品含底座尺寸为 128×102.46×54.26mm，净重 653g。正面配备 2 英寸仰角设计彩屏，可实时显示各口功率，同时提供时钟样式、自定义屏保、日程提醒与每日首次唤醒随机动画功能。 该机侧面配备一根 0.7 米 100W USB-C 线缆及一根 1 米 100W USB-C 线缆，背面提供 1 个 USB-C 100W、1 个 USB-C 15W、2 个 USB-A 12W 接口。 官方强调，用户可通过配套应用设定昼夜自适应护机时段，夜间切换为低功率模式以延缓电池健康衰减，联动手机后还可在适配的 iPhone 灵动岛上双端查看状态。 IT之家附产品参数：</p></li><li><a href="https://www.ithome.com/1/035/328.htm" target="_blank" rel="noopener">英伟达发布 Game Ready 621.47 驱动：支持《流放之路 2》，修复《仁王 3》色彩异常</a><div class="meta">IT之家·出行 · 12-01 21:18</div><p class="sum">IT之家 12 月 1 日消息，NVIDIA（英伟达）今日发布 GeForce &amp; RTX Spark Game Ready 621.47 版显卡驱动。官方表示，该驱动为近期多款支持 DLSS 与 RTX 技术的新游戏提供优化，旨在提供更佳的游戏体验。新游戏支持与性能优化 针对《 流放之路 2 》《雷曼：传奇再叙》《神力科莎 EVO》等近期新作或更新提供 Game Ready 优化，相关作品支持 DLSS 与 RTX 技术。问题修复 游戏修复：《仁王 3》在升级至 620 版本驱动后，游玩过程中可能出现颜色显示不正确的问题 [Bug 编号 7100570]。通用修复：部分笔记本在仅使用 NVIDIA GPU 输出显示模式下，显示屏可能无法从睡眠状态唤醒（即“独显直连睡死”）[Bug 编号 6913523]。</p></li></ul></section>
+    <section class="cat learning"><h2>📚 今日学习点</h2><p class="sum"><strong>PE（市盈率）</strong>：PE = 股价 ÷ 每股收益，粗看股票贵不贵。银行/能源股常见区间更低；神华这类更常结合股息率一起看，别只看PE。</p></section>
+    <section class="cat humor"><h2>😄【郭式一乐】</h2><p class="sum">今儿聊【A股开盘】。早盘像相亲：看着挺热闹，真心没几个。神华长江电力坐那儿跟老干部似的，不吵不闹，偶尔点个头；主题炒作跟广场舞大妈似的，音箱一响全场跟。社会经验：能吃息的先吃息，能睡觉的别盯盘——盯盘不涨，只涨血压。</p></section>
+    <p class="disclaimer">⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。</p>
+    <section class='errors'><h2>抓取提醒</h2><ul><li>36氪: 解析失败 (&lt;unknown&gt;:11:168: not well-formed (invalid token))</li><li>InfoQ 中文: 解析失败 (&lt;unknown&gt;:2:0: syntax error)</li></ul></section>
+    <footer>按 Hunt / stock-learning 过滤 · news-bot 自动生成</footer>
+  </div>
+</body>
+</html>
