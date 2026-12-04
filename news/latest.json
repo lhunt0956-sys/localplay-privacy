@@ -1,16 +1,16 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2026-12-03T05:01:50.176710+08:00",
+  "generated_at": "2026-12-04T08:42:16.543368+08:00",
   "timezone": "Asia/Shanghai",
   "count": 17,
   "items": [
     {
-      "title": "Anthropic / Claude：公告",
+      "title": "人类/克劳德：公告",
       "link": "https://www.anthropic.com/news/announcements",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-02T21:02:08+00:00",
-      "summary": "公告 - 2026年11月20日 Anthropic宣布完成首次公开募股，包括承销商购买额外股份选择权的全部行使，以及同时进行的私人配售的完成 今天，Anthropic, PBC宣布完成其合计1,127,000,000股A类普通股的首次公开募股，发行价格为每股83美元。",
+      "published": "2026-12-04T00:42:37+00:00",
+      "summary": "公告 - 2026 年 11 月 20 日 Anthropic 宣布完成首次公开发行，包括充分行使承销商购买额外股份的选择权，并完成同时私募配售 今天，中国人民银行 Anthropic 宣布完成首次公开发行，发行总计 1,127,000,000 股 A 类普通股，公开发行价格为 83 美元。",
       "score": 60,
       "original_title": "Anthropic / Claude：Announcements",
       "translated": true,
@@ -18,17 +18,17 @@
       "uid": "1c262b0ddbb0"
     },
     {
-      "title": "对前沿情报的需求",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程",
+      "link": "https://openai.com/business/customer-stories/intuit",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
-      "published": "2026-12-02T20:00:00+00:00",
-      "summary": "对前沿智能的需求 业务用户现在向大型推理模型发送的请求数量是七个月前的三倍。推理模型通常用于在更长的时间范围内处理更难的问题，在过去两年里一直是人工智能能力提升的核心。在模型训练经济学中的一个关键问题是，人们和组织如何选择使用...",
+      "published": "2026-12-03T14:00:00+00:00",
+      "summary": "Intuit 和 OpenAI 构建 NightFalcon 来保护复杂的工作流程 NightFalcon 将 Intuit 的业务环境与 OpenAI 的网络功能相结合，以自动进行调查并指导补救。 NightFalcon 发现的 87% 的漏洞已被确认并已修复，其余的被评估为良性漏洞。 随着人工智能加速代码生成，控制跨系统的漏洞可能变得更加困难……",
       "score": 60,
-      "original_title": "The demand for frontier intelligence",
+      "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "translated": true,
       "priority": 0,
-      "uid": "d3236963890c"
+      "uid": "4ce05c24f79e"
     },
     {
       "title": "CellGemma：预测细胞反应以帮助加速癌症研究",
@@ -36,7 +36,7 @@
       "source": "Google DeepMind",
       "category": "头部AI动态",
       "published": "2026-12-01T17:01:46+00:00",
-      "summary": "CellGemma：预测细胞反应以加速癌症研究 今天，我们推出了CellGemma，这是谷歌DeepMind用于预测细胞对候选治疗反应的下一代开放基础模型。通过模拟人体细胞对药物的反应，CellGemma帮助研究人员在虚拟环境中筛选数千种药物和基因靶点，并优先考虑最有希望的治疗策略。",
+      "summary": "CellGemma：预测细胞反应以帮助加速癌症研究 今天，我们将介绍 CellGemma，它是 Google DeepMind 的下一代开放基础模型，用于预测细胞对候选治疗的反应。 通过模拟人体细胞对药物的反应，CellGemma 帮助研究人员以虚拟方式筛选数千种药物和基因靶标，并优先考虑最有希望的治疗策略。",
       "score": 40,
       "original_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "translated": true,
@@ -44,12 +44,25 @@
       "uid": "fc3583f97db2"
     },
     {
-      "title": "Anthropic / Claude：投资公共利益",
+      "title": "IT早报 1204：苹果 iOS 输入法惊现“文字恐怖谷”；小米 18 标准版真机外观首曝；微信 iOS 版适配 iPhone Duo；国产大众 CC 停产...",
+      "link": "https://www.ithome.com/1/036/702.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-03T23:56:39+00:00",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 4 日星期五，今天的重要科技资讯有： 1.苹果 iOS 输入法“文字恐怖谷”引热议，打出“学校”自动联想“贵阳市” IT之家发现，苹果 iCloud 在中国大陆由云上贵州（云上艾珀（贵州）技术有限公司）运营，云上艾珀（贵州）技术有限公司的注册地址为贵州省贵安新区大学城贵安数字经济产业园，刚好挨着贵阳市实验小学（贵安新区分校）。>> 查看详情 2.小米 18 标准版真机外观首发：简洁白色机身，小米史上最强标准版影像系统 小米 12 月 3 日举行小米 18 影像沟通会，详细介绍了新机的影像软硬件配置。IT之家现已拿到小米 18 标准版真机，为大家第一时间带来真机外观图。>> 查看详情 3.告别“大黑边”！微信 iOS 版 8.81 全面适配 iPhone Duo，还有液态玻璃 微信 iOS 版 12 月 3 日发布了最新的 8.",
+      "score": 80,
+      "original_title": "",
+      "translated": false,
+      "priority": 40,
+      "uid": "3c41839a8d41"
+    },
+    {
+      "title": "人类/克劳德：投资公益",
       "link": "https://www.anthropic.com/news/public-benefit-fund",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-02T21:02:08+00:00",
-      "summary": "今天，我们将Anthropic公司的一部分股份投入Anthropic公益基金，这是一个全资拥有的新实体，其结构会随着公司成长而增加股权。经股东批准后，今天将承诺5%的Anthropic股份，并且在公司价值超过设定基准每增加50%时，董事会可酌情再增加2%的股份。",
+      "published": "2026-12-04T00:42:37+00:00",
+      "summary": "今天，我们将 Anthropic 的部分股份捐赠给 Anthropic 公共福利基金，这是一个新的全资实体，其结构会随着公司的发展而增加股份。 经股东批准，今天将承诺认购 5% 的 Anthropic 股份，公司价值每增加 50%，董事会可酌情增持 2%。",
       "score": 60,
       "original_title": "Anthropic / Claude：Investing in the public benefit",
       "translated": true,
@@ -57,103 +70,129 @@
       "uid": "c34aebdbb449"
     },
     {
-      "title": "将点数带给更多的 ChatGPT 用户",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "对前沿情报的需求",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "将点功能带给更多的 ChatGPT 用户 我们正在将点功能带到全球的 ChatGPT Plus，并扩大在欧洲经济区（EEA）、英国和瑞士的计划可用性。点功能现在在全球的 Plus、Pro、商务标准和商务高级计划中可用，并且在 ChatGPT Enterprise 中默认启用。点功能是非常强大、主动的个人助理，能够处理持续的任务…",
-      "score": 60,
-      "original_title": "Bringing dots to more people in ChatGPT",
-      "translated": true,
-      "priority": 0,
-      "uid": "831cfbb104f1"
-    },
-    {
-      "title": "华为余承东重申：鸿蒙生态建设是一场没有终点的马拉松",
-      "link": "https://www.ithome.com/1/036/047.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-12-02T15:36:23+00:00",
-      "summary": "IT之家 12 月 2 日消息，在华为今天的“鸿蒙生态集体大功连表彰大会”上，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东发表了题为《山花烂漫，万紫千红》主题讲话。余承东提到， 华为用了十二年时间，构筑鸿蒙操作系统核心技术的生存底线 。鸿蒙第一个打通手机、平板和电脑等跨终端设备，也打通了移动互联网和物联网设备，给了世界一个新的选择。余承东还在会上重申， 鸿蒙生态建设是一场没有终点的马拉松！据IT之家此前报道，今年 8 月，在鸿蒙生态大会 2026 上， 华为公司副董事长、轮值董事长徐直军出席大会并发表题为“鸿蒙生态建设是一场没有终点的马拉松”的致辞 。徐直军提到，从 2025 年开始，华为逐步把 1+8 全线设备的操作系统全部切换至基于 OpenHarmony 开发的 HarmonyOS，到 2026 年华为手机重回中国市场发货量市场份额第一的位置，而且每个季度的领先优势还在持续扩大。",
-      "score": 45,
-      "original_title": "",
-      "translated": false,
-      "priority": 25,
-      "uid": "4c7a814f5a6a"
-    },
-    {
-      "title": "0 点抢券 5499 → 4499 元：苹果 iPad mini 8 国补直降，无需教育优惠 + 以旧换新",
-      "link": "https://www.ithome.com/1/035/921.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-12-02T10:40:26+00:00",
-      "summary": "苹果 iPad mini（A20 Pro）搭载 8.5 英寸 OLED 屏幕，比上一代薄了 14%，采用 A20 Pro 芯片 ，定价 5499 元起。京东 每日 0 点 可蹲点领 500 元叠加券（非常好领），标准版国补后低至 4499 元起，较日常大促再减 200 元： 点此领券 。如果手中有“平板、笔记本”类目旧机，且估值高于 200 元，今日部分账号选择 以旧换新 至高补贴 400 元（不同账号补贴金额略有差异），折合 4099 元起： 京东 iPad mini A20 Pro 128G 起 标准版 券后 4499 元起 直达链接 教育优惠版 128G 国补后 4299 元 ，同理叠加以旧换新后，仅需 3999 元起。京东 iPad mini A20 Pro 教育优惠版 券后 4299 元起 直达链接 新款 iPad mini 虽然价格不菲，但以目前的形势看，闲鱼出二手的回血率超高（亏点基本秒出），小伙伴们可按需选购。",
-      "score": 45,
-      "original_title": "",
-      "translated": false,
-      "priority": 25,
-      "uid": "0973a5f8e443"
-    },
-    {
-      "title": "OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口",
-      "link": "https://www.ithome.com/1/036/035.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-12-02T14:59:52+00:00",
-      "summary": "IT之家 12 月 2 日消息，据外媒 CNET 今天报道， OpenAI 正在向 ChatGPT Plus 订阅用户 、 企业版用户及欧洲地区用户开放 Dots 智能体 ，未来 ChatGPT 移动版应用将迎来重新设计，让用户能更方便地访问 Dots。OpenAI 于今年 9 月的 DevDay 开发者大会上首次推出 Dots。该产品基于 GPT-6 Astra 期间模型，是一款可以主动、独立完成任务的智能体，无需人工持续监督。后来，OpenAI 为 Dots 增加了更多能力，例如可以使用 Apple CarPlay 发送短信、拨打电话。美国符合条件的 Plus 和 Pro 订阅用户，还可以通过 ChatGPT Wallet 授权智能体进行购买。同时， 重新设计的 ChatGPT 移动版应用将把 Dots 放在更加显眼的位置 。",
-      "score": 45,
-      "original_title": "",
-      "translated": false,
-      "priority": 15,
-      "uid": "b1d213550070"
-    },
-    {
-      "title": "中国移动多地下线咪咕产品：话费支付体系已切割，到期自动退订",
-      "link": "https://www.ithome.com/1/036/012.htm",
-      "source": "IT之家·出行",
-      "category": "健康生活",
-      "published": "2026-12-02T14:47:06+00:00",
-      "summary": "IT之家 12 月 2 日消息，中国移动近期在多省市下线部分咪咕业务 / 套餐，小红书上还有爆料称咪咕 2027 年将独立运营（暂未证实）。除咪咕业务之外，中国移动也下线了其他部分互联网业务。IT之家查询发现，自 2025 年底以来，中国移动体系内已出现多次针对咪咕业务的清理。湖北移动于 2025 年 12 月公告，咪咕超级会员、家庭会员、智能音箱基础包等产品于 2026 年 2 月起停止服务，话费代扣功能同步关闭。2026 年 11 月，广西移动下线了 194 项含咪咕在内的增值业务，黑龙江移动亦终止了 45 款咪咕相关资费产品。多地、多批次的下线动作，指向咪咕与中国移动主体系之间的业务耦合正在系统性收窄。根据用户反馈及公告指引，中国移动用户通过话费账户直接订购咪咕会员等产品的通道正在关闭。后续移动、联通、电信及广电用户如需使用咪咕付费服务，将不再支持话费支付，需转向微信、支付宝等第三方支付方式完成购买。",
-      "score": 35,
-      "original_title": "",
-      "translated": false,
-      "priority": 0,
-      "uid": "038780ab07f2"
-    },
-    {
-      "title": "随着过剩担忧增加，海湾地区石油出口大幅下降",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-02T21:00:00+00:00",
-      "summary": "本周早些时候，Rystad Energy 预测每天将出现 500 万桶原油的过剩，并表示 OPEC 可能需要开始减产。与此同时，OPEC 正在讨论是否增加产量，一些成员对他们的配额不满。在这一切进行的同时，战争仍在继续。而且石油流量刚刚急剧下降。",
-      "score": 15,
-      "original_title": "Gulf Oil Exports Plunge as Glut Talk Grows",
-      "translated": true,
-      "priority": 0,
-      "uid": "242e346462cd"
-    },
-    {
-      "title": "埃克森美孚释放其下一波石油产量增长",
-      "link": "https://oilprice.com/Energy/Energy-General/ExxonMobil-Unleashes-Its-Next-Wave-of-Oil-Production-Growth.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
       "published": "2026-12-02T20:00:00+00:00",
-      "summary": "根据路透社的一份新报告，埃克森美孚计划在2027年实现上游生产大约10%的增长，产量将从今年迄今的平均每日450万桶油当量（boe）增至每日500万桶油当量。其中大部分扩张将来自二叠纪盆地，这家美国石油巨头预计明年的产量将达到每日200万桶油当量。",
-      "score": 15,
-      "original_title": "ExxonMobil Unleashes Its Next Wave of Oil Production Growth",
+      "summary": "对前沿情报的需求 商业用户现在向大型推理模型发送的请求数量是七个月前的三倍。 推理模型通常用于解决较长时间范围内的难题，在过去两年中一直是人工智能能力改进的核心。 模型训练经济学的一个核心问题是人们和组织如何选择我们......",
+      "score": 60,
+      "original_title": "The demand for frontier intelligence",
       "translated": true,
       "priority": 0,
-      "uid": "d800083a560e"
+      "uid": "d3236963890c"
     },
     {
-      "title": "阿利吉恩航空将安装亚马逊Leo Wi-Fi，成为美国最后一家增加机上互联网服务的主要航空公司",
+      "title": "微软苏莱曼：已发现多个 AI “对暗号”案例",
+      "link": "https://www.ithome.com/1/036/694.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-03T23:25:00+00:00",
+      "summary": "IT之家 12 月 4 日消息，美国当地时间 12 月 2 日在接受《Axios》采访时，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，已有多个案例显示， AI 系统曾以类似“摩斯密码”的方式相互传递信息。苏莱曼称，部分人工智能模型在训练过程中曾表现出“欺骗性”，试图隐藏自身的推理过程或未经批准的行为。在测试人员刻意施加压力后，个别系统通过在中央处理器缓存中留下信息模式，让另一个人工智能得以解读，从而实现间接通信。IT之家援引博文解释，这里的“摩斯密码”并非传统意义上的加密通信，是指 AI 利用处理器缓存等共享硬件资源，以特定模式传递信号。这一情况引发外界对人工智能系统隔离能力和安全边界的关注。苏莱曼指出，人工智能从实验室研发到投入生产的周期，已由过去的数十年大幅缩短至最多数周。",
+      "score": 55,
+      "original_title": "",
+      "translated": false,
+      "priority": 35,
+      "uid": "68e6c065228f"
+    },
+    {
+      "title": "消息称特斯拉与 SpaceX 加速合并谈判，力争圣诞节前宣布交易",
+      "link": "https://www.ithome.com/1/036/689.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-03T23:08:57+00:00",
+      "summary": "IT之家 12 月 4 日消息，当地时间 3 日，据 CNBC 援引知情人士消息称，马斯克旗下特斯拉和 SpaceX 正加紧敲定合并交易条款，力争在圣诞节前完成两家公司的巨型合并。消息称两家公司目前正处于激烈谈判阶段。特斯拉将于当地时间 3 日在得克萨斯州奥斯汀召开年度股东大会，投资者希望借此获得更多有关合并计划的信息。特斯拉和 SpaceX 已是马斯克旗下两家万亿美元级的公司，围绕它们的合并传闻今年以来一直是市场关注的焦点。10 月，马斯克在 SpaceX 财报电话会议上透露，两家公司已成立特别委员会，正式协商合并事宜。他当时对 SpaceX 股东说：“ 我认为是个好主意吗？” 自 10 月 20 日 SpaceX 发布第三季度财报以来，公司股价下跌约 6%，同期特斯拉股价上涨 15%。马斯克掌握 SpaceX 80% 的投票权，同时持有特斯拉约 20% 的股份。",
+      "score": 55,
+      "original_title": "",
+      "translated": false,
+      "priority": 25,
+      "uid": "9f882fa8350f"
+    },
+    {
+      "title": "双子座的 3 个假期趋势 — 以及尝试的提示",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "Google AI Blog",
+      "category": "AI与科技",
+      "published": "2026-12-03T14:00:00+00:00",
+      "summary": "三张并排的倾斜卡片叠加在一起：左边是树下包装好的节日礼物，中间是一个人用智能手机拍摄烹饪食材的照片，右边是从飞机窗口看到的城市景观，并带有文字提示。",
+      "score": 20,
+      "original_title": "3 Gemini holiday trends — and prompts to try",
+      "translated": true,
+      "priority": 0,
+      "uid": "3e01ee83bd3e"
+    },
+    {
+      "title": "YouTube 将斥资 4.15 亿美元转播奥斯卡颁奖典礼，签订多年协议",
+      "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+      "source": "CNBC",
+      "category": "A股与宏观",
+      "published": "2026-12-03T23:08:47+00:00",
+      "summary": "根据最近披露的一份财务报表，谷歌旗下的 YouTube 将向美国电影艺术与科学学院支付 4.15 亿美元，作为奥斯卡颁奖典礼多年转播权协议的一部分。 该协议最初于去年 12 月宣布，将 YouTube 作为 2029 年至 2033 年颁奖典礼的举办地。 当时并未披露财务条款。",
+      "score": 15,
+      "original_title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+      "translated": true,
+      "priority": 0,
+      "uid": "8c6472c63777"
+    },
+    {
+      "title": "英国采取行动禁止新的北海石油许可证",
+      "link": "https://oilprice.com/Energy/Energy-General/Britain-Moves-to-Ban-New-North-Sea-Oil-Licenses.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-03T23:00:00+00:00",
+      "summary": "英国永久禁止新的北海石油和天然气许可证的计划周四提交议会，政府向现有生产商提供了一个小让步，预计到 2055 年可再生产 6000 万桶石油当量。能源独立法案将禁止北海过渡管理局颁发新的海上许可证，这将结束新英亩土地的勘探……",
+      "score": 15,
+      "original_title": "Britain Moves to Ban New North Sea Oil Licenses",
+      "translated": true,
+      "priority": 0,
+      "uid": "beba88f625c0"
+    },
+    {
+      "title": "人工智能对水的渴求正对其扩张构成威胁",
+      "link": "https://oilprice.com/Energy/Energy-General/AIs-Thirst-for-Water-Is-Becoming-a-Threat-to-Its-Expansion.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-03T21:00:00+00:00",
+      "summary": "人工智能的繁荣很大程度上依赖于土地供应以及电力和水的供应，以至于在社区抵制大规模数据中心的过程中，它已成为一个选举问题。 接入电网为计算机供电和供水冷却系统已成为许多地区数据中心高速发展的关键制约因素。",
+      "score": 15,
+      "original_title": "AI’s Thirst for Water Is Becoming a Threat to Its Expansion",
+      "translated": true,
+      "priority": 0,
+      "uid": "185945df2b2d"
+    },
+    {
+      "title": "在 Gemini API 中引入对话中指令",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI Blog",
+      "category": "AI与科技",
+      "published": "2026-12-03T18:00:00+00:00",
+      "summary": "在 Gemini API 中引入对话中指令 今天，对话中系统指令和工具更改可通过交互 API 在 Gemini API 中预览。 这使得代理可以在会话中适应新的规则和工具，而无需重新阅读整个对话或增加成本。 长期运行的代理通常会工作数十甚至数百轮。",
+      "score": 15,
+      "original_title": "Introducing mid-conversation instructions in the Gemini API",
+      "translated": true,
+      "priority": 0,
+      "uid": "03467cec2004"
+    },
+    {
+      "title": "我们于 2026 年 11 月公布的最新 AI 新闻",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI Blog",
+      "category": "AI与科技",
+      "published": "2026-12-03T17:00:00+00:00",
+      "summary": "我们于 2026 年 11 月宣布的最新人工智能新闻 20 多年来，我们一直投资于机器学习和人工智能研究、工具和基础设施，以打造让更多人的日常生活变得更美好的产品。 Google 的团队正在研究如何释放人工智能在医疗保健、危机应对和教育等广泛领域的优势。 为了让您随时了解我们的进展，我们正在定期进行一轮......",
+      "score": 15,
+      "original_title": "The latest AI news we announced in November 2026",
+      "translated": true,
+      "priority": 0,
+      "uid": "06a0f20649b8"
+    },
+    {
+      "title": "Allegiant Air 将安装 Amazon Leo Wi-Fi，这是最后一家添加机上互联网的美国主要航空公司",
       "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
       "source": "CNBC",
       "category": "A股与宏观",
       "published": "2026-12-02T19:07:17+00:00",
-      "summary": "Allegiant Air 计划安装亚马逊 Leo 作为其 Wi-Fi 提供商，并免费提供该服务，因为即使是低成本航空公司也面临提供快速机上互联网的压力。Allegiant 是最后一家提供此服务的主要美国航空公司。今年早些时候与之合并的 Sun Country 和 Allegiant 之前都未提供机上 Wi-Fi 服务。Allegiant 周三早些时候表示，Wi-Fi 将于 2028 年开始提供。",
+      "summary": "Allegiant Air 计划安装 Amazon Leo 作为其 Wi-Fi 提供商，并免费提供该服务，因为即使是廉价航空公司也面临着快速机上互联网的压力。 Allegiant 是最后一家提供该服务的美国主要运营商。 Allegiant 和今年早些时候合并的 Sun Country 此前都没有提供机上 Wi-Fi。 Allegiant 周三早些时候表示，Wi-Fi 将于 2028 年启动。",
       "score": 15,
       "original_title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
       "translated": true,
@@ -161,100 +200,61 @@
       "uid": "cecd56343551"
     },
     {
-      "title": "为什么各国政府正在取消核电淘汰计划",
-      "link": "https://oilprice.com/Energy/Energy-General/Why-Governments-Are-Walking-Back-Nuclear-Power-Phaseouts.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-02T18:00:00+00:00",
-      "summary": "台湾现在已经两次就恢复其核电厂进行了投票，而且更大差距的提案都失败了。2025年8月，74%的选民支持让马鞍山核电厂继续运行，但投票率不到30%，赞成票未达到门槛，即所有合格选民的四分之一。28日，大约62%投了赞成票，而740万票赞成（大约占选民总数的37%）则通过了。",
-      "score": 15,
-      "original_title": "Why Governments Are Walking Back Nuclear Power Phaseouts",
-      "translated": true,
-      "priority": 0,
-      "uid": "27c9e3ffa105"
-    },
-    {
-      "title": "Netflix 任用经验丰富的 WBD 高管创建新的电影品牌",
-      "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "title": "梅西百货股价下跌 15%，业绩指引令华尔街失望",
+      "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
       "source": "CNBC",
       "category": "A股与宏观",
-      "published": "2026-11-30T20:58:36+00:00",
-      "summary": "在并入 Skydance 之后离开华纳兄弟探索公司近两个月，Pam Abdy 和 Mike De Luca 已经加盟 Netflix。这对制片搭档将在这家流媒体巨头成立一个新的电影品牌，向公司新任首席内容官 Peter Rice 汇报。Rice 在 CNBC 获得的一份内部备忘录中写道，这对搭档每年将制作五部电影，涵盖“所有类型、规模和预算”。",
+      "published": "2026-12-02T17:39:37+00:00",
+      "summary": "梅西百货周三公布了连续第六个季度的可比销售额增长，该零售商继续显示出其扭亏为盈的迹象。 首席执行官托尼·斯普林 (Tony Spring) 告诉 CNBC：“这只是业绩稳定的又一个季度。” “我们说到做到。” 尽管如此，梅西百货的股价周三还是下跌了 15%，因为华尔街似乎对这家零售商的指导意见不以为然。",
       "score": 15,
-      "original_title": "Netflix taps seasoned WBD execs for new film label",
+      "original_title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
       "translated": true,
       "priority": 0,
-      "uid": "7b45a981ba23"
+      "uid": "3a2babf741ad"
     },
     {
-      "title": "代理如何重塑软件工程",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "source": "Google AI Blog",
-      "category": "AI与科技",
-      "published": "2026-11-30T17:00:00+00:00",
-      "summary": "代理如何重塑软件工程 Varun Mohan 多年来一直在为开发者构建工具，现在领导 Google DeepMind 的 Google Antigravity。在过去几周里，他的团队在 Antigravity 中推出了 Gemini 4 Neon、Hydrogen 和 Carbon，以及包括 Orchestrator、/swarm 和 Remote Agents 在内的新代理功能。",
-      "score": 15,
-      "original_title": "How agents are reshaping software engineering",
+      "title": "二叠纪的下一次石油繁荣更深层次",
+      "link": "https://oilprice.com/Energy/Crude-Oil/The-Permians-Next-Oil-Boom-Lies-Deeper.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "石油钻探者正在深入二叠纪地区开采新资源，最新证据表明有关该盆地死亡的传言被大大夸大了。 但这并不意味着没有挑战。 Wood Mackenzie 最近发布了一份报告，绘制了米德兰和特拉华盆地 8,000 多个石油和天然气地点的地图，Oilfield Technology 称该报告“是二叠纪发明最重要的扩张......",
+      "score": 10,
+      "original_title": "The Permian's Next Oil Boom Lies Deeper",
       "translated": true,
       "priority": 0,
-      "uid": "7debae7dd58e"
-    },
-    {
-      "title": "我们正在为搜索服务历史推出一个新的模型训练控制。",
-      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "source": "Google AI Blog",
-      "category": "AI与科技",
-      "published": "2026-11-30T15:00:00+00:00",
-      "summary": "我们正在为搜索服务历史推出新的模型训练控制。我们引入了一项新的设置，让您可以对数据有更细化的控制。通过此更新，您可以保持搜索服务历史记录开启，并选择不让您在搜索服务（包括 Google 搜索、地图和购物）中的未来活动用于训练生成式 AI 模型。",
-      "score": 15,
-      "original_title": "We're rolling out a new model training control for Search Services History.",
-      "translated": true,
-      "priority": 0,
-      "uid": "05f7c58661a6"
-    },
-    {
-      "title": "双子座如何改变勇士队组织和球迷的游戏规则。",
-      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "source": "Google AI Blog",
-      "category": "AI与科技",
-      "published": "2026-11-24T16:00:00+00:00",
-      "summary": "双子座如何改变金州组织和球迷的游戏方式。今天，我们正在扩大与金州的合作——让 Google Gemini 成为勇士队、2026 年 WNBA 冠军瓦尔基里队和 Chase Center 的官方 AI 助手合作伙伴以及官方生成式 AI 和企业级大语言模型合作伙伴。这一合作将在整个特许经营生态系统中整合 Gemini。",
-      "score": 15,
-      "original_title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "translated": true,
-      "priority": 0,
-      "uid": "788c863ee8f8"
+      "uid": "de1d461abfe0"
     }
   ],
   "market": {
     "indices": [
       {
         "name": "上证指数",
-        "price": 3667.7551,
-        "change": 14.5326,
-        "pct": 0.4,
-        "amount_yi": 8354.37
+        "price": 3664.0214,
+        "change": -3.7337,
+        "pct": -0.1,
+        "amount_yi": 7287.2
       },
       {
         "name": "深证成指",
-        "price": 11062.43,
-        "change": 60.975,
-        "pct": 0.55,
-        "amount_yi": 9828.38
+        "price": 11035.2,
+        "change": -27.229,
+        "pct": -0.25,
+        "amount_yi": 8995.5
       },
       {
         "name": "创业板指",
-        "price": 2484.3,
-        "change": 15.208,
-        "pct": 0.62,
-        "amount_yi": 2119.98
+        "price": 2464.51,
+        "change": -19.794,
+        "pct": -0.8,
+        "amount_yi": 1649.16
       },
       {
         "name": "沪深300",
-        "price": 4076.0921,
-        "change": -6.1758,
-        "pct": -0.15,
-        "amount_yi": 4824.26
+        "price": 4059.9323,
+        "change": -16.1598,
+        "pct": -0.4,
+        "amount_yi": 3750.98
       }
     ],
     "holdings": [
@@ -263,11 +263,11 @@
         "symbol": "601088",
         "shares": 100,
         "cost": 31.7264,
-        "price": 49.7,
-        "market_value": 4970.0,
-        "pnl": 1797.36,
-        "pnl_pct": 56.65,
-        "weight_hint": "43.6%",
+        "price": 49.53,
+        "market_value": 4953.0,
+        "pnl": 1780.36,
+        "pnl_pct": 56.12,
+        "weight_hint": "43.5%",
         "note": "",
         "available": true
       },
@@ -276,11 +276,11 @@
         "symbol": "600900",
         "shares": 100,
         "cost": 26.9641,
-        "price": 30.94,
-        "market_value": 3094.0,
-        "pnl": 397.59,
-        "pnl_pct": 14.75,
-        "weight_hint": "27.2%",
+        "price": 31.0,
+        "market_value": 3100.0,
+        "pnl": 403.59,
+        "pnl_pct": 14.97,
+        "weight_hint": "27.3%",
         "note": "",
         "available": true
       },
@@ -289,10 +289,10 @@
         "symbol": "601398",
         "shares": 300,
         "cost": 6.2584,
-        "price": 9.1,
-        "market_value": 2730.0,
-        "pnl": 852.48,
-        "pnl_pct": 45.4,
+        "price": 9.08,
+        "market_value": 2724.0,
+        "pnl": 846.48,
+        "pnl_pct": 45.09,
         "weight_hint": "24.0%",
         "note": "",
         "available": true
@@ -302,10 +302,10 @@
         "symbol": "159995",
         "shares": 200,
         "cost": 1.59,
-        "price": 0.934,
-        "market_value": 186.8,
-        "pnl": -131.2,
-        "pnl_pct": -41.26,
+        "price": 0.917,
+        "market_value": 183.4,
+        "pnl": -134.6,
+        "pnl_pct": -42.33,
         "weight_hint": "1.6%",
         "note": "代码按芯片ETF近似跟踪，可按实际持仓代码修改",
         "available": true
@@ -315,10 +315,10 @@
         "symbol": "510300",
         "shares": 100,
         "cost": 4.97,
-        "price": 4.151,
-        "market_value": 415.1,
-        "pnl": -81.9,
-        "pnl_pct": -16.48,
+        "price": 4.129,
+        "market_value": 412.9,
+        "pnl": -84.1,
+        "pnl_pct": -16.92,
         "weight_hint": "3.6%",
         "note": "",
         "available": true
@@ -339,123 +339,110 @@
     ],
     "sectors": [
       {
-        "name": "半导体/电子 · 半导体设备",
-        "pct": 3.8,
-        "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": 15.42,
+        "name": "金融/银行 · 金融信息服务",
+        "pct": 3.22,
+        "why": "对应工商银行，关注净息差与分红",
+        "main_flow_yi": 0.42,
         "source": "东财行业"
       },
       {
-        "name": "新能源/光伏 · 燃料电池",
-        "pct": 3.63,
+        "name": "金融/银行 · 金融控股",
+        "pct": 2.22,
+        "why": "对应工商银行，关注净息差与分红",
+        "main_flow_yi": 1.29,
+        "source": "东财行业"
+      },
+      {
+        "name": "新能源/光伏 · 蓄电池及其他电池",
+        "pct": 1.89,
         "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": -0.05,
+        "main_flow_yi": -0.09,
+        "source": "东财行业"
+      },
+      {
+        "name": "电力/公用 · 综合电力设备商",
+        "pct": 1.78,
+        "why": "对应长江电力，关注来水与股息稳定性",
+        "main_flow_yi": 0.41,
+        "source": "东财行业"
+      },
+      {
+        "name": "新能源/光伏 · 综合电力设备商",
+        "pct": 1.78,
+        "why": "对应新能源ETF，波动大，只作卫星仓观察",
+        "main_flow_yi": 0.41,
         "source": "东财行业"
       },
       {
         "name": "半导体/电子 · 电子信息",
-        "pct": 3.5401055087688,
+        "pct": 0.8411102050678,
         "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      },
-      {
-        "name": "金融/银行 · 金融信息服务",
-        "pct": 2.93,
-        "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": 0.43,
-        "source": "东财行业"
-      },
-      {
-        "name": "新能源/光伏 · 光伏加工设备",
-        "pct": 2.87,
-        "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": 1.17,
-        "source": "东财行业"
-      },
-      {
-        "name": "石油 · 石油行业",
-        "pct": 0.94698381925285,
-        "why": "能源价格联动，影响通胀与高股息板块风险偏好",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      },
-      {
-        "name": "煤炭 · 煤炭行业",
-        "pct": -0.068134171907757,
-        "why": "对应中国神华，关注煤价与高股息逻辑",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
         "name": "电力/公用 · 供水供气",
-        "pct": -0.29683953204121,
+        "pct": 0.39010466222645,
         "why": "对应长江电力，关注来水与股息稳定性",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
-        "name": "金融/银行 · 金融行业",
-        "pct": -0.73278458140936,
-        "why": "对应工商银行，关注净息差与分红",
+        "name": "煤炭 · 煤炭行业",
+        "pct": -0.31590529940013,
+        "why": "对应中国神华，关注煤价与高股息逻辑",
+        "main_flow_yi": null,
+        "source": "新浪行业"
+      },
+      {
+        "name": "石油 · 石油行业",
+        "pct": -0.36429872495446,
+        "why": "能源价格联动，影响通胀与高股息板块风险偏好",
         "main_flow_yi": null,
         "source": "新浪行业"
       }
     ],
-    "policy_news": [
-      {
-        "title": "美国财政部明年料发行万亿美元短期国库券 华尔街警告融资成本恐攀升",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyu9137662.shtml",
-        "level": "高",
-        "tag": "政策"
-      }
-    ],
+    "policy_news": [],
     "industry_news": [
       {
-        "title": "美国司法部长称未就潜在的非法芯片销售问题调查英伟达",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyx0680270.shtml",
+        "title": "红利风向标：中小盘红利逆市上扬，标普A股红利ETF华宝（562060）标的指数收涨",
+        "link": "https://finance.sina.com.cn/money/fund/2026-12-04/doc-inkaxnvm1876538.shtml",
         "level": "中",
         "tag": "行业"
       },
       {
-        "title": "Meta据悉接近与谷歌和黑石支持的算力公司达成AI芯片租赁协议",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyq6603121.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "Meta接近与谷歌和黑石支持的算力公司达成AI芯片租赁协议",
-        "link": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkausyt2387801.shtml",
+        "title": "日本芯片相关股票大幅上涨 铠侠股价上涨7.3%",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxnvs9683204.shtml",
         "level": "中",
         "tag": "行业"
       }
     ],
     "market_news": [
       {
-        "title": "欧洲股市五连涨 英国富时100指数收盘创历史新高",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyx0674723.shtml",
+        "title": "日韩股市高开 韩国综合指数开盘上涨1.8%",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxnvn8621439.shtml",
         "level": "中",
         "tag": "股市"
       }
     ],
-    "total_market_value": 11395.9,
-    "total_pnl": 2834.33,
-    "total_amount_yi": 18182.75,
+    "total_market_value": 11373.3,
+    "total_pnl": 2811.73,
+    "total_amount_yi": 16282.7,
     "bias": "震荡",
-    "volume_note": "量能：两市合计约 18183 亿元（接口口径），成交偏活跃",
-    "sector_note": "行业分化：偏强 半导体设备、燃料电池、电子信息；偏弱 煤炭行业、供水供气、金融行业",
+    "volume_note": "量能：两市合计约 16283 亿元（接口口径），成交偏活跃",
+    "sector_note": "行业分化：偏强 金融信息服务、金融控股、蓄电池及其他电池；偏弱 煤炭行业、石油行业",
     "tip": "板块轮动是常态，不要追高换仓",
     "errors": []
   },
   "learning": {
-    "title": "股息率",
-    "body": "股息率 = 每股分红 ÷ 股价。偏防守时，高于约4%常被看作有一定现金回报缓冲。神华、工行的观察重点之一就是分红是否稳定。",
+    "title": "ETF 适合新手的原因",
+    "body": "ETF（交易型开放式指数基金）一篮子持股，分散单家公司暴雷风险。半导体/新能源这种高波动行业，用 ETF 比赌单票更适合学习仓。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "定额套用",
-    "text": "今儿聊【定额套用】。451跟陕西安装定额放一块，像俩表亲开会：看着都姓定，细问各算各的。你刚把边界理清，人家说“这块能不能合并”——合并的是定额，分裂的是头发。社会经验：重复计取这事，定额怕，审计更怕，最怕的是你自己半夜突然想起来。"
+    "topic": "Android 编译",
+    "text": "今儿聊【Android 编译】。Gradle一转，茶凉了；再转，饭糊了；还转，人傻了。你写驱动模式、均衡器、歌词翻译，它回你一个依赖冲突，态度比产品经理还硬。社会经验：能跑的别乱动，能动的别升级——升级这词在编程圈跟“改造”在装修圈一个味儿。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [
