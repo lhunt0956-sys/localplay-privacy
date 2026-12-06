@@ -1,16 +1,29 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2026-12-05T15:03:04.354616+08:00",
+  "generated_at": "2026-12-06T14:52:57.115724+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 19,
+  "count": 17,
   "items": [
     {
-      "title": "Anthropic / Claude：公告",
+      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI / ChatGPT",
+      "category": "头部AI动态",
+      "published": "2026-12-05T09:00:00+00:00",
+      "summary": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。 弱点在于基础数学并且一直存在。 这些发现不会影响 NIST 的后量子标准，也不会构成直接威胁……",
+      "score": 65,
+      "original_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "translated": true,
+      "priority": 0,
+      "uid": "4242317cdb10"
+    },
+    {
+      "title": "人类/克劳德：公告",
       "link": "https://www.anthropic.com/news/announcements",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-05T07:03:23+00:00",
-      "summary": "公告 - 2026年11月20日  Anthropic宣布完成首次公开募股，包括承销商购买额外股份选择权的完全行使，以及同时进行的私募配售的完成。今天，Anthropic, PBC宣布完成其首次公开募股，共计1,127,000,000股A类普通股，公开发行价格为每股83美元。",
+      "published": "2026-12-06T06:53:14+00:00",
+      "summary": "公告 - 2026 年 12 月 5 日 Anthropic 和 OpenAI 关于密码学最新进展的联合声明 我们与 OpenAI 发布了一份关于密码学最新进展的联合声明，包括我们的研究人员在测试未发布模型时分别发现的弱点，以及为什么我们支持美国政府关于快速转向后量子标准的呼吁。",
       "score": 60,
       "original_title": "Anthropic / Claude：Announcements",
       "translated": true,
@@ -18,25 +31,12 @@
       "uid": "1c262b0ddbb0"
     },
     {
-      "title": "为加州的公职人员扩大 AI 的使用权限",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI / ChatGPT",
-      "category": "头部AI动态",
-      "published": "2026-12-04T16:00:00+00:00",
-      "summary": "为加利福尼亚州的公务员扩大人工智能访问权限 一项新的全州协议使加州州政府和地方政府员工可以使用 OpenAI 的技术，以支持他们为加利福尼亚人所开展的工作。今天，OpenAI 政府版宣布与加利福尼亚州建立新的合作伙伴关系，使我们的人工智能工具可供加利福尼亚州的州和地方政府员工使用。",
-      "score": 60,
-      "original_title": "Expanding AI access for California’s public servants",
-      "translated": true,
-      "priority": 0,
-      "uid": "cefa0ef5ca9a"
-    },
-    {
       "title": "CellGemma：预测细胞反应以帮助加速癌症研究",
       "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "source": "Google DeepMind",
       "category": "头部AI动态",
       "published": "2026-12-01T17:01:46+00:00",
-      "summary": "CellGemma：预测细胞反应以加速癌症研究 今天，我们推出了CellGemma，这是谷歌DeepMind用于预测细胞对候选治疗反应的下一代开放基础模型。通过模拟人体细胞对药物的反应，CellGemma帮助研究人员在虚拟环境中筛选数千种药物和基因靶点，并优先考虑最有希望的治疗策略。",
+      "summary": "CellGemma：预测细胞反应以帮助加速癌症研究 今天，我们推出 CellGemma，它是 Google DeepMind 的下一代开放基础模型，用于预测细胞对候选治疗的反应。 通过模拟人体细胞对药物的反应，CellGemma 帮助研究人员以虚拟方式筛选数千种药物和基因靶标，并优先考虑最有希望的治疗策略。",
       "score": 40,
       "original_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "translated": true,
@@ -44,12 +44,25 @@
       "uid": "fc3583f97db2"
     },
     {
-      "title": "Anthropic / Claude：投资公共利益",
+      "title": "字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑",
+      "link": "https://www.ithome.com/1/037/614.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-06T03:03:29+00:00",
+      "summary": "IT之家 12 月 6 日消息， 2026 字节跳动奖学金颁奖典礼于 12 月 3 日在北京举行 ，字节跳动大模型后训练相关负责人朱文佳在现场做了分享。朱文佳坦言，在这一次的 AI 浪潮中，“ 我们目前没跑在最前面 ”。“客观来讲，我们和 Frontier Labs 还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。” 朱文佳认为， 未来国产卡可能会为大规模训练提供关键支撑 。“我们很早也有相关探索，比如去年开源的 Seed-OSS 系列模型，其预训练就是在国产卡上完成的。这个过程帮助我们积累了大量经验， 也将助力我们在下一代国产卡上进行更大规模的训练 。” 据路透社 12 月 2 日报道 ，四位知情人士透露，中国科技巨头腾讯、阿里巴巴和字节跳动将他们 2027 年预算中用于英伟达芯片和计算服务的 部分资金转向了国内替代产品 。",
+      "score": 95,
+      "original_title": "",
+      "translated": false,
+      "priority": 60,
+      "uid": "761945f4cbe8"
+    },
+    {
+      "title": "人类/克劳德：投资公益",
       "link": "https://www.anthropic.com/news/public-benefit-fund",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-05T07:03:23+00:00",
-      "summary": "今天，我们将Anthropic公司的一部分股份投入Anthropic公益基金，这是一个全资拥有的新实体，其结构会随着公司成长而增加股权。经股东批准后，今天将承诺5%的Anthropic股份，并且在公司价值超过设定基线的每增长50%时，董事会可酌情增加额外2%的股份。",
+      "published": "2026-12-06T06:53:14+00:00",
+      "summary": "今天，我们将 Anthropic 的部分股份捐赠给 Anthropic 公共福利基金，这是一个新的全资实体，其结构会随着公司的发展而增加股份。 经股东批准，今天将承诺认购 5% 的 Anthropic 股份，公司价值每增加 50%，董事会可酌情增持 2%。",
       "score": 60,
       "original_title": "Anthropic / Claude：Investing in the public benefit",
       "translated": true,
@@ -57,64 +70,51 @@
       "uid": "c34aebdbb449"
     },
     {
-      "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂工作流程",
-      "link": "https://openai.com/business/customer-stories/intuit",
+      "title": "扩大加州公务员的人工智能使用范围",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "Intuit 和 OpenAI 构建 NightFalcon 以保障复杂工作流程的安全。NightFalcon 将 Intuit 的业务背景与 OpenAI 的网络能力相结合，以自动化调查并指导整改。87% 的 NightFalcon 发现被确认是已修复的漏洞，其余则被评估为良性。随着 AI 加速代码生成，跨系统跟踪漏洞可能变得更加困难，并且...",
+      "published": "2026-12-04T16:00:00+00:00",
+      "summary": "扩大加州公务员的人工智能使用范围一项新的全州范围协议使州和地方政府雇员可以使用 OpenAI 的技术，以支持他们代表加州人民的工作。 今天，OpenAI for Government 宣布与加利福尼亚州建立新的合作伙伴关系，以便为加利福尼亚州和地方政府的工作人员提供我们的人工智能工具。",
       "score": 60,
-      "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "original_title": "Expanding AI access for California’s public servants",
       "translated": true,
       "priority": 0,
-      "uid": "4ce05c24f79e"
+      "uid": "cefa0ef5ca9a"
     },
     {
-      "title": "英国 AI 大臣建议英国人开设两个银行账号",
-      "link": "https://www.solidot.org/story?sid=86080",
-      "source": "Solidot·通信",
+      "title": "16GB RAM 版树莓派 5 已涨至 385 美元达到上市价格 3.2 倍，官方回应称系板载 LPDDR4X 成本上升所致",
+      "link": "https://www.ithome.com/1/037/659.htm",
+      "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-12-04T14:17:16+00:00",
-      "summary": "英国 AI 大臣 Kanishka Narayan 建议英国民众开设第二个银行账号以应对 AI 辅助的网络攻击或由此导致的 IT 故障，避免出问题后无法取款。Narayan 称他自己就有两个银行账号去增强应对风险的能力，建议其他人也这么做。问题是如果两个银行使用相同的 IT 系统，那么一家银行发生问题，显然另一家银行也会出现相同问题。如果一个人持有的两个账号所属银行有关联关系，他们应对风险的能力并未因此增强。居民应尽量选择不同的银行卡支付网络，如果一个账号属于 Visa 卡，那么另一个账号不妨考虑选择万事达卡。",
-      "score": 50,
+      "published": "2026-12-06T05:29:22+00:00",
+      "summary": "IT之家 12 月 6 日消息，树莓派（Raspberry Pi）单板计算机近年来持续受到内存价格上涨影响， 16GB 内存版 Raspberry Pi 5 售价如今已达到 385 美元 （IT之家注：现汇率约合 2,574 元人民币） ，已是 2025 年 1 月上市时 120 美元 （现汇率约合 802.3 元人民币） 售价的 3.对此，树莓派回应外媒 engadget 称，相应机型价格上涨主要源于焊接在主板上的 LPDDR4X 内存成本大幅攀升。过去一年，相关内存价格已经上涨约 7 倍。随着内存厂商将产能转向 AI 数据中心，传统内存供应受到挤压，迫使树莓派自 2025 年 12 月以来多次上调 16GB 版本售价 。事实上，低内存容量版本受到的影响相对较小。1GB 版本上市以来基本维持在 45 美元 （现汇率约合 300.",
+      "score": 55,
       "original_title": "",
       "translated": false,
       "priority": 25,
-      "uid": "87a6d7ba6ea5"
+      "uid": "1338af6e99b9"
     },
     {
-      "title": "亚马逊限制销售 AI 玩具",
-      "link": "https://www.solidot.org/story?sid=86077",
-      "source": "Solidot·通信",
-      "category": "通信与安防",
-      "published": "2026-12-04T09:31:26+00:00",
-      "summary": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必须先提供证据证明该玩具：(1)符合相关隐私保护法律和适合儿童年龄的设计规范，（2）具备儿童安全与隐私保护功能，如专为儿童设计的内容过滤机制、允许对儿童的活动、限制及内容进行管控的家长控制功能，以及允许家长审核和删除其子女个人数据的功能。亚马逊表示新政策适用于面向 14 岁以下儿童、利用生成式 AI 根据儿童的语音、文字、绘画、照片或手势，生成全新的、非重复性响应或内容的产品。",
-      "score": 35,
-      "original_title": "",
-      "translated": false,
-      "priority": 15,
-      "uid": "a309ee7d917f"
-    },
-    {
-      "title": "【IT之家开箱】华为鸿蒙一亿感恩有礼实体纪念章图赏：铜材质打造、426 克重量，纪念 HarmonyOS 里程碑时刻",
-      "link": "https://www.ithome.com/1/037/381.htm",
+      "title": "加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍",
+      "link": "https://www.ithome.com/1/037/622.htm",
       "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-12-05T04:24:59+00:00",
-      "summary": "IT之家 12 月 5 日消息，华为 今天开启华为鸿蒙一亿感恩有礼实体纪念章领取活动 ，目前IT之家已收到了这款纪念徽章，接下来就给大家带来图赏。 该纪念章外盒厚实，具有一定质感，正面为华为烫金 Logo，背面印有制造信息，其生产商为深圳国宝造币有限公司，盒子尺寸为 155x149x30mm。 打开盒子后即可看到纪念章本体，其采用铜材质打造，整体做工精致，正面印有“鸿蒙生态里程碑壹亿用户纪念”字样。纪念章背面印有 “星河璀璨 因你闪耀 万象新生 与你同行”字样 ，下方为华为 Logo。IT之家实测重量 426g。 以上，就是鸿蒙一亿感恩有礼实体纪念章图赏内容，本次实体纪念章领取活动中报名成功的用户可以在 12 月 31 日 20:00 前在当地报名门店领取。",
-      "score": 30,
+      "published": "2026-12-06T03:59:52+00:00",
+      "summary": "IT之家 12 月 6 日消息，当地时间 2026 年 12 月 3 日，加州公用事业委员会（CPUC）投票通过相关决议后，为特斯拉、Zoox 和 Waymo 在加州机场提供无人自动驾驶载客服务扫清了障碍。本次投票结果为全票 5:0 通过，委员会正式出台 D.26-12-001 决议，该决议为其批准的所有自动驾驶汽车项目在各地机场的出租车客运服务提供了支持并打开了大门。细读决议与各方意见可以发现，委员会更偏向自动驾驶运营商，而非传统包车服务商，同时把最终决定权留给各个机场。此前，部分项目被限制或禁止提供机场接送，其中就包括无人试点项目（Driverless Pilot）。新规生效后，有人试点、无人试点、有人商业化部署、无人商业化部署四类项目，只要获得对应机场管理方许可，都可以同时提供接机和送机服务。依据第 157-E 号通用指令，机场方面的许可仍是首要前提。",
+      "score": 50,
       "original_title": "",
       "translated": false,
-      "priority": 10,
-      "uid": "655b0f70aedb"
+      "priority": 35,
+      "uid": "0162529c3231"
     },
     {
-      "title": "三大双子座假期趋势——以及尝试的提示",
+      "title": "双子座的 3 个假期趋势 — 以及尝试的提示",
       "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-03T14:00:00+00:00",
-      "summary": "三个角度的卡片并排摆放：左边是一棵树下包好的节日礼物，中间是一个人用智能手机拍摄烹饪食材，右边是一扇飞机窗户望出去的城市景观，并带有文本提示。",
+      "summary": "三张并排的倾斜卡片叠加在一起：左边是树下包装好的节日礼物，中间是一个人用智能手机拍摄烹饪食材的照片，右边是从飞机窗口看到的城市景观，并带有文字提示。",
       "score": 20,
       "original_title": "3 Gemini holiday trends — and prompts to try",
       "translated": true,
@@ -122,51 +122,51 @@
       "uid": "3e01ee83bd3e"
     },
     {
-      "title": "张雪机车新工厂正式动工，达产后预计年产摩托车 50 万辆、年产值突破百亿元",
-      "link": "https://www.ithome.com/1/037/391.htm",
+      "title": "影石推出 Insta360 双感遮光睡眠眼罩，84.5 元",
+      "link": "https://www.ithome.com/1/037/654.htm",
       "source": "IT之家·出行",
       "category": "健康生活",
-      "published": "2026-12-05T06:07:53+00:00",
-      "summary": "IT之家 12 月 5 日消息，据张雪机车官方公众号，张雪机车工厂开工活动于今天（5 日）正式举行，标志着张雪机车在产能扩张与全球战略布局上迈出重要一步。 该工厂拥有智能化产线、一流实验室等设施，工厂全面达产后，预计将实现 年产摩托车 50 万辆 ，年产值将 突破 100 亿元 。 IT之家从官方公布的数据获悉，基地计划投资 9.5 亿元，占地面积可达 186.5 亩，拟建厂房及配套设施 19.5 万平方米。计划方面，工厂将于 2027 年底建成，并于 2028 年初实现生产基地搬迁入住，同年年中办公与研发全面就位。 据悉，11 月 11 日， 张雪机车官方宣布第 10 万台机车正式下线 。根据张雪官方说明，第一台张雪机车于 2025 年 3 月下线，同年 7 月第一万台机车下线，直到第 10 万台下线，共经历一年零九个月。 据IT之家 9 月 19 日报道 ，在第二十四届中国国际摩托车博览会上，张雪机车创始人张雪透露，夺冠后摩托车热销，原计划 2026 年产量为 5~6 万台，已提前在 8 月完成，预计到年末能完成 10 万台产量。",
+      "published": "2026-12-06T04:42:50+00:00",
+      "summary": "IT之家 12 月 6 日消息，影石现已在京东上架 Insta360 双感遮光睡眠眼罩，定价为 84.5 元。 京东 影石 Insta360 双感遮光睡眠眼罩 84.5 元 直达链接 该产品采用双面材质设计，一面为浅灰白色绒毛质地，另一面为深色面料，整体呈长条环绕式结构，鼻梁处设有贴合弧度，佩戴时可环绕头部固定。其结合冰丝与莫代尔等材质，兼顾不同季节与体感需求，同时通过环绕式设计与轻压结构帮助遮挡光线并减少环境音干扰。 官方强调，该眼罩采用加长环绕裁剪方案，搭配静音魔术贴调节固定，在侧睡或仰睡时都能保持贴合，适用于午休、差旅及夜间休息等多种睡眠场景，产品重量约为 50g（±10%），尺寸为 724mm×127mm，IT之家附产品参数：",
       "score": 15,
       "original_title": "",
       "translated": false,
       "priority": 0,
-      "uid": "9db11a67c514"
+      "uid": "c55165526caf"
     },
     {
-      "title": "安克 160W 六合一胶囊桌面充电站发售：4C + 2A、屏幕提供时钟功能，534 元",
-      "link": "https://www.ithome.com/1/037/388.htm",
-      "source": "IT之家·出行",
-      "category": "健康生活",
-      "published": "2026-12-05T05:58:58+00:00",
-      "summary": "IT之家 12 月 5 日消息，安克旗下 Anker 胶囊桌面充电站现已在京东发售，该产品是一款总输出为 160W 的六合一桌面供电设备，定价为 559 元， 首发价 534 元 。 京东 安克 160W 六合一胶囊桌面充电站 券后 534 元 领 25 元券 该产品采用圆润胶囊造型，提供黑、白两种配色，表面触感细腻。产品含底座尺寸为 128×102.46×54.26mm，净重 653g。正面配备 2 英寸仰角设计彩屏，可实时显示各口功率，同时提供时钟样式、自定义屏保、日程提醒与每日首次唤醒随机动画功能。 该机侧面配备一根 0.7 米 100W USB-C 线缆及一根 1 米 100W USB-C 线缆，背面提供 1 个 USB-C 100W、1 个 USB-C 15W、2 个 USB-A 12W 接口。 官方强调，用户可通过配套应用设定昼夜自适应护机时段，夜间切换为低功率模式以延缓电池健康衰减，联动手机后还可在适配的 iPhone 灵动岛上双端查看状态。 IT之家附产品参数：",
-      "score": 15,
-      "original_title": "",
-      "translated": false,
-      "priority": 0,
-      "uid": "f80f15a8ecc4"
-    },
-    {
-      "title": "一份新的太空采矿报告发现，地球的矿石胜过大多数小行星",
-      "link": "https://oilprice.com/Metals/Commodities/Earths-Ores-Beat-Most-Asteroids-a-New-Space-Mining-Report-Finds.html",
+      "title": "特朗普官员声称美国可以从离奇的卢克石油公司交易中获得 3.5B 美元",
+      "link": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-04T21:00:00+00:00",
-      "summary": "Interlune，这家位于西雅图的初创公司尚未在月球上实现任何着陆，它表示已持有近5亿美元的有约束力协议，用于销售氦-3，一种它计划从月球土壤中采集的同位素。据该公司七月发布的声明，大多数买家都是制造保持量子计算机低温的冰箱的公司。",
+      "published": "2026-12-05T22:00:00+00:00",
+      "summary": "最近宣布的一项以美国为首的财团提议购买俄罗斯受制裁石油巨头卢克石油公司国际资产的交易可能会产生超过 3 美元的收益。 美联社本周援引两名高级政府官员的话报道称，如果该法案获得通过，美国将获得 50 亿美元的资金。",
       "score": 15,
-      "original_title": "Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds",
+      "original_title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
       "translated": true,
       "priority": 0,
-      "uid": "6b95b0be1a64"
+      "uid": "5bb4b7a62267"
     },
     {
-      "title": "潜在的政府关门可能扰乱假期旅行",
+      "title": "特朗普的太阳能镇压引发了共和党日益增长的反对",
+      "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-05T16:00:00+00:00",
+      "summary": "特朗普总统自去年上台以来一直青睐化石燃料和核电，同时批评可再生能源的发展。 在过去的两年里，特朗普试图通过各种行政命令以及作为其“美丽法案”的一部分改革能源部门来限制绿色能源的部署。 虽然他主要关注取消风电项目，但太阳能项目也...",
+      "score": 15,
+      "original_title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
+      "translated": true,
+      "priority": 0,
+      "uid": "19834be66912"
+    },
+    {
+      "title": "潜在的政府关门可能会破坏假期旅行",
       "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
       "source": "CNBC",
       "category": "A股与宏观",
       "published": "2026-12-04T19:44:58+00:00",
-      "summary": "国会只有一周时间为政府提供资金，否则将面临关闭风险，而旅游业警告称，资金中断可能破坏原本有望成为稳定年末的局面。“我们竟然又要讨论这个问题，这是不可接受的。数百万美国人在这个假期季节旅行，与最重要的人在一起，而他们最不需要的就是华盛顿破坏这些计划……”",
+      "summary": "国会只有一周的时间为政府提供资金，否则将面临政府关门的风险，而旅游业则警告称，资金短缺可能会破坏今年的稳定收官。 “我们再次进行这样的对话是不可接受的。数以百万计的美国人在这个假期旅行，与最重要的人在一起，他们最不需要的就是华盛顿制定这些计划......",
       "score": 15,
       "original_title": "Potential government shutdown could derail holiday travel",
       "translated": true,
@@ -174,38 +174,12 @@
       "uid": "e7bf77ed06a4"
     },
     {
-      "title": "美国石油和天然气钻机数量仍然停滞不前",
-      "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-04T18:32:00+00:00",
-      "summary": "根据贝克休斯周五发布的新数据，美国用于石油和天然气的活跃钻井平台总数连续第二周保持不变。美国的总钻井平台数量保持在607台，比去年同期增加了58台。数据还显示，最新报告期内活跃的石油钻井平台数量维持在470台。",
-      "score": 15,
-      "original_title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
-      "translated": true,
-      "priority": 0,
-      "uid": "5a594c09f088"
-    },
-    {
-      "title": "英国最大的未开发油田面临新的延迟",
-      "link": "https://oilprice.com/Energy/Energy-General/Britains-Biggest-Undeveloped-Oilfield-Faces-Fresh-Delays.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-04T17:00:00+00:00",
-      "summary": "安迪·伯纳姆已被警告称，反对北海罗斯班克油田的钻探项目将构成“姿态政治”，因为该决定将被推迟到新的一年。周三的报道称，能源大臣米亚塔·法恩布勒将不会在2027年前对罗斯班克作出公告。政府已被警告，如果未能批准这一重要钻探油田，可能会导致...",
-      "score": 15,
-      "original_title": "Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays",
-      "translated": true,
-      "priority": 0,
-      "uid": "b3e861b6ca41"
-    },
-    {
-      "title": "YouTube 将支付 4.15 亿美元以多年度协议播放奥斯卡金像奖",
+      "title": "YouTube 将斥资 4.15 亿美元转播奥斯卡颁奖典礼，签订多年协议",
       "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
       "source": "CNBC",
       "category": "A股与宏观",
       "published": "2026-12-03T23:08:47+00:00",
-      "summary": "根据最近披露的一份财务报表，谷歌旗下的YouTube将支付美国电影艺术与科学学院4.15亿美元，作为多年版权协议的一部分，用于流媒体播放奥斯卡颁奖典礼。该协议将YouTube确立为从2029年到2033年该颁奖典礼的播放平台，此前已于去年12月首次宣布。当时未披露财务条款。",
+      "summary": "根据最近披露的一份财务报表，谷歌旗下的 YouTube 将向美国电影艺术与科学学院支付 4.15 亿美元，作为奥斯卡颁奖典礼多年转播权协议的一部分。 该协议最初于去年 12 月宣布，决定将 YouTube 作为 2029 年至 2033 年颁奖典礼的举办地。 当时并未披露财务条款。",
       "score": 15,
       "original_title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
       "translated": true,
@@ -213,12 +187,12 @@
       "uid": "8c6472c63777"
     },
     {
-      "title": "在 Gemini API 中引入对话中途指令",
+      "title": "在 Gemini API 中引入对话中指令",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-03T18:00:00+00:00",
-      "summary": "在 Gemini API 中引入对话中期指令 今天，通过 Interactions API，Gemini API 预览版提供了对话中期的系统指令和工具更改。这使得代理能够在会话进行中适应新的规则和工具，而无需重新阅读整个对话或增加成本。长期运行的代理通常需要处理几十次甚至上百次的对话轮次。",
+      "summary": "在 Gemini API 中引入对话中指令 今天，对话中系统指令和工具更改可通过交互 API 在 Gemini API 中预览。 这使得代理可以在会话中适应新的规则和工具，而无需重新阅读整个对话或增加成本。 长期运行的代理通常会工作数十甚至数百轮。",
       "score": 15,
       "original_title": "Introducing mid-conversation instructions in the Gemini API",
       "translated": true,
@@ -226,12 +200,12 @@
       "uid": "03467cec2004"
     },
     {
-      "title": "我们在2026年11月宣布的最新人工智能新闻",
+      "title": "我们于 2026 年 11 月公布的最新 AI 新闻",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-03T17:00:00+00:00",
-      "summary": "我们在2026年11月宣布的最新人工智能新闻 在过去20多年里，我们一直在投资机器学习和人工智能研究、工具以及基础设施，以构建能让更多人日常生活更美好的产品。谷歌各团队正在探索在医疗、危机应对和教育等广泛领域释放人工智能益处的方法。为了让您了解我们的最新进展，我们正在定期进行汇报...",
+      "summary": "我们于 2026 年 11 月宣布的最新人工智能新闻 20 多年来，我们一直投资于机器学习和人工智能研究、工具和基础设施，以打造让更多人的日常生活变得更美好的产品。 Google 的团队正在研究如何释放人工智能在医疗保健、危机应对和教育等广泛领域的优势。 为了让您随时了解我们的进展，我们正在定期进行一轮......",
       "score": 15,
       "original_title": "The latest AI news we announced in November 2026",
       "translated": true,
@@ -239,17 +213,17 @@
       "uid": "06a0f20649b8"
     },
     {
-      "title": "阿利吉恩航空将安装亚马逊Leo Wi-Fi，成为美国最后一家增加机上互联网服务的主要航空公司",
-      "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
-      "source": "CNBC",
-      "category": "A股与宏观",
-      "published": "2026-12-02T19:07:17+00:00",
-      "summary": "Allegiant Air 计划安装亚马逊 Leo 作为其 Wi-Fi 提供商，并免费提供该服务，因为即使是低成本航空公司也面临提供快速机上互联网的压力。Allegiant 是最后一家提供此服务的主要美国航空公司。今年早些时候与之合并的 Sun Country 和 Allegiant 之前都未提供机上 Wi-Fi 服务。Allegiant 周三早些时候表示，Wi-Fi 将于 2028 年开始提供。",
-      "score": 15,
-      "original_title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+      "title": "随着欧洲关闭其市场，俄罗斯接近通往中国的第二条天然气路线",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-06T00:00:00+00:00",
+      "summary": "俄罗斯天然气工业股份公司预计将于 2027 年 1 月开通第二条通往中国的管道路线，同月欧盟对俄罗斯液化天然气的禁令全面生效。 12月1日，俄罗斯天然气工业股份公司官员宣布，全长828公里的别洛戈尔斯克-哈巴罗夫斯克管道已完成98. 5%，并已两端连接。 一旦投入使用，它将让俄罗斯天然气工业股份公司能够灵活地利用东西伯利亚和萨哈林岛附近的油田来为其大型石油公司提供供应。",
+      "score": 10,
+      "original_title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
       "translated": true,
       "priority": 0,
-      "uid": "cecd56343551"
+      "uid": "ced7f77ebadd"
     }
   ],
   "market": {
@@ -400,38 +374,19 @@
         "source": "新浪行业"
       }
     ],
-    "policy_news": [
-      {
-        "title": "中国进出口银行董事长陈怀宇：以更有力政策性金融服务，支持促进新质产业链供应链高质量发展",
-        "link": "https://finance.sina.com.cn/hy/hyjz/2026-12-05/doc-inkcaakt4756292.shtml",
-        "level": "高",
-        "tag": "政策"
-      }
-    ],
+    "policy_news": [],
     "industry_news": [
       {
-        "title": "工商银行副行长姚明德：从识别资产到识别价值，提升金融发现价值能力",
-        "link": "https://finance.sina.com.cn/hy/hyjz/2026-12-05/doc-inkcaakt4804216.shtml",
+        "title": "渣打数字银行服务大面积中断",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcemsp7676968.shtml",
         "level": "中",
         "tag": "行业"
       }
     ],
     "market_news": [
       {
-        "title": "工银安盛人寿王都富：以党建引领品牌建设，走好合资金融机构特色路径",
-        "link": "https://finance.sina.com.cn/hy/hyjz/2026-12-05/doc-inkcaaky4995718.shtml",
-        "level": "中",
-        "tag": "股市"
-      },
-      {
-        "title": "黄洪：立足保险资金优势作用，更好支持新质生产力发展",
-        "link": "https://finance.sina.com.cn/hy/hyjz/2026-12-05/doc-inkcaakt4776584.shtml",
-        "level": "中",
-        "tag": "股市"
-      },
-      {
-        "title": "美股将开启23小时交易：韩国券商加紧改造系统 市场担忧资金外流",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazwav4828912.shtml",
+        "title": "CoreWeave敲定43亿美元GPU抵押贷款，为AI基础设施扩张提供资金",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcemsp7695077.shtml",
         "level": "中",
         "tag": "股市"
       }
@@ -442,20 +397,20 @@
     "bias": "偏空",
     "volume_note": "量能：两市合计约 20233 亿元（接口口径），成交偏活跃",
     "sector_note": "行业分化：偏强 暂无；偏弱 金融行业、煤炭行业、供水供气",
-    "tip": "一条政策新闻短期可能反应过度，等市场消化1-3天再判断方向",
+    "tip": "今天涨不代表明天涨，A股短期走势受情绪影响很大",
     "errors": [
       "东财行业板块失败: HTTP Error 502: Bad Gateway"
     ]
   },
   "learning": {
-    "title": "T+1 是什么",
-    "body": "A股当天买进，最早第二天才能卖。所以冲动追高的容错更低——买之前先问自己：逻辑还在吗，还是只是看着涨？",
+    "title": "满仓的代价",
+    "body": "现金几乎为0时，回调里没有子弹加仓。新手版仓位：核心防御60–70%，成长卫星20–30%，现金尽量留10–20%。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "血压小计",
-    "text": "今儿聊【血压小计】。坐一天跟焊在椅子上似的，心血管在心里敲锣：该运动了！你说忙，它说行，那我先升高点；你说回头，它说回头是岸，岸上是跑步机。社会经验：指标不吓人的时候最该吓人——等它吓人，你就只剩吓自己了。"
+    "topic": "机油保养",
+    "text": "今儿聊【机油保养】。NWG150说明书写六千公里一换，你心里写“再挺挺”。车不说话，缸里知道；等它说话，说话的方式通常是异响。社会经验：省下的机油钱，最后都会变成修理厂的茶位费。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [

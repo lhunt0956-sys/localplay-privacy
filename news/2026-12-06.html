@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hunt 每日简报</title>
+  <style>
+    :root {
+      --ink: #1a1f2e;
+      --muted: #5c6578;
+      --paper: #f6f3ec;
+      --panel: rgba(255,255,255,0.78);
+      --accent: #0e7c66;
+      --line: rgba(26,31,46,0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #d7efe8 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #f2e6c9 0%, transparent 50%),
+        linear-gradient(180deg, #eef2f0 0%, var(--paper) 40%, #ebe6dc 100%);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    header {
+      margin-bottom: 36px;
+      animation: rise 0.7s ease both;
+    }
+    .brand {
+      font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin: 0 0 10px;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 36em;
+    }
+    .cat {
+      background: var(--panel);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      animation: rise 0.8s ease both;
+    }
+    .humor, .learning, .market {
+      border-color: rgba(14,124,102,0.25);
+      background: linear-gradient(180deg, rgba(14,124,102,0.08), var(--panel));
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    li:first-child { border-top: 0; padding-top: 0; }
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      line-height: 1.45;
+    }
+    a:hover { color: var(--accent); }
+    .meta {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .sum {
+      margin: 10px 0 0;
+      color: #3d4556;
+      font-size: 0.95rem;
+      line-height: 1.75;
+      white-space: normal;
+    }
+    .disclaimer {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.6;
+    }
+    .errors {
+      margin-top: 24px;
+      color: #8a5a00;
+      font-size: 0.9rem;
+    }
+    .empty { color: var(--muted); }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: none; }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="brand">Hunt 每日简报</p>
+      <p class="sub">stock-learning · 通信安防 · ChatGPT/Claude · 健康 · 2026年12月06日 14:52 · 共 17 条</p>
+    </header>
+    <section class="cat market"><h2>📈 A股晨间雷达</h2><p class='sum'><strong>结论：</strong>今日整体倾向 偏空；量能：两市合计约 20233 亿元（接口口径），成交偏活跃；行业分化：偏强 暂无；偏弱 金融行业、煤炭行业、供水供气</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 指数</h3><ul><li><strong>上证指数</strong> 3618.69 <span style='color:#b42318'>-1.24%</span> · 约9342亿</li><li><strong>深证成指</strong> 10701.06 <span style='color:#b42318'>-3.03%</span> · 约10891亿</li><li><strong>创业板指</strong> 2354.09 <span style='color:#b42318'>-4.48%</span> · 约2248亿</li><li><strong>沪深300</strong> 4005.79 <span style='color:#b42318'>-1.33%</span> · 约5302亿</li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 你关注的板块</h3><ul><li><strong>金融/银行 · 金融行业</strong> <span style='color:#b42318'>-0.59%</span><div class='meta'>对应工商银行，关注净息差与分红</div></li><li><strong>煤炭 · 煤炭行业</strong> <span style='color:#b42318'>-2.01%</span><div class='meta'>对应中国神华，关注煤价与高股息逻辑</div></li><li><strong>电力/公用 · 供水供气</strong> <span style='color:#b42318'>-2.23%</span><div class='meta'>对应长江电力，关注来水与股息稳定性</div></li><li><strong>半导体/电子 · 电子器件</strong> <span style='color:#b42318'>-3.87%</span><div class='meta'>对应半导体ETF，关注景气与政策</div></li><li><strong>石油 · 石油行业</strong> <span style='color:#b42318'>-4.27%</span><div class='meta'>能源价格联动，影响通胀与高股息板块风险偏好</div></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>持仓快照</h3><ul><li><strong>中国神华</strong>（601088） 现价 49.660 · 盈亏 <span style='color:#0e7c66'>+1793.36（+56.53%）</span> · 仓位约 43.5%</li><li><strong>长江电力</strong>（600900） 现价 31.150 · 盈亏 <span style='color:#0e7c66'>+418.59（+15.52%）</span> · 仓位约 27.3%</li><li><strong>工商银行</strong>（601398） 现价 9.160 · 盈亏 <span style='color:#0e7c66'>+870.48（+46.36%）</span> · 仓位约 24.1%</li><li><strong>半导体ETF</strong>（159995） 现价 0.902 · 盈亏 <span style='color:#b42318'>-137.60（-43.27%）</span> · 仓位约 1.6%</li><li><strong>300ETF</strong>（510300） 现价 4.080 · 盈亏 <span style='color:#b42318'>-89.00（-17.91%）</span> · 仓位约 3.6%</li><li>新能源ETF博时（516580）：暂无报价</li></ul><p class='sum'>持仓合计约 11417.40 元，浮动盈亏约 +2855.83 元。</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>政策面 · 值得关注</h3><ul><li>今日暂无高相关条目</li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 相关资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcemsp7676968.shtml' target='_blank' rel='noopener'>渣打数字银行服务大面积中断</a></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 市场资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcemsp7695077.shtml' target='_blank' rel='noopener'>CoreWeave敲定43亿美元GPU抵押贷款，为AI基础设施扩张提供资金</a></li></ul><p class='sum'>新手提醒：今天涨不代表明天涨，A股短期走势受情绪影响很大</p></section>
+    
+    <section class="cat"><h2>A股与宏观</h2><ul><li><a href="https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html" target="_blank" rel="noopener">潜在的政府关门可能会破坏假期旅行</a><div class="meta">CNBC · 12-05 03:44</div><p class="sum">国会只有一周的时间为政府提供资金，否则将面临政府关门的风险，而旅游业则警告称，资金短缺可能会破坏今年的稳定收官。 “我们再次进行这样的对话是不可接受的。数以百万计的美国人在这个假期旅行，与最重要的人在一起，他们最不需要的就是华盛顿制定这些计划......</p></li><li><a href="https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html" target="_blank" rel="noopener">YouTube 将斥资 4.15 亿美元转播奥斯卡颁奖典礼，签订多年协议</a><div class="meta">CNBC · 12-04 07:08</div><p class="sum">根据最近披露的一份财务报表，谷歌旗下的 YouTube 将向美国电影艺术与科学学院支付 4.15 亿美元，作为奥斯卡颁奖典礼多年转播权协议的一部分。 该协议最初于去年 12 月宣布，决定将 YouTube 作为 2029 年至 2033 年颁奖典礼的举办地。 当时并未披露财务条款。</p></li></ul></section><section class="cat"><h2>能源与电力</h2><ul><li><a href="https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html" target="_blank" rel="noopener">特朗普官员声称美国可以从离奇的卢克石油公司交易中获得 3.5B 美元</a><div class="meta">OilPrice · 12-06 06:00</div><p class="sum">最近宣布的一项以美国为首的财团提议购买俄罗斯受制裁石油巨头卢克石油公司国际资产的交易可能会产生超过 3 美元的收益。 美联社本周援引两名高级政府官员的话报道称，如果该法案获得通过，美国将获得 50 亿美元的资金。</p></li><li><a href="https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html" target="_blank" rel="noopener">特朗普的太阳能镇压引发了共和党日益增长的反对</a><div class="meta">OilPrice · 12-06 00:00</div><p class="sum">特朗普总统自去年上台以来一直青睐化石燃料和核电，同时批评可再生能源的发展。 在过去的两年里，特朗普试图通过各种行政命令以及作为其“美丽法案”的一部分改革能源部门来限制绿色能源的部署。 虽然他主要关注取消风电项目，但太阳能项目也...</p></li><li><a href="https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html" target="_blank" rel="noopener">随着欧洲关闭其市场，俄罗斯接近通往中国的第二条天然气路线</a><div class="meta">OilPrice · 12-06 08:00</div><p class="sum">俄罗斯天然气工业股份公司预计将于 2027 年 1 月开通第二条通往中国的管道路线，同月欧盟对俄罗斯液化天然气的禁令全面生效。 12月1日，俄罗斯天然气工业股份公司官员宣布，全长828公里的别洛戈尔斯克-哈巴罗夫斯克管道已完成98. 5%，并已两端连接。 一旦投入使用，它将让俄罗斯天然气工业股份公司能够灵活地利用东西伯利亚和萨哈林岛附近的油田来为其大型石油公司提供供应。</p></li></ul></section><section class="cat"><h2>通信与安防</h2><ul><li><a href="https://www.ithome.com/1/037/614.htm" target="_blank" rel="noopener">字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑</a><div class="meta">IT之家·通信安防 · 12-06 11:03</div><p class="sum">IT之家 12 月 6 日消息， 2026 字节跳动奖学金颁奖典礼于 12 月 3 日在北京举行 ，字节跳动大模型后训练相关负责人朱文佳在现场做了分享。朱文佳坦言，在这一次的 AI 浪潮中，“ 我们目前没跑在最前面 ”。“客观来讲，我们和 Frontier Labs 还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。” 朱文佳认为， 未来国产卡可能会为大规模训练提供关键支撑 。“我们很早也有相关探索，比如去年开源的 Seed-OSS 系列模型，其预训练就是在国产卡上完成的。这个过程帮助我们积累了大量经验， 也将助力我们在下一代国产卡上进行更大规模的训练 。” 据路透社 12 月 2 日报道 ，四位知情人士透露，中国科技巨头腾讯、阿里巴巴和字节跳动将他们 2027 年预算中用于英伟达芯片和计算服务的 部分资金转向了国内替代产品 。</p></li><li><a href="https://www.ithome.com/1/037/659.htm" target="_blank" rel="noopener">16GB RAM 版树莓派 5 已涨至 385 美元达到上市价格 3.2 倍，官方回应称系板载 LPDDR4X 成本上升所致</a><div class="meta">IT之家·通信安防 · 12-06 13:29</div><p class="sum">IT之家 12 月 6 日消息，树莓派（Raspberry Pi）单板计算机近年来持续受到内存价格上涨影响， 16GB 内存版 Raspberry Pi 5 售价如今已达到 385 美元 （IT之家注：现汇率约合 2,574 元人民币） ，已是 2025 年 1 月上市时 120 美元 （现汇率约合 802.3 元人民币） 售价的 3.对此，树莓派回应外媒 engadget 称，相应机型价格上涨主要源于焊接在主板上的 LPDDR4X 内存成本大幅攀升。过去一年，相关内存价格已经上涨约 7 倍。随着内存厂商将产能转向 AI 数据中心，传统内存供应受到挤压，迫使树莓派自 2025 年 12 月以来多次上调 16GB 版本售价 。事实上，低内存容量版本受到的影响相对较小。1GB 版本上市以来基本维持在 45 美元 （现汇率约合 300.</p></li><li><a href="https://www.ithome.com/1/037/622.htm" target="_blank" rel="noopener">加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍</a><div class="meta">IT之家·通信安防 · 12-06 11:59</div><p class="sum">IT之家 12 月 6 日消息，当地时间 2026 年 12 月 3 日，加州公用事业委员会（CPUC）投票通过相关决议后，为特斯拉、Zoox 和 Waymo 在加州机场提供无人自动驾驶载客服务扫清了障碍。本次投票结果为全票 5:0 通过，委员会正式出台 D.26-12-001 决议，该决议为其批准的所有自动驾驶汽车项目在各地机场的出租车客运服务提供了支持并打开了大门。细读决议与各方意见可以发现，委员会更偏向自动驾驶运营商，而非传统包车服务商，同时把最终决定权留给各个机场。此前，部分项目被限制或禁止提供机场接送，其中就包括无人试点项目（Driverless Pilot）。新规生效后，有人试点、无人试点、有人商业化部署、无人商业化部署四类项目，只要获得对应机场管理方许可，都可以同时提供接机和送机服务。依据第 157-E 号通用指令，机场方面的许可仍是首要前提。</p></li></ul></section><section class="cat"><h2>头部AI动态</h2><ul><li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">OpenAI 和 Anthropic 关于密码学最新进展的联合声明</a><div class="meta">OpenAI / ChatGPT · 12-05 17:00</div><p class="sum">OpenAI 和 Anthropic 关于密码学最新进展的联合声明 近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。 弱点在于基础数学并且一直存在。 这些发现不会影响 NIST 的后量子标准，也不会构成直接威胁……</p></li><li><a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">人类/克劳德：公告</a><div class="meta">Anthropic / Claude · 12-06 14:53</div><p class="sum">公告 - 2026 年 12 月 5 日 Anthropic 和 OpenAI 关于密码学最新进展的联合声明 我们与 OpenAI 发布了一份关于密码学最新进展的联合声明，包括我们的研究人员在测试未发布模型时分别发现的弱点，以及为什么我们支持美国政府关于快速转向后量子标准的呼吁。</p></li><li><a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/" target="_blank" rel="noopener">CellGemma：预测细胞反应以帮助加速癌症研究</a><div class="meta">Google DeepMind · 12-02 01:01</div><p class="sum">CellGemma：预测细胞反应以帮助加速癌症研究 今天，我们推出 CellGemma，它是 Google DeepMind 的下一代开放基础模型，用于预测细胞对候选治疗的反应。 通过模拟人体细胞对药物的反应，CellGemma 帮助研究人员以虚拟方式筛选数千种药物和基因靶标，并优先考虑最有希望的治疗策略。</p></li><li><a href="https://www.anthropic.com/news/public-benefit-fund" target="_blank" rel="noopener">人类/克劳德：投资公益</a><div class="meta">Anthropic / Claude · 12-06 14:53</div><p class="sum">今天，我们将 Anthropic 的部分股份捐赠给 Anthropic 公共福利基金，这是一个新的全资实体，其结构会随着公司的发展而增加股份。 经股东批准，今天将承诺认购 5% 的 Anthropic 股份，公司价值每增加 50%，董事会可酌情增持 2%。</p></li><li><a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener">扩大加州公务员的人工智能使用范围</a><div class="meta">OpenAI / ChatGPT · 12-05 00:00</div><p class="sum">扩大加州公务员的人工智能使用范围一项新的全州范围协议使州和地方政府雇员可以使用 OpenAI 的技术，以支持他们代表加州人民的工作。 今天，OpenAI for Government 宣布与加利福尼亚州建立新的合作伙伴关系，以便为加利福尼亚州和地方政府的工作人员提供我们的人工智能工具。</p></li></ul></section><section class="cat"><h2>AI与科技</h2><ul><li><a href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/" target="_blank" rel="noopener">双子座的 3 个假期趋势 — 以及尝试的提示</a><div class="meta">Google AI Blog · 12-03 22:00</div><p class="sum">三张并排的倾斜卡片叠加在一起：左边是树下包装好的节日礼物，中间是一个人用智能手机拍摄烹饪食材的照片，右边是从飞机窗口看到的城市景观，并带有文字提示。</p></li><li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener">在 Gemini API 中引入对话中指令</a><div class="meta">Google AI Blog · 12-04 02:00</div><p class="sum">在 Gemini API 中引入对话中指令 今天，对话中系统指令和工具更改可通过交互 API 在 Gemini API 中预览。 这使得代理可以在会话中适应新的规则和工具，而无需重新阅读整个对话或增加成本。 长期运行的代理通常会工作数十甚至数百轮。</p></li><li><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/" target="_blank" rel="noopener">我们于 2026 年 11 月公布的最新 AI 新闻</a><div class="meta">Google AI Blog · 12-04 01:00</div><p class="sum">我们于 2026 年 11 月宣布的最新人工智能新闻 20 多年来，我们一直投资于机器学习和人工智能研究、工具和基础设施，以打造让更多人的日常生活变得更美好的产品。 Google 的团队正在研究如何释放人工智能在医疗保健、危机应对和教育等广泛领域的优势。 为了让您随时了解我们的进展，我们正在定期进行一轮......</p></li></ul></section><section class="cat"><h2>健康生活</h2><ul><li><a href="https://www.ithome.com/1/037/654.htm" target="_blank" rel="noopener">影石推出 Insta360 双感遮光睡眠眼罩，84.5 元</a><div class="meta">IT之家·出行 · 12-06 12:42</div><p class="sum">IT之家 12 月 6 日消息，影石现已在京东上架 Insta360 双感遮光睡眠眼罩，定价为 84.5 元。 京东 影石 Insta360 双感遮光睡眠眼罩 84.5 元 直达链接 该产品采用双面材质设计，一面为浅灰白色绒毛质地，另一面为深色面料，整体呈长条环绕式结构，鼻梁处设有贴合弧度，佩戴时可环绕头部固定。其结合冰丝与莫代尔等材质，兼顾不同季节与体感需求，同时通过环绕式设计与轻压结构帮助遮挡光线并减少环境音干扰。 官方强调，该眼罩采用加长环绕裁剪方案，搭配静音魔术贴调节固定，在侧睡或仰睡时都能保持贴合，适用于午休、差旅及夜间休息等多种睡眠场景，产品重量约为 50g（±10%），尺寸为 724mm×127mm，IT之家附产品参数：</p></li></ul></section>
+    <section class="cat learning"><h2>📚 今日学习点</h2><p class="sum"><strong>满仓的代价</strong>：现金几乎为0时，回调里没有子弹加仓。新手版仓位：核心防御60–70%，成长卫星20–30%，现金尽量留10–20%。</p></section>
+    <section class="cat humor"><h2>😄【郭式一乐】</h2><p class="sum">今儿聊【机油保养】。NWG150说明书写六千公里一换，你心里写“再挺挺”。车不说话，缸里知道；等它说话，说话的方式通常是异响。社会经验：省下的机油钱，最后都会变成修理厂的茶位费。</p></section>
+    <p class="disclaimer">⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。</p>
+    <section class='errors'><h2>抓取提醒</h2><ul><li>东财行业板块失败: HTTP Error 502: Bad Gateway</li><li>36氪: 解析失败 (&lt;unknown&gt;:11:168: not well-formed (invalid token))</li><li>InfoQ 中文: 解析失败 (&lt;unknown&gt;:2:0: syntax error)</li></ul></section>
+    <footer>按 Hunt / stock-learning 过滤 · news-bot 自动生成</footer>
+  </div>
+</body>
+</html>
