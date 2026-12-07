@@ -1,9 +1,22 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2026-12-06T14:52:57.115724+08:00",
+  "generated_at": "2026-12-07T15:25:15.354579+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 17,
+  "count": 15,
   "items": [
+    {
+      "title": "Anthropic / Claude：Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic / Claude",
+      "category": "头部AI动态",
+      "published": "2026-12-07T07:25:33+00:00",
+      "summary": "近几个月来，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的密码学的弱点。 弱点在于基础数学并且一直存在。 这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
+      "score": 70,
+      "original_title": "Anthropic / Claude：Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "translated": true,
+      "priority": 0,
+      "uid": "eb5e85a88dcb"
+    },
     {
       "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -16,19 +29,6 @@
       "translated": true,
       "priority": 0,
       "uid": "4242317cdb10"
-    },
-    {
-      "title": "人类/克劳德：公告",
-      "link": "https://www.anthropic.com/news/announcements",
-      "source": "Anthropic / Claude",
-      "category": "头部AI动态",
-      "published": "2026-12-06T06:53:14+00:00",
-      "summary": "公告 - 2026 年 12 月 5 日 Anthropic 和 OpenAI 关于密码学最新进展的联合声明 我们与 OpenAI 发布了一份关于密码学最新进展的联合声明，包括我们的研究人员在测试未发布模型时分别发现的弱点，以及为什么我们支持美国政府关于快速转向后量子标准的呼吁。",
-      "score": 60,
-      "original_title": "Anthropic / Claude：Announcements",
-      "translated": true,
-      "priority": 0,
-      "uid": "1c262b0ddbb0"
     },
     {
       "title": "CellGemma：预测细胞反应以帮助加速癌症研究",
@@ -44,30 +44,30 @@
       "uid": "fc3583f97db2"
     },
     {
-      "title": "字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑",
-      "link": "https://www.ithome.com/1/037/614.htm",
+      "title": "数据中心融资与审批承压，研究称 AI 新云厂商资本开支预期下调四成",
+      "link": "https://www.ithome.com/1/037/958.htm",
       "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-12-06T03:03:29+00:00",
-      "summary": "IT之家 12 月 6 日消息， 2026 字节跳动奖学金颁奖典礼于 12 月 3 日在北京举行 ，字节跳动大模型后训练相关负责人朱文佳在现场做了分享。朱文佳坦言，在这一次的 AI 浪潮中，“ 我们目前没跑在最前面 ”。“客观来讲，我们和 Frontier Labs 还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。” 朱文佳认为， 未来国产卡可能会为大规模训练提供关键支撑 。“我们很早也有相关探索，比如去年开源的 Seed-OSS 系列模型，其预训练就是在国产卡上完成的。这个过程帮助我们积累了大量经验， 也将助力我们在下一代国产卡上进行更大规模的训练 。” 据路透社 12 月 2 日报道 ，四位知情人士透露，中国科技巨头腾讯、阿里巴巴和字节跳动将他们 2027 年预算中用于英伟达芯片和计算服务的 部分资金转向了国内替代产品 。",
-      "score": 95,
+      "published": "2026-12-07T06:28:27+00:00",
+      "summary": "IT之家 12 月 7 日消息，彭博行业研究最新分析显示，为微软、Meta、Anthropic 等科技巨头提供人工智能算力的新兴云算力企业，到 2030 年的总支出预计将较此前预期缩减约四成，背后原因是数据中心在融资、审批和建设环节接连遭遇难题。CoreWeave Inc.、Nebius Group NV、Nscale Plc、Iren Ltd.这类新兴云算力企业，2027 至 2030 年的资本支出总额预计为 7,548 亿美元 （IT之家注：现汇率约合 5.04 万亿元人民币） ，早前预测值为 1.27 万亿美元 （现汇率约合 8.48 万亿元人民币） 。该估算涵盖专门建造 AI 高性能算力数据中心的开发企业投入。微软、亚马逊公司这类超大规模云厂商，也就是全球头部数据中心运营商，资本开支同样低于此前预期，分别下调 11% 和 2%。",
+      "score": 70,
       "original_title": "",
       "translated": false,
-      "priority": 60,
-      "uid": "761945f4cbe8"
+      "priority": 40,
+      "uid": "245c39db88e9"
     },
     {
-      "title": "人类/克劳德：投资公益",
-      "link": "https://www.anthropic.com/news/public-benefit-fund",
+      "title": "人类/克劳德：公告",
+      "link": "https://www.anthropic.com/news/announcements",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-06T06:53:14+00:00",
-      "summary": "今天，我们将 Anthropic 的部分股份捐赠给 Anthropic 公共福利基金，这是一个新的全资实体，其结构会随着公司的发展而增加股份。 经股东批准，今天将承诺认购 5% 的 Anthropic 股份，公司价值每增加 50%，董事会可酌情增持 2%。",
+      "published": "2026-12-07T07:25:33+00:00",
+      "summary": "公告 - 2026 年 12 月 5 日 Anthropic 和 OpenAI 关于密码学最新进展的联合声明 我们与 OpenAI 发布了一份关于密码学最新进展的联合声明，包括我们的研究人员在测试未发布模型时分别发现的弱点，以及为什么我们支持美国政府关于快速转向后量子标准的呼吁。",
       "score": 60,
-      "original_title": "Anthropic / Claude：Investing in the public benefit",
+      "original_title": "Anthropic / Claude：Announcements",
       "translated": true,
       "priority": 0,
-      "uid": "c34aebdbb449"
+      "uid": "1c262b0ddbb0"
     },
     {
       "title": "扩大加州公务员的人工智能使用范围",
@@ -83,30 +83,30 @@
       "uid": "cefa0ef5ca9a"
     },
     {
-      "title": "16GB RAM 版树莓派 5 已涨至 385 美元达到上市价格 3.2 倍，官方回应称系板载 LPDDR4X 成本上升所致",
-      "link": "https://www.ithome.com/1/037/659.htm",
-      "source": "IT之家·通信安防",
+      "title": "英国 AI 大臣建议英国人开设两个银行账号",
+      "link": "https://www.solidot.org/story?sid=86080",
+      "source": "Solidot·通信",
       "category": "通信与安防",
-      "published": "2026-12-06T05:29:22+00:00",
-      "summary": "IT之家 12 月 6 日消息，树莓派（Raspberry Pi）单板计算机近年来持续受到内存价格上涨影响， 16GB 内存版 Raspberry Pi 5 售价如今已达到 385 美元 （IT之家注：现汇率约合 2,574 元人民币） ，已是 2025 年 1 月上市时 120 美元 （现汇率约合 802.3 元人民币） 售价的 3.对此，树莓派回应外媒 engadget 称，相应机型价格上涨主要源于焊接在主板上的 LPDDR4X 内存成本大幅攀升。过去一年，相关内存价格已经上涨约 7 倍。随着内存厂商将产能转向 AI 数据中心，传统内存供应受到挤压，迫使树莓派自 2025 年 12 月以来多次上调 16GB 版本售价 。事实上，低内存容量版本受到的影响相对较小。1GB 版本上市以来基本维持在 45 美元 （现汇率约合 300.",
-      "score": 55,
-      "original_title": "",
-      "translated": false,
-      "priority": 25,
-      "uid": "1338af6e99b9"
-    },
-    {
-      "title": "加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍",
-      "link": "https://www.ithome.com/1/037/622.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-12-06T03:59:52+00:00",
-      "summary": "IT之家 12 月 6 日消息，当地时间 2026 年 12 月 3 日，加州公用事业委员会（CPUC）投票通过相关决议后，为特斯拉、Zoox 和 Waymo 在加州机场提供无人自动驾驶载客服务扫清了障碍。本次投票结果为全票 5:0 通过，委员会正式出台 D.26-12-001 决议，该决议为其批准的所有自动驾驶汽车项目在各地机场的出租车客运服务提供了支持并打开了大门。细读决议与各方意见可以发现，委员会更偏向自动驾驶运营商，而非传统包车服务商，同时把最终决定权留给各个机场。此前，部分项目被限制或禁止提供机场接送，其中就包括无人试点项目（Driverless Pilot）。新规生效后，有人试点、无人试点、有人商业化部署、无人商业化部署四类项目，只要获得对应机场管理方许可，都可以同时提供接机和送机服务。依据第 157-E 号通用指令，机场方面的许可仍是首要前提。",
+      "published": "2026-12-04T14:17:16+00:00",
+      "summary": "英国 AI 大臣 Kanishka Narayan 建议英国民众开设第二个银行账号以应对 AI 辅助的网络攻击或由此导致的 IT 故障，避免出问题后无法取款。Narayan 称他自己就有两个银行账号去增强应对风险的能力，建议其他人也这么做。问题是如果两个银行使用相同的 IT 系统，那么一家银行发生问题，显然另一家银行也会出现相同问题。如果一个人持有的两个账号所属银行有关联关系，他们应对风险的能力并未因此增强。居民应尽量选择不同的银行卡支付网络，如果一个账号属于 Visa 卡，那么另一个账号不妨考虑选择万事达卡。",
       "score": 50,
       "original_title": "",
       "translated": false,
-      "priority": 35,
-      "uid": "0162529c3231"
+      "priority": 25,
+      "uid": "87a6d7ba6ea5"
+    },
+    {
+      "title": "曜越推出处理器 AIO 液冷 WB360-S，冷头与风扇拥有木纹质感装饰",
+      "link": "https://www.ithome.com/1/037/953.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-07T06:21:13+00:00",
+      "summary": "IT之家 12 月 7 日消息，曜越 (Thermaltake, Tt) 近日在官网上线了处理器 AIO 液冷散热器 WB360-S。其 冷头与风扇采用木纹质感设计 ，为装机注入自然质感。 WB360-S 配备高纯度铜底板、800~2500 RPM 水泵、460mm 橡胶水管、铝制 27mm 厚度冷排、360×120×24 (mm) 一体式连框风扇， 具有 360W TDP 的解热能力 。此外，其 冷头集成段码数显 LCD 屏幕 ，可实时监控处理器状态。 IT之家注意到，曜越在 WB360-S 液冷散热器上提供黑 / 白 2 种配色版本， 价格均为 3,480 新台币 （IT之家注：现汇率约合 704 元人民币） 。",
+      "score": 20,
+      "original_title": "",
+      "translated": false,
+      "priority": 0,
+      "uid": "2fa7a55e1fd7"
     },
     {
       "title": "双子座的 3 个假期趋势 — 以及尝试的提示",
@@ -122,43 +122,43 @@
       "uid": "3e01ee83bd3e"
     },
     {
-      "title": "影石推出 Insta360 双感遮光睡眠眼罩，84.5 元",
-      "link": "https://www.ithome.com/1/037/654.htm",
-      "source": "IT之家·出行",
-      "category": "健康生活",
-      "published": "2026-12-06T04:42:50+00:00",
-      "summary": "IT之家 12 月 6 日消息，影石现已在京东上架 Insta360 双感遮光睡眠眼罩，定价为 84.5 元。 京东 影石 Insta360 双感遮光睡眠眼罩 84.5 元 直达链接 该产品采用双面材质设计，一面为浅灰白色绒毛质地，另一面为深色面料，整体呈长条环绕式结构，鼻梁处设有贴合弧度，佩戴时可环绕头部固定。其结合冰丝与莫代尔等材质，兼顾不同季节与体感需求，同时通过环绕式设计与轻压结构帮助遮挡光线并减少环境音干扰。 官方强调，该眼罩采用加长环绕裁剪方案，搭配静音魔术贴调节固定，在侧睡或仰睡时都能保持贴合，适用于午休、差旅及夜间休息等多种睡眠场景，产品重量约为 50g（±10%），尺寸为 724mm×127mm，IT之家附产品参数：",
-      "score": 15,
-      "original_title": "",
-      "translated": false,
-      "priority": 0,
-      "uid": "c55165526caf"
-    },
-    {
-      "title": "特朗普官员声称美国可以从离奇的卢克石油公司交易中获得 3.5B 美元",
-      "link": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
+      "title": "中国海上风电装机容量突破50吉瓦里程碑",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Offshore-Wind-Power-Capacity-Smashes-Through-50-GW-Milestone.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-05T22:00:00+00:00",
-      "summary": "最近宣布的一项以美国为首的财团提议购买俄罗斯受制裁石油巨头卢克石油公司国际资产的交易可能会产生超过 3 美元的收益。 美联社本周援引两名高级政府官员的话报道称，如果该法案获得通过，美国将获得 50 亿美元的资金。",
+      "published": "2026-12-07T07:15:00+00:00",
+      "summary": "波斯湾石油出口大幅下降...Minesto称其升级版T-Dragon...据彭博社今天援引国家能源局的数据报道，中国海上风电装机容量总计超过50吉瓦，这是该国2030年海上风电装机容量100吉瓦目标的一半。 有 51 个。",
       "score": 15,
-      "original_title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
+      "original_title": "China’s Offshore Wind Power Capacity Smashes Through 50 GW Milestone",
       "translated": true,
       "priority": 0,
-      "uid": "5bb4b7a62267"
+      "uid": "ef4ee7f73e4d"
     },
     {
-      "title": "特朗普的太阳能镇压引发了共和党日益增长的反对",
-      "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
+      "title": "新油轮袭击扰乱市场，油价小幅走高",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-05T16:00:00+00:00",
-      "summary": "特朗普总统自去年上台以来一直青睐化石燃料和核电，同时批评可再生能源的发展。 在过去的两年里，特朗普试图通过各种行政命令以及作为其“美丽法案”的一部分改革能源部门来限制绿色能源的部署。 虽然他主要关注取消风电项目，但太阳能项目也...",
+      "published": "2026-12-07T05:40:36+00:00",
+      "summary": "原油价格下跌，价格下跌……荷兰能源分析师Martien Visser……原油价格在本周初小幅走高，此前一系列下跌反映了中东出口持续反弹的预期。 关于霍尔木兹海峡及其周边地区油轮遇袭的最新报道也支撑了价格。 截至撰写本文时，布伦特原油交易价格为 92 美元。",
       "score": 15,
-      "original_title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
+      "original_title": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets",
       "translated": true,
       "priority": 0,
-      "uid": "19834be66912"
+      "uid": "4329972f5d43"
+    },
+    {
+      "title": "欧洲面临 2022 年以来最严峻的冬季能源考验",
+      "link": "https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-06T20:00:00+00:00",
+      "summary": "随着天然气价格持续上涨，比正常情况更冷的冬季和存储计划不足可能会导致欧洲今年冬季的能源费用上涨。 虽然该地区预计将避免短缺，但许多国家可能会支付更高的天然气价格。 根据国际能源署 (IEA) 的数据，欧洲于 11 月进入冬季供暖季节，天然气储存水平为 2013 年以来的最低水平。",
+      "score": 15,
+      "original_title": "Europe Faces Its Toughest Winter Energy Test Since 2022",
+      "translated": true,
+      "priority": 0,
+      "uid": "047b366fab5f"
     },
     {
       "title": "潜在的政府关门可能会破坏假期旅行",
@@ -172,19 +172,6 @@
       "translated": true,
       "priority": 0,
       "uid": "e7bf77ed06a4"
-    },
-    {
-      "title": "YouTube 将斥资 4.15 亿美元转播奥斯卡颁奖典礼，签订多年协议",
-      "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
-      "source": "CNBC",
-      "category": "A股与宏观",
-      "published": "2026-12-03T23:08:47+00:00",
-      "summary": "根据最近披露的一份财务报表，谷歌旗下的 YouTube 将向美国电影艺术与科学学院支付 4.15 亿美元，作为奥斯卡颁奖典礼多年转播权协议的一部分。 该协议最初于去年 12 月宣布，决定将 YouTube 作为 2029 年至 2033 年颁奖典礼的举办地。 当时并未披露财务条款。",
-      "score": 15,
-      "original_title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
-      "translated": true,
-      "priority": 0,
-      "uid": "8c6472c63777"
     },
     {
       "title": "在 Gemini API 中引入对话中指令",
@@ -211,50 +198,37 @@
       "translated": true,
       "priority": 0,
       "uid": "06a0f20649b8"
-    },
-    {
-      "title": "随着欧洲关闭其市场，俄罗斯接近通往中国的第二条天然气路线",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-06T00:00:00+00:00",
-      "summary": "俄罗斯天然气工业股份公司预计将于 2027 年 1 月开通第二条通往中国的管道路线，同月欧盟对俄罗斯液化天然气的禁令全面生效。 12月1日，俄罗斯天然气工业股份公司官员宣布，全长828公里的别洛戈尔斯克-哈巴罗夫斯克管道已完成98. 5%，并已两端连接。 一旦投入使用，它将让俄罗斯天然气工业股份公司能够灵活地利用东西伯利亚和萨哈林岛附近的油田来为其大型石油公司提供供应。",
-      "score": 10,
-      "original_title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
-      "translated": true,
-      "priority": 0,
-      "uid": "ced7f77ebadd"
     }
   ],
   "market": {
     "indices": [
       {
         "name": "上证指数",
-        "price": 3618.689,
-        "change": -45.3324,
-        "pct": -1.24,
-        "amount_yi": 9341.6
+        "price": 3600.6209,
+        "change": -18.0681,
+        "pct": -0.5,
+        "amount_yi": 7332.21
       },
       {
         "name": "深证成指",
-        "price": 10701.06,
-        "change": -334.145,
-        "pct": -3.03,
-        "amount_yi": 10891.0
+        "price": 10599.24,
+        "change": -101.821,
+        "pct": -0.95,
+        "amount_yi": 8410.99
       },
       {
         "name": "创业板指",
-        "price": 2354.09,
-        "change": -110.418,
-        "pct": -4.48,
-        "amount_yi": 2247.93
+        "price": 2301.07,
+        "change": -53.015,
+        "pct": -2.25,
+        "amount_yi": 1675.33
       },
       {
         "name": "沪深300",
-        "price": 4005.7912,
-        "change": -54.1411,
-        "pct": -1.33,
-        "amount_yi": 5302.02
+        "price": 3994.1096,
+        "change": -11.6816,
+        "pct": -0.29,
+        "amount_yi": 4269.95
       }
     ],
     "holdings": [
@@ -263,11 +237,11 @@
         "symbol": "601088",
         "shares": 100,
         "cost": 31.7264,
-        "price": 49.66,
-        "market_value": 4966.0,
-        "pnl": 1793.36,
-        "pnl_pct": 56.53,
-        "weight_hint": "43.5%",
+        "price": 49.9,
+        "market_value": 4990.0,
+        "pnl": 1817.36,
+        "pnl_pct": 57.28,
+        "weight_hint": "43.8%",
         "note": "",
         "available": true
       },
@@ -289,11 +263,11 @@
         "symbol": "601398",
         "shares": 300,
         "cost": 6.2584,
-        "price": 9.16,
-        "market_value": 2748.0,
-        "pnl": 870.48,
-        "pnl_pct": 46.36,
-        "weight_hint": "24.1%",
+        "price": 9.05,
+        "market_value": 2715.0,
+        "pnl": 837.48,
+        "pnl_pct": 44.61,
+        "weight_hint": "23.8%",
         "note": "",
         "available": true
       },
@@ -302,11 +276,11 @@
         "symbol": "159995",
         "shares": 200,
         "cost": 1.59,
-        "price": 0.902,
-        "market_value": 180.4,
-        "pnl": -137.6,
-        "pnl_pct": -43.27,
-        "weight_hint": "1.6%",
+        "price": 0.872,
+        "market_value": 174.4,
+        "pnl": -143.6,
+        "pnl_pct": -45.16,
+        "weight_hint": "1.5%",
         "note": "代码按芯片ETF近似跟踪，可按实际持仓代码修改",
         "available": true
       },
@@ -315,10 +289,10 @@
         "symbol": "510300",
         "shares": 100,
         "cost": 4.97,
-        "price": 4.08,
-        "market_value": 408.0,
-        "pnl": -89.0,
-        "pnl_pct": -17.91,
+        "price": 4.063,
+        "market_value": 406.3,
+        "pnl": -90.7,
+        "pnl_pct": -18.25,
         "weight_hint": "3.6%",
         "note": "",
         "available": true
@@ -339,82 +313,111 @@
     ],
     "sectors": [
       {
-        "name": "金融/银行 · 金融行业",
-        "pct": -0.58591111711468,
-        "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      },
-      {
         "name": "煤炭 · 煤炭行业",
-        "pct": -2.0065927166178,
+        "pct": 1.3775796246362,
         "why": "对应中国神华，关注煤价与高股息逻辑",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
+        "name": "煤炭 · 煤炭开采",
+        "pct": 1.21,
+        "why": "对应中国神华，关注煤价与高股息逻辑",
+        "main_flow_yi": 2.16,
+        "source": "东财行业"
+      },
+      {
+        "name": "金融/银行 · 金融行业",
+        "pct": 0.38385107936885,
+        "why": "对应工商银行，关注净息差与分红",
+        "main_flow_yi": null,
+        "source": "新浪行业"
+      },
+      {
+        "name": "石油 · 石油行业",
+        "pct": 0.2493182703545,
+        "why": "能源价格联动，影响通胀与高股息板块风险偏好",
+        "main_flow_yi": null,
+        "source": "新浪行业"
+      },
+      {
         "name": "电力/公用 · 供水供气",
-        "pct": -2.2293178519594,
+        "pct": -0.29095659402648,
         "why": "对应长江电力，关注来水与股息稳定性",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
         "name": "半导体/电子 · 电子器件",
-        "pct": -3.8687344403665,
+        "pct": -3.3583073303409,
         "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      },
-      {
-        "name": "石油 · 石油行业",
-        "pct": -4.2735680190931,
-        "why": "能源价格联动，影响通胀与高股息板块风险偏好",
         "main_flow_yi": null,
         "source": "新浪行业"
       }
     ],
-    "policy_news": [],
+    "policy_news": [
+      {
+        "title": "消费扩容提质、投资止跌回稳，政治局会议部署扩内需",
+        "link": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkchuwu3461344.shtml",
+        "level": "高",
+        "tag": "政策"
+      },
+      {
+        "title": "陈果解读中央政治局会议：力度求稳，内需就业摆上突出位置",
+        "link": "https://finance.sina.com.cn/stock/marketresearch/2026-12-07/doc-inkchuws6665742.shtml",
+        "level": "高",
+        "tag": "政策"
+      }
+    ],
     "industry_news": [
       {
-        "title": "渣打数字银行服务大面积中断",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcemsp7676968.shtml",
+        "title": "9月末以来超8000亿资金逆势加仓宽基ETF！沪深300ETF华泰柏瑞（510300）单日成交159亿元，环比上涨547%",
+        "link": "https://finance.sina.com.cn/money/fund/jjh/2026-12-07/doc-inkchuxm7119869.shtml",
+        "level": "中",
+        "tag": "行业"
+      },
+      {
+        "title": "台积电追加千亿美元投资、国内AI算力采购转向国产芯片，科创半导体设备ETF华泰柏瑞（588710）交投升温",
+        "link": "https://finance.sina.com.cn/money/fund/jjh/2026-12-07/doc-inkchuwu3465660.shtml",
         "level": "中",
         "tag": "行业"
       }
     ],
     "market_news": [
       {
-        "title": "CoreWeave敲定43亿美元GPU抵押贷款，为AI基础设施扩张提供资金",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcemsp7695077.shtml",
+        "title": "人工智能板块波动加剧 韩国股市小幅收跌",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchuxm7087053.shtml",
+        "level": "中",
+        "tag": "股市"
+      },
+      {
+        "title": "同花顺APP又崩了！早盘交易行情无法加载，客服称：与软件更新维护有关、已恢复正常",
+        "link": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkchuwu3441515.shtml",
         "level": "中",
         "tag": "股市"
       }
     ],
-    "total_market_value": 11417.4,
-    "total_pnl": 2855.83,
-    "total_amount_yi": 20232.6,
+    "total_market_value": 11400.7,
+    "total_pnl": 2839.13,
+    "total_amount_yi": 15743.2,
     "bias": "偏空",
-    "volume_note": "量能：两市合计约 20233 亿元（接口口径），成交偏活跃",
-    "sector_note": "行业分化：偏强 暂无；偏弱 金融行业、煤炭行业、供水供气",
-    "tip": "今天涨不代表明天涨，A股短期走势受情绪影响很大",
-    "errors": [
-      "东财行业板块失败: HTTP Error 502: Bad Gateway"
-    ]
+    "volume_note": "量能：两市合计约 15743 亿元（接口口径），成交偏活跃",
+    "sector_note": "行业分化：偏强 煤炭行业、煤炭开采、金融行业；偏弱 供水供气、电子器件",
+    "tip": "一条政策新闻短期可能反应过度，等市场消化1-3天再判断方向",
+    "errors": []
   },
   "learning": {
-    "title": "满仓的代价",
-    "body": "现金几乎为0时，回调里没有子弹加仓。新手版仓位：核心防御60–70%，成长卫星20–30%，现金尽量留10–20%。",
+    "title": "板块轮动",
+    "body": "资金常在行业间切换，不是“好公司永远天天涨”。追昨天上涨板块，容易买在情绪高点；先看逻辑，再看价格。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "机油保养",
-    "text": "今儿聊【机油保养】。NWG150说明书写六千公里一换，你心里写“再挺挺”。车不说话，缸里知道；等它说话，说话的方式通常是异响。社会经验：省下的机油钱，最后都会变成修理厂的茶位费。"
+    "topic": "标书加班",
+    "text": "今儿聊【标书加班】。标书这东西，白天像散文，夜里像刑法。格式错一个空格，废一宿；价格错一个零，废一年。社会经验：投标不是写作文，是把自己活成附件——附件越全，人越空。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [
-    "东财行业板块失败: HTTP Error 502: Bad Gateway",
     "36氪: 解析失败 (<unknown>:11:168: not well-formed (invalid token))",
     "InfoQ 中文: 解析失败 (<unknown>:2:0: syntax error)"
   ]
