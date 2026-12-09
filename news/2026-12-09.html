@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hunt 每日简报</title>
+  <style>
+    :root {
+      --ink: #1a1f2e;
+      --muted: #5c6578;
+      --paper: #f6f3ec;
+      --panel: rgba(255,255,255,0.78);
+      --accent: #0e7c66;
+      --line: rgba(26,31,46,0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #d7efe8 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #f2e6c9 0%, transparent 50%),
+        linear-gradient(180deg, #eef2f0 0%, var(--paper) 40%, #ebe6dc 100%);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    header {
+      margin-bottom: 36px;
+      animation: rise 0.7s ease both;
+    }
+    .brand {
+      font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin: 0 0 10px;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 36em;
+    }
+    .cat {
+      background: var(--panel);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      animation: rise 0.8s ease both;
+    }
+    .humor, .learning, .market {
+      border-color: rgba(14,124,102,0.25);
+      background: linear-gradient(180deg, rgba(14,124,102,0.08), var(--panel));
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    li:first-child { border-top: 0; padding-top: 0; }
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      line-height: 1.45;
+    }
+    a:hover { color: var(--accent); }
+    .meta {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .sum {
+      margin: 10px 0 0;
+      color: #3d4556;
+      font-size: 0.95rem;
+      line-height: 1.75;
+      white-space: normal;
+    }
+    .disclaimer {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.6;
+    }
+    .errors {
+      margin-top: 24px;
+      color: #8a5a00;
+      font-size: 0.9rem;
+    }
+    .empty { color: var(--muted); }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: none; }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="brand">Hunt 每日简报</p>
+      <p class="sub">stock-learning · 通信安防 · ChatGPT/Claude · 健康 · 2026年12月09日 18:44 · 共 17 条</p>
+    </header>
+    <section class="cat market"><h2>📈 A股晨间雷达</h2><p class='sum'><strong>结论：</strong>今日整体倾向 偏空；量能：两市合计约 14218 亿元（接口口径），成交偏活跃；行业分化：偏强 石油行业；偏弱 金融行业、煤炭行业、电子器件</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 指数</h3><ul><li><strong>上证指数</strong> 3635.07 <span style='color:#b42318'>-0.12%</span> · 约6859亿</li><li><strong>深证成指</strong> 10667.45 <span style='color:#b42318'>-0.94%</span> · 约7359亿</li><li><strong>创业板指</strong> 2304.29 <span style='color:#b42318'>-1.35%</span> · 约1265亿</li><li><strong>沪深300</strong> 3995.85 <span style='color:#b42318'>-0.45%</span> · 约3628亿</li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 你关注的板块</h3><ul><li><strong>石油 · 石油行业</strong> <span style='color:#0e7c66'>+0.39%</span><div class='meta'>能源价格联动，影响通胀与高股息板块风险偏好</div></li><li><strong>金融/银行 · 金融行业</strong> <span style='color:#b42318'>-0.50%</span><div class='meta'>对应工商银行，关注净息差与分红</div></li><li><strong>煤炭 · 煤炭行业</strong> <span style='color:#b42318'>-0.89%</span><div class='meta'>对应中国神华，关注煤价与高股息逻辑</div></li><li><strong>半导体/电子 · 电子器件</strong> <span style='color:#b42318'>-1.46%</span><div class='meta'>对应半导体ETF，关注景气与政策</div></li><li><strong>电力/公用 · 供水供气</strong> <span style='color:#b42318'>-2.24%</span><div class='meta'>对应长江电力，关注来水与股息稳定性</div></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>持仓快照</h3><ul><li><strong>中国神华</strong>（601088） 现价 49.890 · 盈亏 <span style='color:#0e7c66'>+1816.36（+57.25%）</span> · 仓位约 44.3%</li><li><strong>长江电力</strong>（600900） 现价 30.400 · 盈亏 <span style='color:#0e7c66'>+343.59（+12.74%）</span> · 仓位约 27.0%</li><li><strong>工商银行</strong>（601398） 现价 8.810 · 盈亏 <span style='color:#0e7c66'>+765.48（+40.77%）</span> · 仓位约 23.5%</li><li><strong>半导体ETF</strong>（159995） 现价 0.899 · 盈亏 <span style='color:#b42318'>-138.20（-43.46%）</span> · 仓位约 1.6%</li><li><strong>300ETF</strong>（510300） 现价 4.069 · 盈亏 <span style='color:#b42318'>-90.10（-18.13%）</span> · 仓位约 3.6%</li><li>新能源ETF博时（516580）：暂无报价</li></ul><p class='sum'>持仓合计约 11258.70 元，浮动盈亏约 +2697.13 元。</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>政策面 · 值得关注</h3><ul><li>【高】<a href='https://finance.sina.com.cn/money/forex/forexroll/videoroll/2026-12-09/doc-inkcpttk6886480.shtml' target='_blank' rel='noopener'>ATFX隔夜快评:特朗普力挺降息贝森特施压伊朗 金银短期承压</a></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 相关资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/stock/enterprise/cn/2026-12-09/doc-inkcpttf4048373.shtml' target='_blank' rel='noopener'>北汽福田：新能源与出口拉动结构向上、质量体系支撑出海纵深</a></li><li>【中】<a href='https://finance.sina.com.cn/money/fund/original/2026-12-09/doc-inkcpttf4034213.shtml' target='_blank' rel='noopener'>银行中期分红集中落地！红利低波ETF华泰柏瑞(512890)日成交6亿元居同类首位 机构:建议均衡配置</a></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 市场资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/stock/marketresearch/2026-12-09/doc-inkcpttc6335330.shtml' target='_blank' rel='noopener'>这16家公司股价将大涨超50%？机构喊话看多A股！</a></li><li>【中】<a href='https://finance.sina.com.cn/stock/zqgd/2026-12-09/doc-inkcptsk5540594.shtml' target='_blank' rel='noopener'>利好！600382，回购股份拟变更为注销！多家A股公司宣布</a></li></ul><p class='sum'>新手提醒：一条政策新闻短期可能反应过度，等市场消化1-3天再判断方向</p></section>
+    
+    <section class="cat"><h2>A股与宏观</h2><ul><li><a href="https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html" target="_blank" rel="noopener">通用汽车首席执行官玛丽·巴拉淡化退休传闻，称她暂无离任计划。</a><div class="meta">CNBC · 12-09 07:58</div><p class="sum">底特律——周二，通用汽车首席执行官兼董事长玛丽·巴拉(Mary Barra)淡化了她可能很快从这家底特律汽车制造商退休的想法。 博拉表示，她并没有“过多考虑”退休，而是继续专注于领导公司。 “我对通用汽车正在做的事情感到很兴奋。我仍然[认为]我可以做出很多贡献。我仍然很开心，而且我想继续做一些事情。</p></li><li><a href="https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html" target="_blank" rel="noopener">亚马逊与内容创作者 Kai Cenat 签署跨 Twitch 和 Prime Video 的多年协议</a><div class="meta">CNBC · 12-08 23:48</div><p class="sum">随着整个媒体行业对创作者内容的争夺不断升温，亚马逊已与全球最受欢迎的流媒体之一 Kai Cenat 签署了一项多年期协议。 根据周二的公告，Cenat 正在与这家科技巨头合作制作和直播原创剧集、特别节目和现场活动。 精选系列和活动将独家在亚马逊直播平台 Twitch 及其 Prime 视频流中播出。</p></li></ul></section><section class="cat"><h2>能源与电力</h2><ul><li><a href="https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Oil-Price-Forecast-as-2027-Supply-Glut-Looms.html" target="_blank" rel="noopener">由于 2027 年供应过剩迫在眉睫，摩根士丹利下调油价预测</a><div class="meta">OilPrice · 12-09 17:45</div><p class="sum">尽管亚洲原油进口量创历史新高……美国正在扩张……2027 年全球原油供应可能达到约 2. 800 万桶/日，这促使摩根士丹利将明年第一季度布伦特原油价格预期从之前预期的每桶 100 美元下调至 95 美元。 该银行分析师承认，中东石油运输的风险仍然很高，但预计供应过剩......</p></li><li><a href="https://oilprice.com/Latest-Energy-News/World-News/Asian-Diesel-Premiums-Triple-as-Buyers-Scramble-to-Secure-2027-Supplies.html" target="_blank" rel="noopener">亚洲柴油溢价上涨三倍，买家争相争取 2027 年供应</a><div class="meta">OilPrice · 12-09 16:30</div><p class="sum">台湾 11 月 28 日公投支持……中国公布了 3D 设计……据路透社援引未具名消息人士报道，北亚炼油厂正在以远高于今年的溢价出售 2027 年交付的航空燃油和柴油。 据了解，日本、台湾和韩国的柴油定期保费已达到今年水平的三倍，而航空燃油的保费则接近今年水平的三倍。</p></li><li><a href="https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Recovering-Despite-Tanker-Attacks.html" target="_blank" rel="noopener">高盛预计，尽管油轮遭到袭击，海湾石油出口仍将恢复</a><div class="meta">OilPrice · 12-09 15:00</div><p class="sum">高盛表示，布伦特原油价格跌破 90 美元，原因是……与巴基斯坦的紧张局势不断升级……从波斯湾运输石油的公司已经适应了伊朗频繁袭击油轮的情况，并估计 11 月份海湾石油出口量达到 2025 年日均水平的 88%。</p></li></ul></section><section class="cat"><h2>通信与安防</h2><ul><li><a href="https://www.solidot.org/story?sid=86110" target="_blank" rel="noopener">韩国支付服务 PAYCO 570 万用户信息泄露</a><div class="meta">Solidot·通信 · 12-08 16:16</div><p class="sum">韩国快捷支付服务 PAYCO 提供商 NHN PAYCO 在网络攻击后约 570 万名用户信息及 36 万个加盟商信息泄露。NHN PAYCO 于 6 日检测到网络攻击。攻击方从 11 月 29 日上午 5 时 25 分许对公司使用的算力基础设施服务系统发动攻击，之后在服务器管理平台安装恶意程序，在此过程中发生用户信息泄露，具体时间为 5 日下午 2 时至 6 时。泄信息包括用户姓名、地址、手机号码、银行账号、出生日期、性别、国籍等。该公司表示未发现 PAYCO 用户名、密码、支付密码及卡号遭到泄露。</p></li><li><a href="https://www.ithome.com/1/039/235.htm" target="_blank" rel="noopener">飞牛 EVO Ultra 四/六盘位 NAS 开售：英特尔酷睿 Ultra X7 358H、万兆网口，12899/16799 元起</a><div class="meta">IT之家·通信安防 · 12-09 16:02</div><p class="sum">IT之家 12 月 9 日消息，飞牛 EVO Ultra 系列今日 16:00 正式开售，提供四盘位和六盘位两种型号，分别为 12899 元和 16799 元起。新机标配 32GB LPDDR5x 9600 内存 + 128GB NVMe 系统盘，可选多种东芝 / 希捷机械硬盘套装。京东 飞牛新品 EVO Ultra（32G DDR5 + 128G 系统盘） 高性能 Intel Ultra X7 358H 万兆大容量家庭存储网络存储本地 AI NAS 智能体 12899 元 直达链接 飞牛 EVO Ultra 系列搭载英特尔酷睿 Ultra X7 358H 旗舰处理器，采用 16 核心 16 线程设计，最高睿频可达 4.8GHz，集成 Arc B390 核显。相比上一代 Ultra 7 255H，其 CPU 多核性能提升 11%，GPU 性能提升 65%，NPU 算力提升至 3.</p></li><li><a href="https://www.solidot.org/story?sid=86118" target="_blank" rel="noopener">用户与 Claude 聊天时威胁 Anthropic，被 Anthropic 举报到警方</a><div class="meta">Solidot·通信 · 12-09 15:19</div><p class="sum">7 月 29 日，一名 Claude 用户在聊天中声称计划当天下午用 C4 炸药炸 Anthropic 旧金山总部。Claude 回复了自杀干预热线和紧急求助电话。这位用户随后写道：“不，你去打 911，告诉他们我要带 20 磅 C4 炸药去 Anthropic 旧金山办公室。电梯和大厅炸掉的效果应该不错。”聊天记录之后转给了 Anthropic 安全团队，第二天报告给了警方，同时提供了该用户的电邮地址、电话号码，以及账单地址。与警方对接的 Anthropic 威胁情报分析师不认为这是真正的威胁，实际上当天办公室是关闭的，也没有真的发生袭击事件。今年以来，Anthropic 至少九次向旧金山警方报告了针对其高管和员工的威胁。其中五起威胁是在与 Claude 或其客户支持服务对话中出现的。这五起事件中，Anthropic 都向警方提供了用户的身份信息。今年 8 月，一名 Claude 用户在聊天中称他购买了一支 AR-15 半自动步枪，将 Anthropic CEO Dario Amodei 锁定为目标。这位用户后来说他是在开玩笑。</p></li></ul></section><section class="cat"><h2>头部AI动态</h2><ul><li><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic / Claude: Anthropic和OpenAI关于密码学最新进展的联合声明</a><div class="meta">Anthropic / Claude · 12-09 18:44</div><p class="sum">近几个月来，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的密码学的弱点。 弱点在于基础数学并且一直存在。 这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。</p></li><li><a href="https://openai.com/index/millennium-expands-openai-access" target="_blank" rel="noopener">Millennium 扩大了 OpenAI 模型和专业知识的访问范围</a><div class="meta">OpenAI / ChatGPT · 12-08 13:00</div><p class="sum">Millennium 扩大了对 OpenAI 模型和专业知识的访问范围 全球另类投资公司 Millennium 正在通过一项多年期协议深化与 OpenAI 的合作，以扩大对 ChatGPT、Codex 和 OpenAI 专业知识的访问范围。 该协议是在 GPT-6 Astra 和 GPT-6 等 OpenAI 模型加速采用的背景下达成的。 2 金融机构、银行和对冲基金之间的 Sol。</p></li><li><a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/" target="_blank" rel="noopener">Nano Banana 3为您的影像带来精准的创意掌控</a><div class="meta">Google DeepMind · 12-08 22:20</div><p class="sum">Nano Banana 3 为您的图像带来精确的创意控制 今天我们推出 Nano Banana 3 — 我们迄今为止最好的图像模型，旨在让人们更精确地控制自己的创作。 它直接解决了去年用户的反馈，引入了更精细的控制、透明的背景、可靠的字符一致性和高质量的多轮编辑。</p></li><li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">OpenAI与Anthropic就密码学领域的最新进展发表联合声明</a><div class="meta">OpenAI / ChatGPT · 12-05 17:00</div><p class="sum">OpenAI 和 Anthropic 关于密码学最新进展的联合声明 近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。 弱点在于基础数学并且一直存在。 这些发现不会影响 NIST 的后量子标准，也不会构成直接威胁……</p></li><li><a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">人类/克劳德：公告</a><div class="meta">Anthropic / Claude · 12-09 18:44</div><p class="sum">公告 - 2026 年 12 月 5 日 Anthropic 和 OpenAI 关于密码学最新进展的联合声明 我们与 OpenAI 发布了一份关于密码学最新进展的联合声明，包括我们的研究人员在测试未发布模型时分别发现的弱点，以及为什么我们支持美国政府关于快速转向后量子标准的呼吁。</p></li></ul></section><section class="cat"><h2>AI与科技</h2><ul><li><a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/" target="_blank" rel="noopener">在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。</a><div class="meta">Google AI Blog · 12-09 01:00</div><p class="sum">在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。 在锁定 2027 年计划之前，请了解 2026 年哪些措施实际有效以及原因。 Google Analytics 中的 Ask Advisor 是一种利用 Gemini 功能构建的代理式对话体验，它是年终审查合作伙伴，有助于发现清晰的学习内容和见解。 例如，您可以说，“按月显示 2026 年收入以及哪个年龄段......</p></li><li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/" target="_blank" rel="noopener">加入 Google 和 Kaggle 的新人工智能评估强化课程</a><div class="meta">Google AI Blog · 12-08 02:00</div><p class="sum">此内容由 Google AI 生成。 生成式 AI 是实验性的 Voice Speed Voice Speed 0. 75X 1X 1. 5X 2X 阅读 AI 生成的摘要 我们正在与 Kaggle 合作推出为期 5 天的 AI 强化评估课程，这是一门于 2027 年 1 月 25 日至 29 日运行的免费课程。它由我们的研究人员和工程师设计，可帮助开发人员构建严格、可重复的测试，以跨任何模型、框架或技术堆栈评估 AI 代理。</p></li><li><a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/" target="_blank" rel="noopener">使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。</a><div class="meta">Google AI Blog · 12-09 01:00</div><p class="sum">使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。 从今天开始，我们迄今为止最好、最精确的图像模型 - Nano Banana 3 - 将在全球 Google 搜索中推出。 1 Nano Banana 3 旨在为人们提供更高的精确度和控制力，因此您可以编辑和优化图像，直到它们看起来恰到好处。</p></li></ul></section><section class="cat"><h2>健康生活</h2><ul><li><a href="https://sspai.com/post/120244" target="_blank" rel="noopener">大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法</a><div class="meta">少数派 · 12-09 17:30</div><p class="sum">在近期举行的一场 Apple at Work 活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划“返航计划”中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐有大、小两种，参加“返航计划”的用户会按两种空罐各自的数量获得相应积分。据介绍，回收量最高的一次，三顿半在三天里收回了 830 万颗空罐。要在这么短的时间里，光靠人工把这些罐子按大小数清楚，还要一笔不差地把积分记到每位用户的账上，几乎是不可能的事。于是，三顿半把数罐子的工作交给了 Mac。用 Mac mini 帮空罐“返航” 三顿半在办公室的一台 Mac mini 上部署了自己训练的图像识别模型，用来识别照片里的空罐，并分别统计大罐和小罐的数量。为了让模型认得出一整盒空罐，三顿半先自己拍了一批照片。</p></li></ul></section>
+    <section class="cat learning"><h2>📚 今日学习点</h2><p class="sum"><strong>护城河（初识）</strong>：护城河指公司难以被抢走的优势。长电的水电资产、神华的煤电一体，都是“不好复制”的例子——但护城河也会随产业政策变化。</p></section>
+    <section class="cat humor"><h2>😄【郭式一乐】</h2><p class="sum">今儿聊【绿茶黑咖啡】。上午绿茶续命，下午咖啡续命，晚上想着早睡，躺下开始续念头。念头一续就到两点，两点一过，第二天的方案开始穿睡衣上班。社会经验：提神饮品解决不了睡眠债，只能把欠条写得更工整。</p></section>
+    <p class="disclaimer">⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。</p>
+    <section class='errors'><h2>抓取提醒</h2><ul><li>东财行业板块失败: HTTP Error 502: Bad Gateway</li><li>36氪: 解析失败 (&lt;unknown&gt;:11:168: not well-formed (invalid token))</li><li>InfoQ 中文: 解析失败 (&lt;unknown&gt;:2:0: syntax error)</li></ul></section>
+    <footer>按 Hunt / stock-learning 过滤 · news-bot 自动生成</footer>
+  </div>
+</body>
+</html>
