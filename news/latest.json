@@ -1,6 +1,6 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2026-12-10T21:58:11.210875+08:00",
+  "generated_at": "2026-12-11T22:32:44.212412+08:00",
   "timezone": "Asia/Shanghai",
   "count": 19,
   "items": [
@@ -9,7 +9,7 @@
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-10T13:58:29+00:00",
+      "published": "2026-12-11T14:33:13+00:00",
       "summary": "在过去几个月里，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术存在弱点。这些弱点存在于基础数学中，并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
       "score": 70,
       "original_title": "Anthropic / Claude：Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -18,176 +18,202 @@
       "uid": "eb5e85a88dcb"
     },
     {
-      "title": "OpenAI 与 Moonshot 合作，引入更早的干预措施以帮助预防与暴力相关的伤害",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "title": "在旧金山投资",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
-      "published": "2026-12-09T18:00:00+00:00",
-      "summary": "OpenAI 和 Moonshot 合作推出更早期的干预措施，以帮助防止与暴力相关的伤害。人们使用 ChatGPT 来查找信息、思考问题并完成任务。我们正在继续构建更好的安全保障，以更好地考虑这些广泛对话的上下文，并在对伤害表示关注时帮助我们更有效地响应。",
-      "score": 65,
-      "original_title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "published": "2026-12-10T15:00:00+00:00",
+      "summary": "投资旧金山 旧金山是 OpenAI 的总部所在地，我们长期以来一直与当地组织合作，以支持城市人口、增强小型企业，并帮助更多人从人工智能中受益。今天，我们在这些努力的基础上，承诺提供高达 1 亿美元的贷款，以帮助在旧金山建造更多住房。我们的承诺支持由 ... 主导的 SF Housing Catalyst Fund 倡议。",
+      "score": 60,
+      "original_title": "Investing in San Francisco",
       "translated": true,
       "priority": 0,
-      "uid": "1a79fe43b8bb"
+      "uid": "2c2198104b9a"
     },
     {
-      "title": "Nano Banana 3 为您的图像带来精确的创意控制",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "title": "针对现实世界音频的准确、稳健转录",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "source": "Google DeepMind",
       "category": "头部AI动态",
-      "published": "2026-12-08T14:20:38+00:00",
-      "summary": "Nano Banana 3 为您的图像带来精确的创意控制 更新时间：2026年12月9日 今天我们推出了 Nano Banana 3——我们迄今为止最优秀的图像模型，旨在让用户对其创作有更多的精确度和控制力。它直接回应了过去一年用户的主要反馈，引入了更细化的控制、透明背景、可靠的角色一致性以及高质量的多轮编辑。",
+      "published": "2026-12-10T17:06:40+00:00",
+      "summary": "用于真实世界音频的准确、强大转录 今天我们宣布推出 Gemini Transcribe Live 1 和 Gemini Transcribe 1，这些基于我们之前发布的转录模型。这是我们首批采用新命名系统的 Gemini 音频模型，标志着随着我们在该领域的研究持续加速，音频模型进入了一个新时代。",
       "score": 40,
-      "original_title": "Nano Banana 3 brings precise creative control to your images",
+      "original_title": "Accurate, robust transcription for real-world audio",
       "translated": true,
       "priority": 0,
-      "uid": "e9f0b8555724"
+      "uid": "18913d946860"
     },
     {
-      "title": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物",
-      "link": "https://www.ithome.com/1/040/150.htm",
+      "title": "聚焦启源 Q05：长安汽车与宁德时代签署百万换电战略合作，联合打造换电大单品",
+      "link": "https://www.ithome.com/1/040/752.htm",
       "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-12-10T13:31:42+00:00",
-      "summary": "IT之家 12 月 10 日消息，当地时间 12 月 10 日，美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。《时代》认为，随着人工智能能力持续提升，阿莫代伊及其领导的 Anthropic 正在成为影响全球人工智能发展进程的重要力量。阿莫代伊现年 43 岁。2015 年，他参与了后来促成 OpenAI 成立的一系列早期讨论，随后加入 OpenAI，参与大语言模型及 AI 安全研究。此后，他与妹妹丹妮拉 · 阿莫代伊（Daniela Amodei）等人离开 OpenAI，于 2021 年共同创立 Anthropic，丹妮拉目前担任公司总裁。《时代》年度人物并非荣誉头衔，而是对该年度对新闻事件影响最大者的认定。",
+      "published": "2026-12-11T12:57:55+00:00",
+      "summary": "IT之家 12 月 11 日消息，今日，长安汽车与宁德时代在重庆签署全面持续深化战略合作暨百万换电战略合作备忘录。长安汽车董事长朱华荣、宁德时代董事长曾毓群等出席并见证签约。根据协议，双方将围绕换电生态开展全链条合作，涵盖换电整车开发、换电电池研发制造、换电站网络建设及电池银行运营等业务。双方计划聚焦长安启源 Q05 等主力车型，联合打造换电大单品，合力冲刺百万台换电目标。除换电业务外，双方还将在产能协同、新产品与新技术开发、资本合作、品牌联合及全球化等领域展开深度融合。签约前，曾毓群一行参观了阿维塔、深蓝汽车、长安启源等品牌车型，并了解了“长安天枢领航”智能驾驶辅助技术。长安汽车与宁德时代的合作已历经十年。2016 年，双方启动 EV、PHEV 项目，宁德时代开始为长安配套动力电池。2020 年，双方联合华为打造 CHN 高端智能电动汽车技术平台，为阿维塔品牌奠定技术基础。",
+      "score": 80,
+      "original_title": "",
+      "translated": false,
+      "priority": 50,
+      "uid": "fce7a29937bd"
+    },
+    {
+      "title": "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了",
+      "link": "https://www.ithome.com/1/040/757.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-11T13:27:03+00:00",
+      "summary": "IT之家 12 月 11 日消息，12 月初，苹果在上海办了一场 Apple at Work 活动，这个活动主要就是面向企业客户的商务解决方案与案例展示项目，而这次活动到场分享的四家企业分别是三顿半、哈啰、小鹏和汪氏皮影。四家企业代表轮流上台，分享了他们是如何把 AI 模型放进自家的 Mac 和 iPad 里跑、怎么把端侧 AI 塞进日常工作流的。看完之后，相信大家对苹果在 AI 产业落地方面所能够做到的事情会有新的认识。一台 Mac mini，数完 4800 万个空罐 三顿半的字母系列咖啡有 26 款不同风味，顾客常按喜好散买，结账时店员要逐颗区分清点，一直是门店效率的瓶颈。现在这个环节被一台 iPad Air 解决了。店员把散罐倒进托盘，对着收银页面拍一张照，本地运行的图像识别模型会立刻按字母列出识别结果和对应数量，确认后就能直接结账。",
       "score": 75,
       "original_title": "",
       "translated": false,
-      "priority": 35,
-      "uid": "250e69f3cef7"
+      "priority": 40,
+      "uid": "72efc11c6a4a"
     },
     {
-      "title": "小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起",
-      "link": "https://www.ithome.com/1/040/111.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-12-10T11:40:42+00:00",
-      "summary": "IT之家 12 月 10 日现场消息，在今晚的小米 18 旗舰新品发布会上，小米 2026 年度收官之作 —— Xiaomi 18 标准版手机正式发布。该机搭载第六代骁龙 8 至尊版处理器、徕卡“双 2 亿”影像系统， 定价 5,499 元起、国补到手价 4,999 元起 。12GB+256GB 规格：定价 5,499 元、国补到手价 4,999 元；12GB+512GB 规格：定价 5,999 元、首销优惠价 5,799 元、首销优惠 + 国补价 5,299 元；16GB+512GB 规格：定价 6,499 元、首销优惠价 6,299 元；16GB+1TB 规格：定价 7,499 元。小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰表示， 小米 18 标准版“稳稳用五年” 。据介绍， 小米 18 标准版采用 6.",
-      "score": 65,
-      "original_title": "",
-      "translated": false,
-      "priority": 25,
-      "uid": "3da00e4f4484"
-    },
-    {
-      "title": "Anthropic / Claude：公告",
-      "link": "https://www.anthropic.com/news/announcements",
+      "title": "Anthropic / Claude：更新我们八月风险报告中的对齐和人工智能研发风险评估",
+      "link": "https://www.anthropic.com/news/risk-report-updates",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-10T13:58:29+00:00",
-      "summary": "公告 - 2026年12月5日\nAnthropic与OpenAI关于近期密码学进展的联合声明\n我们正在与OpenAI发布一份关于近期密码学进展的联合声明，其中包括我们的研究人员在测试未发布模型时分别发现的漏洞，以及我们为何支持美国政府快速推进后量子标准的呼吁。",
-      "score": 60,
-      "original_title": "Anthropic / Claude：Announcements",
+      "published": "2026-12-11T14:33:13+00:00",
+      "summary": "2026年8月，我们发布了最新的风险报告，这是对我们的人工智能系统所带来灾难性风险水平以及我们正在采取的减缓措施的定期评估。今天，我们发布该报告的两个更新，以反映我们最新的内部模型如何改变了我们对灾难性风险的评估，这些风险来自于错误对齐和自动化人工智能研究与开发（AI R&D）。",
+      "score": 65,
+      "original_title": "Anthropic / Claude：Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "translated": true,
       "priority": 0,
-      "uid": "1c262b0ddbb0"
+      "uid": "0cda65329c7a"
     },
     {
-      "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "尊重人权捍卫者",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
-      "published": "2026-12-09T16:00:00+00:00",
-      "summary": "马自达和OpenAI如何通过Astra重新思考汽车设计 我们最近分享了模型能力的进展，这些进展正在加速人工智能在物理工程中的应用。我们现在正与合作伙伴合作，将这些能力应用于现实世界的问题。今天，我们将分享与马自达合作中所学到的内容。",
+      "published": "2026-12-10T14:00:00+00:00",
+      "summary": "在向人权捍卫者致敬之际，在人权日，我们为选择使用 AI 的捍卫者分享资源。OpenAI 的使命是确保通用人工智能（AGI）惠及全人类。我们相信，AI 应当扩展人们的能力，同时让他们掌控它所塑造的未来。人权是这一使命的基础，而在这个人权日，我们正要认可......",
       "score": 60,
-      "original_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "original_title": "Honoring human rights defenders",
       "translated": true,
       "priority": 0,
-      "uid": "d5e132b75177"
+      "uid": "7786d2bdaf90"
     },
     {
-      "title": "美国 FCC 启动 6G 探索计划，AT&T、Verizon、T-Mobile 和 SpaceX 均表态支持",
-      "link": "https://www.ithome.com/1/040/104.htm",
+      "title": "美国网络司令部内网遭入侵，五角大楼已下令隔离软件开发系统",
+      "link": "https://www.ithome.com/1/040/755.htm",
       "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-12-10T11:15:26+00:00",
-      "summary": "IT之家 12 月 10 日消息，美国联邦通信委员会（FCC）近日宣布启动“6G Now 创新系列”计划，将在 2027 年联合运营商、卫星公司、芯片制造商和研究人员，共同探讨 6G 标准的发展方向、商业化时间，以及可能面临的阻碍。 IT之家注意到，AT&T、Verizon、T-Mobile 及 SpaceX 均表态支持该计划。相关企业认为，未来的 6G 网络不应仅局限于设备间的数据传输，还可以进一步具备环境感知能力。 这项计划也和美国政府推动本土 6G 技术发展有关。FCC 主席 Brendan Carr 已表态支持相关工作，并将其视为升级美国通信基础设施的一部分。 不过 6G 技术的实际应用仍面临不确定性。FCC 此次将重点放在技术成熟度和商业化进程上，意味着行业需要进一步明确哪些功能能够真正落地，而不只是停留在理论设想阶段。",
-      "score": 55,
-      "original_title": "",
-      "translated": false,
-      "priority": 25,
-      "uid": "0acf48a3d6c2"
-    },
-    {
-      "title": "玛莎拉蒂、鸿蒙智行、江淮汽车、引望合作细节公布：中国大陆市场，纯电及增程车型计划采用尊界品牌",
-      "link": "https://www.ithome.com/1/040/148.htm",
-      "source": "IT之家·出行",
-      "category": "健康生活",
-      "published": "2026-12-10T13:27:05+00:00",
-      "summary": "IT之家 12 月 10 日消息， Stellantis 集团今晚官宣玛莎拉蒂与鸿蒙智行、江淮汽车和引望达成合作 。▲ 玛莎拉蒂 Levante Stellantis 集团还公布了此次的合作细节： 在中国大陆以外的市场， 玛莎拉蒂将主导车辆关键属性的定义 ，涵盖概念、设计、性能、驾驶动态、验证、质量及客户体验等方面。在中国大陆市场， 纯电动车型及增程式电动车型计划采用尊界（MAEXTRO）新能源汽车品牌 ，玛莎拉蒂负责主导设计和底盘动态调校。玛莎拉蒂将继续在中国大陆市场以玛莎拉蒂品牌销售现有产品阵容及全新 E 级车型的混合动力版本 。IT之家从 Stellantis 集团了解到，在欧洲和北美两大核心市场，玛莎拉蒂计划优化零售网络，聚焦潜力最大的网点，以提升经销商效率和盈利能力。在中国大陆， 玛莎拉蒂将探索与尊界开展潜在的渠道合作 ，借助尊界现有的豪华汽车销售网络支持玛莎拉蒂品牌的增长规划。",
+      "published": "2026-12-11T13:16:51+00:00",
+      "summary": "IT之家 12 月 11 日消息，据 NBC News 当地时间 12 月 10 日报道，美国网络司令部（US Cyber Command）旗下两处内网遭到外部入侵。目前尚不清楚入侵造成了多大程度的影响，也没有公开信息确认攻击者的身份、入侵途径以及是否有数据遭到窃取。与此同时，五角大楼（美国国防部，又称战争部）已下令暂停并隔离整个部门的软件开发系统，要求相关系统在出台新的安全要求前保持离线状态。据报道，五角大楼此次采取措施，源于一场针对美国国防部软件供应链的独立网络攻击活动。一家商业软件供应商此前通知美国国防部，其源代码遭到未经授权的修改。与此同时，攻击者还试图针对五角大楼用于构建、测试和部署软件的多个开发平台发起攻击。据报道，美国国防部已下令关闭并隔离整个部门的软件开发环境，相关系统需要等待新的网络安全要求出台后才能恢复使用。",
       "score": 50,
       "original_title": "",
       "translated": false,
       "priority": 25,
-      "uid": "1881af596d1b"
+      "uid": "00c41d94ed96"
     },
     {
-      "title": "Rivian 详述新的 Anthropic Claude AI 集成及类似特斯拉的驾驶技术",
-      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "title": "长城魏建军谈摩托车 13 年报废：老规则束缚市场影响国际竞争力，问题在危险骑行",
+      "link": "https://www.ithome.com/1/040/762.htm",
+      "source": "IT之家·出行",
+      "category": "健康生活",
+      "published": "2026-12-11T13:59:22+00:00",
+      "summary": "IT之家 12 月 11 日消息，长城汽车董事长魏建军今日发布视频，表示自己作为一名骑车近 40 年的摩友，就摩托车和产业政策，有些心里话和大家分享。魏建军回顾了建国后摩托车从进口到国产的历程，1986 年成为摩托车 13 年报废政策的重要起点。（IT之家注：1986 年，国家经委、计委等部委联合发布了 《关于加速老旧汽车报废更新的暂行规定》（经机〔1986〕560 号），这被普遍视为国内机动车强制报废制度的早期框架。） 魏建军指出，在新时代下，摩托车不再只是生产资料，更是体育娱乐和新生活方式的表达。他引用数据称，2025 年中国摩托车出口达 800 亿元，本田摩托车板块年收入 1900 亿元。魏建军强调，中国现在有完整的摩托车产业链和生产技术， 如果本土市场被老规则束缚，在国际竞争中就难以挺直腰杆 。",
+      "score": 45,
+      "original_title": "",
+      "translated": false,
+      "priority": 25,
+      "uid": "052562439b34"
+    },
+    {
+      "title": "南非推动液化天然气和矿产交易以缓和美关系",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/South-Africa-Pitches-LNG-and-Mineral-Deals-to-Thaw-US-Relations.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-11T14:30:00+00:00",
+      "summary": "战争损失、美国制裁以及……创纪录的厄尔尼诺……《金融时报》周五报道，南非驻美大使罗尔夫·迈耶提出了一项矿产交易以及南非在未来20年内购买多达310亿美元美国液化天然气的计划，旨在缓解两国紧张关系并确保获得迈阿密G20峰会的邀请，报道引述了这位大使所写的一封信。",
+      "score": 15,
+      "original_title": "South Africa Pitches LNG and Mineral Deals to Thaw U.S. Relations",
+      "translated": true,
+      "priority": 0,
+      "uid": "7129b7398e25"
+    },
+    {
+      "title": "国际能源署在供应下降之际，对2027年石油过剩的预测予以缓和",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Tempers-Forecast-of-2027-Oil-Glut-as-Supply-Dips.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-11T13:30:00+00:00",
+      "summary": "俄罗斯天然气工业股份公司预计将开通一个……河北的一座煤电厂现在……国际能源署（IEA）在周五发布的每月《石油市场报告》中表示，随着供应和观察到的库存在11月下降，全球石油市场明年的过剩可能比之前担心的要小。该机构目前的全球石油平衡显示，2027年的供应过剩约为每日250万桶（bpd），较之前的过剩300万桶有所下调。",
+      "score": 15,
+      "original_title": "IEA Tempers Forecast of 2027 Oil Glut as Supply Dips",
+      "translated": true,
+      "priority": 0,
+      "uid": "726be6299ccf"
+    },
+    {
+      "title": "随着海湾出口恢复缓解供应担忧，油价下滑",
+      "link": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-as-Recovering-Gulf-Exports-Ease-Supply-Fears.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-11T12:30:00+00:00",
+      "summary": "由于美国库存上升和墨西哥湾出口恢复为卖方提供了更多操作空间，1月WTI原油期货本周下跌。对油轮和能源设施的攻击持续威胁供应，但交易者也在关注2027年全球可能出现的供应过剩。格林尼治标准时间周五00:25，1月WTI原油期货交易价格为81美元。",
+      "score": 15,
+      "original_title": "Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears",
+      "translated": true,
+      "priority": 0,
+      "uid": "ebc5099a211d"
+    },
+    {
+      "title": "随着零售商多样化承运商，最后一公里配送公司正在获得优势",
+      "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
       "source": "CNBC",
       "category": "A股与宏观",
-      "published": "2026-12-09T22:35:23+00:00",
-      "summary": "Rivian汽车公司周三宣布计划推出新的无手驾驶技术，并表示正在与Anthropic合作，将Claude人工智能集成到其电动汽车中。Rivian预计将从下周开始向部分车主发布其“点对点”高级驾驶辅助系统。随后，该系统将更广泛地推广到其R2和第二代R1 SUV车型中，通过...",
-      "score": 25,
-      "original_title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+      "published": "2026-12-11T12:00:01+00:00",
+      "summary": "两天送达曾经是一项壮举。现在，消费者已经习惯了随时快速收到包裹。这导致能够尽快将快递送到家门口的公司的数量增加。在最后一公里配送市场中，很大一部分市场份额由UPS、FedEx、美国邮政服务甚至亚马逊等物流巨头占据。但在这一层之下，专家表示，一个新的子市场正在出现……",
+      "score": 15,
+      "original_title": "Last-mile delivery companies gain ground as retailers diversify carriers",
       "translated": true,
       "priority": 0,
-      "uid": "1b65031ec79e"
+      "uid": "fdd28d08f9cc"
     },
     {
-      "title": "在符合条件的编码代理中试用您的 Google AI Ultra 计划",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "title": "斯泰兰蒂斯的玛莎拉蒂复苏计划包括与中国的合作、新产品以及迪拜的一个岛屿",
+      "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
+      "source": "CNBC",
+      "category": "A股与宏观",
+      "published": "2026-12-10T20:17:50+00:00",
+      "summary": "斯泰兰蒂斯周四宣布了针对其陷入困境的玛莎拉蒂豪华品牌的扭转计划，该计划依赖于中国合作伙伴关系、新产品及其他独特投资，例如迪拜的“玛莎拉蒂岛”。这家汽车制造商周四披露了与中国汽车制造商江淮汽车以及中国科技公司华为关联企业HIMA和银网的“长期工业和技术”合作。",
+      "score": 15,
+      "original_title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+      "translated": true,
+      "priority": 0,
+      "uid": "5003c275bc45"
+    },
+    {
+      "title": "SynthID检测器的新更新",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "source": "Google AI Blog",
       "category": "AI与科技",
-      "published": "2026-12-09T22:30:00+00:00",
-      "summary": "极简编辑横幅显示 Gemini 火花以及 Google AI Ultra，文字行‘在参与的编码代理中直接使用 Gemini 4’，以及 Amp Code、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 的芯片。",
-      "score": 20,
-      "original_title": "Try your Google AI Ultra plan in eligible coding agents",
-      "translated": true,
-      "priority": 0,
-      "uid": "ed2656b1a872"
-    },
-    {
-      "title": "中国的太阳能产能过剩预计将持续到2027年",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Solar-Overcapacity-Set-to-Persist-into-2027.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-10T13:30:00+00:00",
-      "summary": "核管理委员会已批准…中央情报局局长约翰·拉特克利夫预测…中国光伏产业在2027年将继续面临产能过剩的问题，就像过去三年一样，顶级行业高管在中国光伏行业协会年终会议上警告说。自2024年以来，中国蓬勃发展的太阳能设备行业一直在应对生产过剩，这压低了产品价格，并且…",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "SynthID 检测器的新更新 SynthID 检测器现在可以检查上传的图片、视频和音频中的 C2PA 内容凭证，以及来自 Google 及合作伙伴（包括 OpenAI、NVIDIA、Kakao、Apple 和新合作伙伴 HeyGen）的不可察觉的 SynthID 水印——让您在一个地方获得更多上下文信息。今天，Google Cloud 还将 Verify AI API 普遍推出用于图片，将 C2PA 内容凭证与...",
       "score": 15,
-      "original_title": "China’s Solar Overcapacity Set to Persist into 2027",
+      "original_title": "New updates to SynthID Detector",
       "translated": true,
       "priority": 0,
-      "uid": "7fa5d57b6cca"
+      "uid": "8db8b17185a0"
     },
     {
-      "title": "随着液化天然气涌入，欧洲天然气价格徘徊在两个月低点附近",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Hover-Near-Two-Month-Lows-as-LNG-Floods-In.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-10T11:30:00+00:00",
-      "summary": "荷兰能源分析师马蒂恩·维瑟……在埃及精炼伊拉克原油……周四早盘，阿姆斯特丹的欧洲基准天然气价格小幅上涨，但仍接近两个月低点，因为欧洲仍然吸引大部分现货液化天然气供应，从而减缓了储气库存的提取速度。荷兰标题转移设施（TTF）的近月价格，作为欧洲天然气交易的基准，上涨了1%，达到83美元。",
+      "title": "Search Live 为您的语音对话添加了新的视觉响应。",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI Blog",
+      "category": "AI与科技",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "Search Live 为您的语音对话添加了新的视觉响应。Search Live 非常适合提出问题和大声讨论想法，但有时看到信息的视觉呈现也很有帮助。得益于我们新的 Gemini 4 Live 模型，Search Live 现在可以在屏幕上提供一目了然的视觉响应，以补充语音对话。也许您需要帮助制作姜饼屋，或者想要一个…",
       "score": 15,
-      "original_title": "European Gas Prices Hover Near Two-Month Lows as LNG Floods In",
+      "original_title": "Search Live adds new visual responses for your voice conversations.",
       "translated": true,
       "priority": 0,
-      "uid": "894d28e3d9a2"
+      "uid": "706ac8f07a13"
     },
     {
-      "title": "印度寻求成为海湾地区石油转运的安全港",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-10T10:15:00+00:00",
-      "summary": "这笔交易可能引发潜在的冲突……全球四分之一……印度正在努力将其水域定位为船对船（STS）货物转运的替代方案，这些货物已安全驶出霍尔木兹海峡，因阿曼湾主要STS地点的航行威胁不断上升。",
-      "score": 15,
-      "original_title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-      "translated": true,
-      "priority": 0,
-      "uid": "8382a8762819"
-    },
-    {
-      "title": "众议院通过法案，禁止中国车辆在美国销售至少至2042年",
+      "title": "众议院通过法案，禁止中国汽车在美国销售至少至2042年",
       "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
       "source": "CNBC",
       "category": "A股与宏观",
@@ -198,32 +224,6 @@
       "translated": true,
       "priority": 0,
       "uid": "727744bd2853"
-    },
-    {
-      "title": "百事公司动荡美国领导层，在转型期间暂停供应链变动",
-      "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-      "source": "CNBC",
-      "category": "A股与宏观",
-      "published": "2026-12-09T19:05:14+00:00",
-      "summary": "根据CNBC看到的一封内部信件，百事公司正在调整其美国领导层，并在将其食品和饮料部门的供应链整合的计划上打退堂鼓。根据百事公司北美区首席执行官Ram Krishnan给北美员工的备忘录，该公司已经为其美国食品和饮料业务以及一名新的美国首席商务官任命了新领导人。",
-      "score": 15,
-      "original_title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-      "translated": true,
-      "priority": 0,
-      "uid": "e8647b551742"
-    },
-    {
-      "title": "我们正在与政策制定者共同设计一个人工智能研究助手。",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "Google AI Blog",
-      "category": "AI与科技",
-      "published": "2026-12-09T17:00:00+00:00",
-      "summary": "我们正在共同设计一个面向政策制定者的人工智能研究助手。谷歌研究院正与南非总统府和斯泰伦博斯大学政策创新实验室合作，共同设计 Policy Compass，这是一款面向政策制定者的早期人工智能研究助手。通过在比勒陀利亚启动的为期两年的研究合作伙伴关系和实境实验室，我们的团队正与总统府官员一起处理真实的政策案例。",
-      "score": 15,
-      "original_title": "We’re co-designing an AI research assistant for policymakers.",
-      "translated": true,
-      "priority": 0,
-      "uid": "a182a19a192c"
     },
     {
       "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
@@ -239,48 +239,48 @@
       "uid": "6c1cb5c7bc03"
     },
     {
-      "title": "使用 Nano Banana 3，在搜索中创建和编辑图像，这是我们迄今为止最好的图像模型。",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "title": "Playground 正在向世界更多的国家和语言扩展。",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "source": "Google AI Blog",
       "category": "AI与科技",
-      "published": "2026-12-08T17:00:00+00:00",
-      "summary": "使用 Nano Banana 3 在搜索中创建和编辑图像，这是我们迄今为止最好的图像模型。从今天起，我们迄今为止最精准、最出色的图像模型——Nano Banana 3——将在全球范围内的 Google 搜索中推出。Nano Banana 3 的设计是为了让人们获得更多的精确性和控制力，因此你可以编辑和完善你的图像，直到它们看起来完美无缺。",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "Playground 正在向世界更多国家和语言扩展。自今年十月在美国推出 Playground 以来，我们看到社区成员用纯粹的想象力创建游戏——从古怪的猫咪角色扮演游戏到混乱的派叠比赛——所有这些都无需编写一行代码。从今天起，Playground 将扩展到 30 多个新国家，包括印度、加拿大、阿根廷、智利、瑞士、所…",
       "score": 10,
-      "original_title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "original_title": "Playground is expanding to more countries and languages around the world.",
       "translated": true,
       "priority": 0,
-      "uid": "5a645d513389"
+      "uid": "012f07186b62"
     }
   ],
   "market": {
     "indices": [
       {
         "name": "上证指数",
-        "price": 3652.7078,
-        "change": 17.6366,
-        "pct": 0.49,
-        "amount_yi": 8037.81
+        "price": 3629.0979,
+        "change": -23.6099,
+        "pct": -0.65,
+        "amount_yi": 8518.78
       },
       {
         "name": "深证成指",
-        "price": 10795.1,
-        "change": 127.649,
-        "pct": 1.2,
-        "amount_yi": 8634.94
+        "price": 10684.36,
+        "change": -110.742,
+        "pct": -1.03,
+        "amount_yi": 8623.35
       },
       {
         "name": "创业板指",
-        "price": 2339.31,
-        "change": 35.018,
-        "pct": 1.52,
-        "amount_yi": 1697.29
+        "price": 2316.96,
+        "change": -22.351,
+        "pct": -0.96,
+        "amount_yi": 1784.06
       },
       {
         "name": "沪深300",
-        "price": 4016.9479,
-        "change": 21.1001,
-        "pct": 0.53,
-        "amount_yi": 4357.42
+        "price": 3989.7512,
+        "change": -27.1967,
+        "pct": -0.68,
+        "amount_yi": 4699.12
       }
     ],
     "holdings": [
@@ -289,11 +289,11 @@
         "symbol": "601088",
         "shares": 100,
         "cost": 31.7264,
-        "price": 49.42,
-        "market_value": 4942.0,
-        "pnl": 1769.36,
-        "pnl_pct": 55.77,
-        "weight_hint": "44.0%",
+        "price": 50.44,
+        "market_value": 5044.0,
+        "pnl": 1871.36,
+        "pnl_pct": 58.98,
+        "weight_hint": "44.4%",
         "note": "",
         "available": true
       },
@@ -302,10 +302,10 @@
         "symbol": "600900",
         "shares": 100,
         "cost": 26.9641,
-        "price": 30.3,
-        "market_value": 3030.0,
-        "pnl": 333.59,
-        "pnl_pct": 12.37,
+        "price": 30.64,
+        "market_value": 3064.0,
+        "pnl": 367.59,
+        "pnl_pct": 13.63,
         "weight_hint": "27.0%",
         "note": "",
         "available": true
@@ -315,11 +315,11 @@
         "symbol": "601398",
         "shares": 300,
         "cost": 6.2584,
-        "price": 8.92,
-        "market_value": 2676.0,
-        "pnl": 798.48,
-        "pnl_pct": 42.53,
-        "weight_hint": "23.8%",
+        "price": 8.93,
+        "market_value": 2679.0,
+        "pnl": 801.48,
+        "pnl_pct": 42.69,
+        "weight_hint": "23.6%",
         "note": "",
         "available": true
       },
@@ -328,11 +328,11 @@
         "symbol": "159995",
         "shares": 200,
         "cost": 1.59,
-        "price": 0.911,
-        "market_value": 182.2,
-        "pnl": -135.8,
-        "pnl_pct": -42.7,
-        "weight_hint": "1.6%",
+        "price": 0.877,
+        "market_value": 175.4,
+        "pnl": -142.6,
+        "pnl_pct": -44.84,
+        "weight_hint": "1.5%",
         "note": "代码按芯片ETF近似跟踪，可按实际持仓代码修改",
         "available": true
       },
@@ -341,10 +341,10 @@
         "symbol": "510300",
         "shares": 100,
         "cost": 4.97,
-        "price": 4.093,
-        "market_value": 409.3,
-        "pnl": -87.7,
-        "pnl_pct": -17.65,
+        "price": 4.067,
+        "market_value": 406.7,
+        "pnl": -90.3,
+        "pnl_pct": -18.17,
         "weight_hint": "3.6%",
         "note": "",
         "available": true
@@ -365,121 +365,109 @@
     ],
     "sectors": [
       {
-        "name": "半导体/电子 · 半导体材料",
-        "pct": 3.99,
-        "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": 16.97,
-        "source": "东财行业"
-      },
-      {
-        "name": "金融/银行 · 金融信息服务",
-        "pct": 2.8,
-        "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": 0.1,
-        "source": "东财行业"
-      },
-      {
-        "name": "半导体/电子 · 半导体设备",
-        "pct": 2.56,
-        "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": 48.19,
-        "source": "东财行业"
-      },
-      {
         "name": "新能源/光伏 · 蓄电池及其他电池",
-        "pct": 2.43,
+        "pct": 4.64,
         "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": 0.91,
+        "main_flow_yi": 1.85,
         "source": "东财行业"
       },
       {
-        "name": "煤炭 · 煤炭行业",
-        "pct": 0.65066246884429,
-        "why": "对应中国神华，关注煤价与高股息逻辑",
+        "name": "电力/公用 · 电力",
+        "pct": 1.61,
+        "why": "对应长江电力，关注来水与股息稳定性",
+        "main_flow_yi": 17.87,
+        "source": "东财行业"
+      },
+      {
+        "name": "电力/公用 · 公用事业",
+        "pct": 1.59,
+        "why": "对应长江电力，关注来水与股息稳定性",
+        "main_flow_yi": 16.27,
+        "source": "东财行业"
+      },
+      {
+        "name": "石油 · 石油行业",
+        "pct": -0.037942024586432,
+        "why": "能源价格联动，影响通胀与高股息板块风险偏好",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
         "name": "金融/银行 · 金融行业",
-        "pct": 0.59292230848949,
+        "pct": -0.30415167029959,
         "why": "对应工商银行，关注净息差与分红",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
-        "name": "电力/公用 · 供水供气",
-        "pct": 0.43981202554525,
-        "why": "对应长江电力，关注来水与股息稳定性",
+        "name": "煤炭 · 煤炭行业",
+        "pct": -0.32583478872872,
+        "why": "对应中国神华，关注煤价与高股息逻辑",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
-        "name": "石油 · 石油行业",
-        "pct": 0.098746676794531,
-        "why": "能源价格联动，影响通胀与高股息板块风险偏好",
+        "name": "半导体/电子 · 电子器件",
+        "pct": -2.6719011025727,
+        "why": "对应半导体ETF，关注景气与政策",
         "main_flow_yi": null,
         "source": "新浪行业"
       }
     ],
-    "policy_news": [],
+    "policy_news": [
+      {
+        "title": "中国证监会出手，严肃查处！这家公司涉嫌欺诈发行，或被强制退市！",
+        "link": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunez3357705.shtml",
+        "level": "高",
+        "tag": "政策"
+      }
+    ],
     "industry_news": [
       {
-        "title": "红利年末重回视野！标普A股红利ETF华宝（562060）标的指数收涨0.92%！朗姿股份涨停，大消费全面走强",
-        "link": "https://finance.sina.com.cn/money/fund/etf/2026-12-10/doc-inkcsifz3657946.shtml",
+        "title": "光大银行延安分行被罚35万元：贷款管理不审慎，流贷资金被挪用于偿还固贷",
+        "link": "https://finance.sina.com.cn/jryx/fd/2026-12-11/doc-inkcuspf4823394.shtml",
         "level": "中",
         "tag": "行业"
       },
       {
-        "title": "150亿元ABN注册额度集中披露 信托加速布局银行间资产证券化市场",
-        "link": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsihi5335409.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "A股银行掌门人图谱：“60后”守大行、“70后”挑大梁、“80后”有望破零",
-        "link": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsihe6312506.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "18只半导体ETF单日成交近千亿，冲高回落是何原因？",
-        "link": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsifx5934132.shtml",
+        "title": "AI提效成果显现 高盛据悉考虑削减初级银行家招聘规模",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcunez3373040.shtml",
         "level": "中",
         "tag": "行业"
       }
     ],
     "market_news": [
       {
-        "title": "重大资产重组！百亿A股公司明起停牌，今日股价大涨",
-        "link": "https://finance.sina.com.cn/stock/s/2026-12-10/doc-inkcsifz3665868.shtml",
+        "title": "盘前：纳指期货涨0.23% 避险资金涌入美债",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcunez3384250.shtml",
         "level": "中",
         "tag": "股市"
       },
       {
-        "title": "港股上市不满一年，迅策拟再冲击A股上市",
-        "link": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsihi5311692.shtml",
+        "title": "股市遭遇抛售，资金涌入避险，美债收益率下行",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcunez3358606.shtml",
         "level": "中",
         "tag": "股市"
       }
     ],
-    "total_market_value": 11239.5,
-    "total_pnl": 2677.93,
-    "total_amount_yi": 16672.75,
-    "bias": "偏多",
-    "volume_note": "量能：两市合计约 16673 亿元（接口口径），成交偏活跃",
-    "sector_note": "行业分化：偏强 半导体材料、金融信息服务、半导体设备；偏弱 暂无",
-    "tip": "成交量放大+上涨，比缩量上涨更有参考价值",
+    "total_market_value": 11369.1,
+    "total_pnl": 2807.53,
+    "total_amount_yi": 17142.13,
+    "bias": "偏空",
+    "volume_note": "量能：两市合计约 17142 亿元（接口口径），成交偏活跃",
+    "sector_note": "行业分化：偏强 蓄电池及其他电池、电力、公用事业；偏弱 石油行业、金融行业、煤炭行业",
+    "tip": "一条政策新闻短期可能反应过度，等市场消化1-3天再判断方向",
     "errors": []
   },
   "learning": {
-    "title": "什么是指数",
-    "body": "沪深300（Shanghai-Shenzhen 300 Index，沪深两市规模大、流动性好的300家公司）像“大盘平均分”。你买的300ETF，本质上就是在跟踪这个平均分。",
+    "title": "PE（市盈率）",
+    "body": "PE = 股价 ÷ 每股收益，粗看股票贵不贵。银行/能源股常见区间更低；神华这类更常结合股息率一起看，别只看PE。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "通信铁塔",
-    "text": "今儿聊【通信铁塔】。这铁塔往山上一立，跟个钢筋仙鹤似的，鹤不飞，人得爬。领导说“顺便看看点位”，这顺便俩字一出，你就知道中午泡面泡不上了。缆没拉上先拉上脸色，链路没通先把汇报通了。社会经验：凡写着“现场简单勘察”的，背包里都得备双袜子。"
+    "topic": "A股开盘",
+    "text": "今儿聊【A股开盘】。早盘像相亲：看着挺热闹，真心没几个。神华长江电力坐那儿跟老干部似的，不吵不闹，偶尔点个头；主题炒作跟广场舞大妈似的，音箱一响全场跟。社会经验：能吃息的先吃息，能睡觉的别盯盘——盯盘不涨，只涨血压。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [
