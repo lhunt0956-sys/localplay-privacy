@@ -1,6 +1,6 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2026-12-14T21:27:34.358822+08:00",
+  "generated_at": "2026-12-16T03:10:03.756106+08:00",
   "timezone": "Asia/Shanghai",
   "count": 18,
   "items": [
@@ -9,7 +9,7 @@
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-14T13:27:51+00:00",
+      "published": "2026-12-15T19:10:20+00:00",
       "summary": "在过去几个月里，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术存在弱点。这些弱点存在于基础数学中，并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
       "score": 70,
       "original_title": "Anthropic / Claude：Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -18,256 +18,256 @@
       "uid": "eb5e85a88dcb"
     },
     {
-      "title": "在旧金山投资",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "动态怪异机器编程",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
-      "published": "2026-12-10T15:00:00+00:00",
-      "summary": "投资旧金山 旧金山是 OpenAI 的总部所在地，我们长期以来一直与当地组织合作，以支持城市人口、增强小型企业，并帮助更多人从人工智能中受益。今天，我们在这些努力的基础上，承诺提供高达 1 亿美元的贷款，以帮助在旧金山建造更多住房。我们的承诺支持由 ... 主导的 SF Housing Catalyst Fund 倡议。",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary": "摘要 一些安全团队曾认为难以利用的漏洞现在可能通过人工智能可靠地被利用。防御者应重新审视他们评估可利用性和优先修复的方式。我们描述了一种新的利用技术——动态怪异机器编程，其中模型可以为当前的实时目标动态定制其有效负载和利用技术，例如，通过采取不同的策略...",
       "score": 60,
-      "original_title": "Investing in San Francisco",
+      "original_title": "Dynamic Weird Machine Programming",
       "translated": true,
       "priority": 0,
-      "uid": "2c2198104b9a"
+      "uid": "1ee962f7584a"
     },
     {
-      "title": "缓解电网拥堵",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "title": "双子座4号如何帮助科学家加速研究",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "source": "Google DeepMind",
       "category": "头部AI动态",
-      "published": "2026-12-11T14:59:34+00:00",
-      "summary": "缓解电网拥堵 引入两种在毫秒级帮助缓解电网拥堵的新方法 今天，我们介绍两种新的机器学习模型，CANOS-PST 和 CANOS-Switch，它们可以帮助电网运营商在传统工具所需时间的一小部分内缓解电力拥堵。通过找到更智能的方式在瓶颈周围分配电力，这些模型可以支持更加经济、可靠的电力...",
-      "score": 40,
-      "original_title": "Easing power grid congestion",
+      "published": "2026-12-15T17:53:30+00:00",
+      "summary": "双子座4号如何帮助科学家加速他们的研究 科学进步长期以来依赖于研究人员手头的工具。我们的目标很简单：通过在Google反重力平台上的双子座模型赋能科学家，这个平台是我们的AI代理平台，以应对世界上最重要的科学挑战并造福人类。最早利用代理工作流程的研究人员来自计算领域，在这些领域，编码...",
+      "score": 45,
+      "original_title": "How Gemini 4 is helping scientists accelerate their research",
       "translated": true,
       "priority": 0,
-      "uid": "15e3ec84fb96"
+      "uid": "418872be491b"
     },
     {
-      "title": "CounterPoint 预计 2027 年超 5000 万部智能手机将采用翻新回收内存，成本优势达 40%-60%",
-      "link": "https://www.ithome.com/1/041/672.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-12-14T09:47:45+00:00",
-      "summary": "IT之家 12 月 14 日消息，受内存价格高企、存储厂商产能优先倾斜 AI 与服务器应用影响，越来越多智能手机厂商开始采用翻新回收 DRAM 以控制物料成本、缓解供应风险。Counterpoint Research 估算， 2026 年搭载回收内存的智能手机出货量约为 2000 万部，2027 年将增长至 5000 万部以上 ；在 2027 年全球智能手机整体出货量预计进一步下滑 6% 的背景下，这类设备的全球出货占比将从 2026 年的 1.9% 提升至 4.部分手机厂商早在 2026 年上半年就已开始导入回收内存芯片，2026 年第四季度，更多厂商要么在产品中采用回收内存，要么开展相关评估。但目前 OEM 面临的核心制约包括 批次间质量波动较大、供应周期可视性短、价格折扣持续收窄 。Counterpoint Research 研究总监 MS Hwang 表示，回收 DRAM 已经是规模达数百万部的市场，远超出最初几百万部的预期；",
-      "score": 65,
-      "original_title": "",
-      "translated": false,
-      "priority": 40,
-      "uid": "45733ba28ee1"
-    },
-    {
-      "title": "Anthropic / Claude：更新我们八月风险报告中的对齐和人工智能研发风险评估",
-      "link": "https://www.anthropic.com/news/risk-report-updates",
+      "title": "Anthropic / Claude：公告",
+      "link": "https://www.anthropic.com/news/announcements",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-14T13:27:51+00:00",
-      "summary": "2026年8月，我们发布了最新的风险报告，这是对我们的人工智能系统所带来灾难性风险水平以及我们正在采取的减缓措施的定期评估。今天，我们发布该报告的两个更新，以反映我们最新的内部模型如何改变了我们对灾难性风险的评估，这些风险来自于错误对齐和自动化人工智能研究与开发（AI R&D）。",
-      "score": 65,
-      "original_title": "Anthropic / Claude：Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "published": "2026-12-15T19:10:20+00:00",
+      "summary": "公告 - 2026年12月5日\nAnthropic与OpenAI关于近期密码学进展的联合声明\n我们正在与OpenAI发布一份关于近期密码学进展的联合声明，其中包括我们的研究人员在测试未发布模型时分别发现的漏洞，以及我们为何支持美国政府快速推进后量子标准的呼吁。",
+      "score": 60,
+      "original_title": "Anthropic / Claude：Announcements",
       "translated": true,
       "priority": 0,
-      "uid": "0cda65329c7a"
+      "uid": "1c262b0ddbb0"
     },
     {
-      "title": "向人权捍卫者致敬",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "title": "评判气泡",
+      "link": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
-      "published": "2026-12-10T14:00:00+00:00",
-      "summary": "尊重人权捍卫者 在国际人权日，我们分享资源给那些选择使用人工智能的人权捍卫者。OpenAI 的使命是确保人工通用智能（AGI）惠及全人类。我们相信人工智能应扩展人类的能力，同时让人类掌控它所塑造的未来。人权是这一使命的基础，在这个人权日，我们正在表彰那些为此做出贡献的人……",
-      "score": 60,
-      "original_title": "Honoring human rights defenders",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary": "判断泡沫 超级智能无法为我们做到的事情。作者注：这是我们关于下一经济系列的第三篇文章。它反映了我们的独立观点，而非 OpenAI 或我们同事的观点。把我们两个人和世界上最好的律师通个电话，然后把我们送上法庭。我们会有相当的提升，但你仍然应该雇用其他人。",
+      "score": 55,
+      "original_title": "The judgement bubble",
       "translated": true,
       "priority": 0,
-      "uid": "7786d2bdaf90"
+      "uid": "3aa06c839e03"
     },
     {
-      "title": "内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%",
-      "link": "https://www.ithome.com/1/041/679.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-12-14T10:04:59+00:00",
-      "summary": "IT之家 12 月 14 日消息，韩媒 THE ELEC 当地时间 11 日报道称，该国 AI ASIC 设计企业 HyperAccel 计划将其人工智能加速器新品 Bertha 的 PCIe AIC 预期定价从 5000 美元左右提升至最高 7500 美元， 涨幅达到 50% 。Bertha 基于三星晶圆代工的 4nm 工艺，片外 LPDDR5X 缓存带宽 546GB/s，容量 128GB 或 256GB。这里提到的 5000 美元和 7500 美元对应的都是 128GB 配置。像 HyperAccel 这样的企业体量较小，在与上游供应商的谈判中处于较不利位置，更难以应对存储器“超级周期”带来的 DRAM 成本上升。即使 Bertha 使用了通用 DRAM 而不是 HBM， 承受的成本压力也逼迫企业大幅调价 。",
-      "score": 55,
-      "original_title": "",
-      "translated": false,
-      "priority": 25,
-      "uid": "cb284fdfac66"
-    },
-    {
-      "title": "德州拟建数据中心项目大部分未找到客户",
-      "link": "https://www.solidot.org/story?sid=86153",
+      "title": "针对微软 IIS 漏洞的攻击在扩大",
+      "link": "https://www.solidot.org/story?sid=86170",
       "source": "Solidot·通信",
       "category": "通信与安防",
-      "published": "2026-12-12T16:55:09+00:00",
-      "summary": "德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。传统数据中心运营商通常会先找到客户，再向电网运营商提交接入申请，随着大量资本涌入 AI 领域，投机者纷纷入场，试图将土地与电力资源打包成项目，再向科技公司兜售。在这消息公布前，一家数据中心运营商 Nscale 因筹资困难被迫暂停一处为 Anthropic 公司提供算力的数据中心项目。",
-      "score": 55,
+      "published": "2026-12-15T09:02:26+00:00",
+      "summary": "微软上周的例行安全更新修复了高危漏洞 CVE-2026-142748 aka NemesIIS，该漏洞的风险评分为 9.8/10 分。在发布补丁数小时内，众多黑客组织就在 AI 工具帮助下对尚未及时打上补丁的 IIS 服务器展开攻击。安全公司 ESET 周一报告称发现了一种蠕虫病毒，其设计目的旨在对互联网进行详尽扫描，搜寻存在 NemesIIS 漏洞的服务器，在发现后对其发动攻击。受攻击影响的美国政府机构包括 NASA、能源部、专利局、国家公园管理局，以及橡树岭国家实验室和内华达国家安全基地等政府相关实体。任何安装了 IIS 的 Windows 服务器管理员都应确保服务器已安装所有补丁，检查日志以确认服务器是否已被入侵。",
+      "score": 25,
       "original_title": "",
       "translated": false,
-      "priority": 25,
-      "uid": "b41d65d5e519"
+      "priority": 0,
+      "uid": "dcf01836d4c9"
     },
     {
-      "title": "安克睡眠耳机 Sleep 4 开售：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元",
-      "link": "https://www.ithome.com/1/041/749.htm",
-      "source": "IT之家·出行",
-      "category": "健康生活",
-      "published": "2026-12-14T11:00:07+00:00",
-      "summary": "IT之家 12 月 14 日消息，安克睡眠耳机 Sleep 4 今晚 20:00 开售，新品首发价 1699 元， 首发补贴价 1299 元 。这款耳机提供白色、蓝色、粉色三种配色；充电盒升级为 3 麦融合阵列，支持 360° 鼾声拾音监测，可精准识别鼾声音量与类型，耳机端 AI 实时分析并自适应调整播放的掩蔽音频，盖过鼾声起伏。降噪方面，Sleep 4 针对睡眠环境中常见的家电嗡鸣、车流轰鸣、邻里人声等中低频噪音做了专项优化，平均降噪深度较上一代提升 3-5dB。佩戴结构上，Sleep 4 采用全新错层分压结构，机身轮廓缩小 20%，耳机轮廓贴着耳形走、避开耳朵压痛区；单耳约 3g，搭配柔软硅胶耳塞与 3D 曲面腔体，翻身侧睡不压不硌。包装内自带 XS-XL 五码硅胶耳塞与 0-3 四码防滑耳翼，支持自由组合。",
+      "title": "双子座4号如何帮助科学家加速研究",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "category": "AI与科技",
+      "published": "2026-12-15T17:30:00+00:00",
+      "summary": "抽象的3D数字艺术，呈现由半透明磨砂玻璃丝带、蓝色分子几何格子结构、细金属棒和平滑球体组成的复杂构图，这些元素排列在石制基座上，背景为渐变蓝色。",
+      "score": 20,
+      "original_title": "How Gemini 4 is helping scientists accelerate their research",
+      "translated": true,
+      "priority": 0,
+      "uid": "364d11569da2"
+    },
+    {
+      "title": "韩国全民 AI 服务启用第一天故障频发",
+      "link": "https://www.solidot.org/story?sid=86175",
+      "source": "Solidot·通信",
+      "category": "通信与安防",
+      "published": "2026-12-15T16:06:54+00:00",
+      "summary": "solidot新版网站常见问题，请点击这里查看。 消息 本文已被查看 1259 次 韩国全民 AI 服务启用第一天故障频发 韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。“大家的 AI”为免费服务，用户可通过手机应用、电话、短信、电视等多种方式使用该服务。 https://cn.yna.co.kr/view/ACK20261215002100881",
       "score": 20,
       "original_title": "",
       "translated": false,
       "priority": 0,
-      "uid": "ab5f53007197"
+      "uid": "77000cee9d9d"
     },
     {
-      "title": "如何看待可穿戴设备给出的健康建议？",
-      "link": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
-      "source": "少数派",
-      "category": "健康生活",
-      "published": "2026-12-12T07:53:54+00:00",
-      "summary": "自从 6 年前入手第一个 Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，“能实时观测身体数据”这件事总让能让我安心。今年最让我期待的新玩具是 Oura Ring 5，和之前的腕带/手表不同，它对我是一个全新的品类，因此我也在拿到手的前几天里跃跃欲试，期待它能给我的健康和生活带来不一样的改变。但戴了几个月后，数据本身和我在 Apple Watch 上观测到的相差无几，但给我的感受却大有不同。这让我意识到：除了 App 界面和具体功能带来的直接差异之外，Oura Ring 和 Apple Watch 似乎是在用同样的数据讲不同的故事。这不禁引起了我的好奇心。如果说有些区别尚可用“技术发展限制”解释，但那些算法解读上的差异，分析同异常睡眠得出的不同结论，App 上鼓励和劝导的话术，到底是我身体的真实情况，还是公司操纵下的有意为之？",
-      "score": 20,
+      "title": "俄罗斯在塔吉克斯坦的燃料主导地位开始动摇",
+      "link": "https://oilprice.com/Energy/Energy-General/Russias-Fuel-Dominance-in-Tajikistan-Is-Beginning-to-Crack.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-15T19:00:00+00:00",
+      "summary": "塔吉克斯坦，作为中亚对俄罗斯依赖最重的经济体之一，近年来大幅减少了对俄罗斯燃料进口的依赖，转向地区供应商，因为克里姆林宫对乌克兰的战争暴露了从莫斯科获得超过90%石油的风险。",
+      "score": 15,
+      "original_title": "Russia’s Fuel Dominance in Tajikistan Is Beginning to Crack",
+      "translated": true,
+      "priority": 0,
+      "uid": "6d781d5be6e9"
+    },
+    {
+      "title": "苹果 visionOS 27.4 开发者预览版 Beta 发布",
+      "link": "https://www.ithome.com/1/042/521.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-15T18:15:39+00:00",
+      "summary": "IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），本次更新距离上次发布 Beta/RC 间隔 8 天。需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。本文由机器人发布，IT之家稍后将为大家带来具体更新内容。附 visionOS 27 发布历史： 2026-12-15：visionOS 27.3 (24N311) 2026-12-08：visionOS 27.3 RC (24N310) 2026-12-01：visionOS 27.3 Beta 3 (24N5307a) 2026-11-17：visionOS 27.",
+      "score": 15,
       "original_title": "",
       "translated": false,
       "priority": 0,
-      "uid": "9a2a517d8b15"
+      "uid": "c66ea1396ac6"
     },
     {
-      "title": "小米手环 10 Pro 新版本内测启动：澎湃 OS 4 视觉升级，支付宝新增极速支付",
-      "link": "https://www.ithome.com/1/041/748.htm",
-      "source": "IT之家·出行",
-      "category": "健康生活",
-      "published": "2026-12-14T10:57:58+00:00",
-      "summary": "IT之家 12 月 14 日消息，小米官方今日宣布，小米手环 10 Pro 新版本内测启动，本次“先锋体验计划”特邀 招募 300 名米粉 。 IT之家附升级相关内容如下： 升级内容： 全新的小米澎湃 OS 4 视觉升级 支付宝新增极速支付功能（需在手环端主动绑定支付宝并开启该功能、使用碰一下支付可无需二次确认直接支付） 运动结束提醒体验优化 健康研究空间不足新增同步提示 支持萌宠表盘，4 只小萌宠住进表盘市场，抬腕就能看 参与方式： 前往小米社区 App-我的-内测中心，报名“小米手环 10 Pro 新版本内测”项目 后续报名通过的用户将自动进入内测圈，用户可前往小米社区 App-内测中心查看 活动时间： 报名时间：2026 年 12 月 14 日 18:00 - 12 月 14 日 20:00，内测名额有限，报满后将暂停报名 活动时间：2026 年 12 月 15 日 15:00 - 12 月 22 日 24:00 预计在 2026 年 12 月 15 日上午 15 点前推送新版本",
-      "score": 15,
-      "original_title": "",
-      "translated": false,
-      "priority": 0,
-      "uid": "020eaa41bc54"
-    },
-    {
-      "title": "伊朗声称靠近霍尔木兹的三艘油轮再次触雷",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+      "title": "英国因能源网络攻击对俄罗斯实施新制裁",
+      "link": "https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-14T10:30:00+00:00",
-      "summary": "在埃及炼制伊拉克原油……现在在河北的一座煤电厂……伊朗海军表示，周一清晨，在霍尔木兹海峡以东，三艘油轮撞上了水雷并起火，伊朗称，这些船只在伊朗指定的“禁入区”航行，即在该航道及其附近水域。伊朗表示，这三艘油轮在黎明时分航行，当时雷达系统已关闭，但这一说法尚未……",
+      "published": "2026-12-15T17:00:00+00:00",
+      "summary": "安迪·伯纳姆表示，几乎可以肯定俄罗斯是今年六月针对英国能源部门的网络攻击的幕后推手。首相表示，英国将对俄罗斯联邦安全局的信号情报单位FSB第16中心实施制裁，因为其试图针对英国能源部门。",
       "score": 15,
-      "original_title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+      "original_title": "UK Hits Russia With New Sanctions Over Energy Cyberattack",
       "translated": true,
       "priority": 0,
-      "uid": "359ed28404d0"
+      "uid": "eaf87af901fa"
     },
     {
-      "title": "伊拉克誓言继续留在欧佩克，同时推动提高石油产量",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Vows-to-Stay-in-OPEC-as-It-Pushes-for-Higher-Oil-Production.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-14T09:15:00+00:00",
-      "summary": "委内瑞拉的石油复苏面临恶化……伊朗已经关闭了公共机构……伊拉克没有退出欧佩克的计划，尽管该国将在周末表示将致力于增加原油出口。该国石油部长巴西姆·穆罕默德·库代尔（Basim Mohammed Khudair）表示，彭博社引用其话称：“该组织符合我们的利益，我们将继续留在其旗下。”",
-      "score": 15,
-      "original_title": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production",
-      "translated": true,
-      "priority": 0,
-      "uid": "bdc62b41e25b"
-    },
-    {
-      "title": "人工智能正在改变购物者在这个假日季寻找礼物的方式",
-      "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+      "title": "在巴拉接班传闻中，通用汽车提拔产品主管安德森，总裁鲁斯",
+      "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
       "source": "CNBC",
       "category": "A股与宏观",
-      "published": "2026-12-13T13:00:01+00:00",
-      "summary": "随着越来越多的消费者采用人工智能工具，这项技术正在改变他们与品牌互动和发现产品的方式。他们越来越多地使用人工智能平台进行产品研究和个性化推荐，甚至转向零售商自有的人工智能聊天机器人。而这些工具正在迅速普及。",
+      "published": "2026-12-15T16:54:45+00:00",
+      "summary": "底特律——通用汽车周二任命首席产品官斯特林·安德森为公司下一任总裁，赋予这位潜在的首席执行官候选人更多的软件和车辆研发监督权。安德森将接替通用汽车总裁马克·鲁斯，这位资深汽车制造商将成为公司的副董事长。该汽车制造商的一位女发言人表示，这些晋升将于一月生效。",
       "score": 15,
-      "original_title": "AI is changing how shoppers find gifts this holiday season",
+      "original_title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
       "translated": true,
       "priority": 0,
-      "uid": "3544992c598c"
+      "uid": "dacec2ce6060"
     },
     {
-      "title": "SynthID检测器的新更新",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI Blog",
-      "category": "AI与科技",
-      "published": "2026-12-10T17:00:00+00:00",
-      "summary": "SynthID 检测器的新更新 SynthID 检测器现在可以检查上传的图片、视频和音频中的 C2PA 内容凭证，以及来自 Google 及合作伙伴（包括 OpenAI、NVIDIA、Kakao、Apple 和新合作伙伴 HeyGen）的不可察觉的 SynthID 水印——让您在一个地方获得更多上下文信息。今天，Google Cloud 还将 Verify AI API 普遍推出用于图片，将 C2PA 内容凭证与...",
-      "score": 15,
-      "original_title": "New updates to SynthID Detector",
-      "translated": true,
-      "priority": 0,
-      "uid": "8db8b17185a0"
-    },
-    {
-      "title": "Search Live 为您的语音对话添加了新的视觉响应。",
-      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI Blog",
-      "category": "AI与科技",
-      "published": "2026-12-10T17:00:00+00:00",
-      "summary": "Search Live 为您的语音对话添加了新的视觉响应。Search Live 非常适合提出问题和大声讨论想法，但有时看到信息的视觉呈现也很有帮助。得益于我们新的 Gemini 4 Live 模型，Search Live 现在可以在屏幕上提供一目了然的视觉响应，以补充语音对话。也许您需要帮助制作姜饼屋，或者想要一个…",
-      "score": 15,
-      "original_title": "Search Live adds new visual responses for your voice conversations.",
-      "translated": true,
-      "priority": 0,
-      "uid": "706ac8f07a13"
-    },
-    {
-      "title": "三菱和伊藤忠考虑东京电力交易",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Mitsubishi-and-Itochu-Consider-TEPCO-Power-Deal.html",
+      "title": "中国大规模的石油库存积累可能不可持续",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Massive-Oil-Stock-Build-May-Not-Be-Sustainable.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-14T12:30:00+00:00",
-      "summary": "英国称数据中心为关键……建筑成本上升，利率提高……据路透社周一援引知情人士的消息报道，日本贸易巨头伊藤忠和三菱有意加入财团，竞标东京电力公司（TEPCO）非核业务的合作股份。伊藤忠和三菱，U公司中有股份。",
-      "score": 10,
-      "original_title": "Mitsubishi and Itochu Consider TEPCO Power Deal",
+      "published": "2026-12-15T16:30:00+00:00",
+      "summary": "法国计划最多 20……与巴基斯坦的紧张局势升级，以及……中国可能在 11 月储存了多达 224 万桶/天（bpd）的原油，是 11 个月来送入储存的最高量，但巨大的库存积累在未来几个月可能难以维持。中国上个月的炼油产量平均为 1435 万桶/天，同比下降 3。",
+      "score": 15,
+      "original_title": "China’s Massive Oil Stock Build May Not Be Sustainable",
       "translated": true,
       "priority": 0,
-      "uid": "89aab7caea2e"
+      "uid": "72c597c91d6b"
     },
     {
-      "title": "Playground 正在向世界更多的国家和语言扩展。",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI Blog",
-      "category": "AI与科技",
-      "published": "2026-12-10T17:00:00+00:00",
-      "summary": "Playground 正在向世界更多国家和语言扩展。自今年十月在美国推出 Playground 以来，我们看到社区成员用纯粹的想象力创建游戏——从古怪的猫咪角色扮演游戏到混乱的叠派比赛——而无需编写一行代码。从今天开始，Playground 将扩展到 30 多个新国家，包括印度、加拿大、阿根廷、智利、瑞士、所以...",
-      "score": 10,
-      "original_title": "Playground is expanding to more countries and languages around the world.",
+      "title": "空客将在美国增加机身生产，并大幅扩展北卡罗来纳州的设施",
+      "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+      "source": "CNBC",
+      "category": "A股与宏观",
+      "published": "2026-12-15T16:13:49+00:00",
+      "summary": "空客正在北卡罗来纳州扩大其A350机身部件的生产，转向美国以帮助提高这种受欢迎的宽体飞机的产量。该制造商周二表示，其在北卡罗来纳州金斯顿的工厂正在动工建设面积为365,000平方英尺的扩建项目，此次扩建将创造300个全职岗位。该工厂目前约有1,000名员工，这次扩建的规模超过了其现有设施的50%...",
+      "score": 15,
+      "original_title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
       "translated": true,
       "priority": 0,
-      "uid": "012f07186b62"
+      "uid": "faaf952b5c59"
+    },
+    {
+      "title": "辉瑞发布2027年温和预测，预计因专利到期将损失50亿美元",
+      "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+      "source": "CNBC",
+      "category": "A股与宏观",
+      "published": "2026-12-15T15:45:20+00:00",
+      "summary": "辉瑞公司周二预测2027年的指引略低于部分预期，这表明在旧药专利到期和其他不利因素导致总收入下降的情况下，尽管新产品增长，公司仍将经历又一过渡年。公司预计明年销售将下降，主要原因是某些旧产品失去独占权导致的年度收入损失为50亿美元，这将使...",
+      "score": 15,
+      "original_title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+      "translated": true,
+      "priority": 0,
+      "uid": "23c1fbbe3df3"
+    },
+    {
+      "title": "根据新数据，科学家们到底是如何使用人工智能的",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog",
+      "category": "AI与科技",
+      "published": "2026-12-15T15:00:00+00:00",
+      "summary": "根据新数据，科学家们实际如何使用人工智能 科学发现是长期经济增长的主要推动力之一。尽管人们对人工智能将如何影响科学充满了极大的兴奋——也有担忧——但我们可用的数据仍然有限，因此很难更好地理解研究人员实际上是如何使用这些工具的。",
+      "score": 15,
+      "original_title": "How scientists really use AI, according to new data",
+      "translated": true,
+      "priority": 0,
+      "uid": "81bf948c2399"
+    },
+    {
+      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+      "link": "https://sspai.com/post/120587",
+      "source": "少数派",
+      "category": "健康生活",
+      "published": "2026-12-15T07:37:45+00:00",
+      "summary": "如果你一直在等国行 Apple 智能上线，那么今天凌晨推送的 iOS 27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行 Apple 智能终于落地，在 iOS 27.2 测试期间短暂露面又被撤回的新版健康 App 也回来了。与此同时，海外版 Siri AI 一边学会了在更多 App 之间帮我们干活，一边又开始根据 iCloud+ 的订阅档位限制每天的使用量。当然，就算你手上的 iPhone 暂时用不上这些功能，Safari、待机显示和控制中心的几处变化，也值得你在升级之后花点时间试一试。话不多说，接下来就让我们一起来看一看 iOS 27.3 的详细更新内容吧。国行 Apple 智能 对于在国内使用 iPhone 15 Pro / Pro Max、iPhone 16 系列以及更新机型的用户来说，iOS 27.",
+      "score": 15,
+      "original_title": "",
+      "translated": false,
+      "priority": 0,
+      "uid": "f49ff492972f"
+    },
+    {
+      "title": "Google Flow 中更有帮助的创意代理",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog",
+      "category": "AI与科技",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary": "在 Google Flow 中更有帮助的创意代理 今天，我们在 Google Flow 中推出了重新设计、更强大的代理。您现在可以计划、生成、评分和编辑最长 60 秒的多镜头视频，使创意项目从构想到成品资产都可以在连续的聊天线程中完成。通过标准和深度思考模式，该代理不再局限于侧边面板，而是在整个项目中进行更长时间、多步骤的制作.",
+      "score": 10,
+      "original_title": "A more helpful creative agent in Google Flow",
+      "translated": true,
+      "priority": 0,
+      "uid": "37177645bba5"
     }
   ],
   "market": {
     "indices": [
       {
         "name": "上证指数",
-        "price": 3632.585,
-        "change": 3.4871,
-        "pct": 0.1,
-        "amount_yi": 7144.34
+        "price": 3627.5643,
+        "change": -5.0207,
+        "pct": -0.14,
+        "amount_yi": 6495.06
       },
       {
         "name": "深证成指",
-        "price": 10748.88,
-        "change": 64.521,
-        "pct": 0.6,
-        "amount_yi": 7751.13
+        "price": 10771.87,
+        "change": 22.99,
+        "pct": 0.21,
+        "amount_yi": 7020.39
       },
       {
         "name": "创业板指",
-        "price": 2322.64,
-        "change": 5.683,
-        "pct": 0.25,
-        "amount_yi": 1366.26
+        "price": 2329.16,
+        "change": 6.518,
+        "pct": 0.28,
+        "amount_yi": 1260.61
       },
       {
         "name": "沪深300",
-        "price": 3998.2548,
-        "change": 8.5036,
-        "pct": 0.21,
-        "amount_yi": 4046.45
+        "price": 3991.326,
+        "change": -6.9288,
+        "pct": -0.17,
+        "amount_yi": 3638.57
       }
     ],
     "holdings": [
@@ -276,11 +276,11 @@
         "symbol": "601088",
         "shares": 100,
         "cost": 31.7264,
-        "price": 49.62,
-        "market_value": 4962.0,
-        "pnl": 1789.36,
-        "pnl_pct": 56.4,
-        "weight_hint": "44.2%",
+        "price": 49.91,
+        "market_value": 4991.0,
+        "pnl": 1818.36,
+        "pnl_pct": 57.31,
+        "weight_hint": "44.4%",
         "note": "",
         "available": true
       },
@@ -289,10 +289,10 @@
         "symbol": "600900",
         "shares": 100,
         "cost": 26.9641,
-        "price": 30.6,
-        "market_value": 3060.0,
-        "pnl": 363.59,
-        "pnl_pct": 13.48,
+        "price": 30.62,
+        "market_value": 3062.0,
+        "pnl": 365.59,
+        "pnl_pct": 13.56,
         "weight_hint": "27.2%",
         "note": "",
         "available": true
@@ -302,11 +302,11 @@
         "symbol": "601398",
         "shares": 300,
         "cost": 6.2584,
-        "price": 8.78,
-        "market_value": 2634.0,
-        "pnl": 756.48,
-        "pnl_pct": 40.29,
-        "weight_hint": "23.4%",
+        "price": 8.69,
+        "market_value": 2607.0,
+        "pnl": 729.48,
+        "pnl_pct": 38.85,
+        "weight_hint": "23.2%",
         "note": "",
         "available": true
       },
@@ -315,11 +315,11 @@
         "symbol": "159995",
         "shares": 200,
         "cost": 1.59,
-        "price": 0.863,
-        "market_value": 172.6,
-        "pnl": -145.4,
-        "pnl_pct": -45.72,
-        "weight_hint": "1.5%",
+        "price": 0.877,
+        "market_value": 175.4,
+        "pnl": -142.6,
+        "pnl_pct": -44.84,
+        "weight_hint": "1.6%",
         "note": "代码按芯片ETF近似跟踪，可按实际持仓代码修改",
         "available": true
       },
@@ -328,10 +328,10 @@
         "symbol": "510300",
         "shares": 100,
         "cost": 4.97,
-        "price": 4.07,
-        "market_value": 407.0,
-        "pnl": -90.0,
-        "pnl_pct": -18.11,
+        "price": 4.065,
+        "market_value": 406.5,
+        "pnl": -90.5,
+        "pnl_pct": -18.21,
         "weight_hint": "3.6%",
         "note": "",
         "available": true
@@ -352,107 +352,113 @@
     ],
     "sectors": [
       {
-        "name": "电力/公用 · 电力行业",
-        "pct": 2.2627992311725,
+        "name": "半导体/电子 · 半导体设备",
+        "pct": 3.87,
+        "why": "对应半导体ETF，关注景气与政策",
+        "main_flow_yi": 17.61,
+        "source": "东财行业"
+      },
+      {
+        "name": "半导体/电子 · 半导体材料",
+        "pct": 2.19,
+        "why": "对应半导体ETF，关注景气与政策",
+        "main_flow_yi": 6.04,
+        "source": "东财行业"
+      },
+      {
+        "name": "电力/公用 · 供水供气",
+        "pct": 2.1661703742629,
         "why": "对应长江电力，关注来水与股息稳定性",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
-        "name": "煤炭 · 煤炭行业",
-        "pct": 1.1716093937967,
+        "name": "新能源/光伏 · 电池",
+        "pct": 1.67,
+        "why": "对应新能源ETF，波动大，只作卫星仓观察",
+        "main_flow_yi": -0.36,
+        "source": "东财行业"
+      },
+      {
+        "name": "新能源/光伏 · 电池化学品",
+        "pct": 1.37,
+        "why": "对应新能源ETF，波动大，只作卫星仓观察",
+        "main_flow_yi": 1.91,
+        "source": "东财行业"
+      },
+      {
+        "name": "煤炭 · 煤炭开采",
+        "pct": 0.97,
         "why": "对应中国神华，关注煤价与高股息逻辑",
-        "main_flow_yi": null,
-        "source": "新浪行业"
+        "main_flow_yi": 0.67,
+        "source": "东财行业"
+      },
+      {
+        "name": "煤炭 · 煤炭",
+        "pct": 0.84,
+        "why": "对应中国神华，关注煤价与高股息逻辑",
+        "main_flow_yi": -0.03,
+        "source": "东财行业"
       },
       {
         "name": "石油 · 石油行业",
-        "pct": 0.60730281636681,
+        "pct": -0.50554591413265,
         "why": "能源价格联动，影响通胀与高股息板块风险偏好",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
         "name": "金融/银行 · 金融行业",
-        "pct": 0.052559298757227,
+        "pct": -1.1523080051515,
         "why": "对应工商银行，关注净息差与分红",
         "main_flow_yi": null,
         "source": "新浪行业"
-      },
-      {
-        "name": "半导体/电子 · 电子器件",
-        "pct": -0.035701657724088,
-        "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": null,
-        "source": "新浪行业"
       }
     ],
-    "policy_news": [
-      {
-        "title": "证监会出手！A股公司及实控人双双遭立案",
-        "link": "https://finance.sina.com.cn/stock/s/2026-12-14/doc-inkecckm2392639.shtml",
-        "level": "高",
-        "tag": "政策"
-      },
-      {
-        "title": "央行出手！5000亿元买断式逆回购操作来了",
-        "link": "https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkeccki4689081.shtml",
-        "level": "高",
-        "tag": "政策"
-      }
-    ],
+    "policy_news": [],
     "industry_news": [
       {
-        "title": "北京银行：全额赎回200亿元无固定期限资本债券",
-        "link": "https://finance.sina.com.cn/jryx/bank/2026-12-14/doc-inkecisk7788479.shtml",
+        "title": "欧洲股市四连跌 建筑及银行股表现落后",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxff9507909.shtml",
         "level": "中",
         "tag": "行业"
       },
       {
-        "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
-        "link": "https://finance.sina.com.cn/china/2026-12-14/doc-inkecisf4592632.shtml",
+        "title": "德意志银行：不必对美债收益率曲线可能倒挂感到警觉",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefsxh7352745.shtml",
         "level": "中",
         "tag": "行业"
       }
     ],
     "market_news": [
       {
-        "title": "资金进场，涌入这些方向",
-        "link": "https://finance.sina.com.cn/stock/roll/2026-12-14/doc-inkecisi2303992.shtml",
-        "level": "中",
-        "tag": "股市"
-      },
-      {
-        "title": "甲骨文与Anthropic，撕裂科技股行情",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkecisi2293275.shtml",
+        "title": "防御性板块医疗保健板块有望录得连续第七个交易日收跌",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfe7261557.shtml",
         "level": "中",
         "tag": "股市"
       }
     ],
-    "total_market_value": 11235.6,
-    "total_pnl": 2674.03,
-    "total_amount_yi": 14895.47,
+    "total_market_value": 11241.9,
+    "total_pnl": 2680.33,
+    "total_amount_yi": 13515.45,
     "bias": "震荡",
-    "volume_note": "量能：两市合计约 14895 亿元（接口口径），成交偏活跃",
-    "sector_note": "行业分化：偏强 电力行业、煤炭行业、石油行业；偏弱 电子器件",
-    "tip": "成交量放大+上涨，比缩量上涨更有参考价值",
-    "errors": [
-      "东财行业板块失败: HTTP Error 502: Bad Gateway"
-    ]
+    "volume_note": "量能：两市合计约 13515 亿元（接口口径），成交偏活跃",
+    "sector_note": "行业分化：偏强 半导体设备、半导体材料、供水供气；偏弱 石油行业、金融行业",
+    "tip": "今天涨不代表明天涨，A股短期走势受情绪影响很大",
+    "errors": []
   },
   "learning": {
-    "title": "ETF 适合新手的原因",
-    "body": "ETF（交易型开放式指数基金）一篮子持股，分散单家公司暴雷风险。半导体/新能源这种高波动行业，用 ETF 比赌单票更适合学习仓。",
+    "title": "满仓的代价",
+    "body": "现金几乎为0时，回调里没有子弹加仓。新手版仓位：核心防御60–70%，成长卫星20–30%，现金尽量留10–20%。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "Android 编译",
-    "text": "今儿聊【Android 编译】。Gradle一转，茶凉了；再转，饭糊了；还转，人傻了。你写驱动模式、均衡器、歌词翻译，它回你一个依赖冲突，态度比产品经理还硬。社会经验：能跑的别乱动，能动的别升级——升级这词在编程圈跟“改造”在装修圈一个味儿。"
+    "topic": "机油保养",
+    "text": "今儿聊【机油保养】。NWG150说明书写六千公里一换，你心里写“再挺挺”。车不说话，缸里知道；等它说话，说话的方式通常是异响。社会经验：省下的机油钱，最后都会变成修理厂的茶位费。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [
-    "东财行业板块失败: HTTP Error 502: Bad Gateway",
     "36氪: 解析失败 (<unknown>:11:168: not well-formed (invalid token))",
     "InfoQ 中文: 解析失败 (<unknown>:2:0: syntax error)"
   ]
