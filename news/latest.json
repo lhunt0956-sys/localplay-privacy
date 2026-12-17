@@ -1,15 +1,15 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2026-12-16T19:30:23.877965+08:00",
+  "generated_at": "2026-12-17T13:23:45.499762+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 18,
+  "count": 19,
   "items": [
     {
       "title": "Anthropic / Claude：Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-16T11:30:40+00:00",
+      "published": "2026-12-17T05:24:08+00:00",
       "summary": "近几个月来，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的密码学的弱点。 弱点在于基础数学并且一直存在。 这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
       "score": 70,
       "original_title": "Anthropic / Claude：Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -23,7 +23,7 @@
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
       "published": "2026-12-16T00:00:00+00:00",
-      "summary": "德国电信如何将对话转化为联系 德国电信使用 OpenAI 模型和 Codex 构建 Magenta AI 助手，通过实时翻译等帮助人们理解。 几十年来，德国电信(opens in a new window) 一直在帮助人们建立联系。 作为世界领先的综合电信公司之一，它建立的网络和服务使数百万人......",
+      "summary": "德国电信如何将对话转化为联系 德国电信使用 OpenAI 模型和 Codex 构建 Magenta AI 助手，通过实时翻译等帮助人们理解。 互联但不被理解 几十年来，德国电信(opens in a new window) 一直在帮助人们互联。",
       "score": 60,
       "original_title": "How Deutsche Telekom turns conversation into connection",
       "translated": true,
@@ -31,43 +31,43 @@
       "uid": "1547af384b7c"
     },
     {
-      "title": "Gemini 4 如何帮助科学家加速他们的研究",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "source": "Google DeepMind",
       "category": "头部AI动态",
-      "published": "2026-12-15T17:53:30+00:00",
-      "summary": "Gemini 4 如何帮助科学家加速他们的研究科学进步长期以来依赖于研究人员手头的工具。 我们的目标很简单：通过我们的人工智能代理平台 Google Antigravity 中的 Gemini 模型，让科学家能够应对世界上最重要的科学挑战并造福人类。 第一批利用代理工作流程的研究人员来自计算领域，其中编码...",
+      "published": "2026-12-16T20:03:38+00:00",
+      "summary": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿今天，我们推出 Gemini Live 1 和 Gemini Live Duplex 1，推动自然、实时音频和视频对话的前沿。 两款型号均采用 Gemini 4 Live 型号的升级版基础 — 具有更温暖、更自然、更具表现力的声音以及实时视频和屏幕理解。",
       "score": 45,
-      "original_title": "How Gemini 4 is helping scientists accelerate their research",
+      "original_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "translated": true,
       "priority": 0,
-      "uid": "418872be491b"
+      "uid": "a2b35c4c3356"
     },
     {
-      "title": "小米在 5G-A 及 6G 取得重要突破！手机射频团队论文入选全球半导体与电子器件领域顶会 IEDM 2026",
-      "link": "https://www.ithome.com/1/042/975.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-12-16T09:50:22+00:00",
-      "summary": "IT之家 12 月 16 日消息，小米技术官方微博今日宣布， 小米手机射频团队论文成功入选全球半导体与电子器件领域顶会 IEDM 2026 。小米技术官方表示， 此次入选标志着团队在面向 5G-A 及未来 6G 移动通信前瞻性技术探索中取得重要突破 ，这也是继 2025 年首次亮相 IEDM 后，团队创新成果再次获得国际顶尖学术平台认可。IT之家从小米技术官方了解到，近日，第 72 届国际电子器件大会 IEDM 2026（International Electron Devices Meeting，简称 IEDM）在美国旧金山召开。在本届 IEDM 上，小米集团手机部与苏州能讯高能半导体有限公司、香港科技大学合作的论文成功入选。该论文率先报道了面向未来 6G 移动终端的高效率宽带低压氮化镓射频功率放大器 。",
-      "score": 105,
+      "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+      "link": "https://www.ithome.com/1/043/322.htm",
+      "source": "IT之家·出行",
+      "category": "健康生活",
+      "published": "2026-12-17T03:26:49+00:00",
+      "summary": "IT之家 12 月 17 日消息，据央视新闻今日报道，市场监管总局批准发布《机器人产品标识码》国家标准， 于 2027 年 2 月 1 日起实施 。随着产业快速发展，工业、服务、特种机器人广泛应用于生产生活各类场景。由于产品类型多样、技术形态差异大、应用领域相互交叉，质量追溯与安全监管面临突出挑战。针对上述行业痛点，该标准明确了机器人产品标识码的编制原则，规定了标识码编码规则、标识方式和标识位置等要求。其中， 机器人产品标识码采用 20 位字符编码 ，包括： 5 位制造商识别代码 7 位产品说明代码 6 位产品顺序号代码 由扩展位和校验码构成的 2 位其他字段 在标识载体上， 要求标识码至少包括数字存储标识、供人识读标识、机器识读标识三种形式 。同时，标准对标识码的安放位置作出规定，要求机器人本体应设置标识，外包装、产品随机文件也要同步标注标识码。",
+      "score": 85,
       "original_title": "",
       "translated": false,
-      "priority": 65,
-      "uid": "ce44bf3e3a72"
+      "priority": 70,
+      "uid": "bb5401249909"
     },
     {
-      "title": "人类/克劳德：公告",
-      "link": "https://www.anthropic.com/news/announcements",
+      "title": "Anthropic / Claude：更新我们八月风险报告中的一致性和人工智能研发风险评估",
+      "link": "https://www.anthropic.com/news/risk-report-updates",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-16T11:30:40+00:00",
-      "summary": "公告 - 2026 年 12 月 5 日 Anthropic 和 OpenAI 关于密码学最新进展的联合声明 我们与 OpenAI 发布了一份关于密码学最新进展的联合声明，包括我们的研究人员在测试未发布模型时分别发现的弱点，以及为什么我们支持美国政府关于快速转向后量子标准的呼吁。",
-      "score": 60,
-      "original_title": "Anthropic / Claude：Announcements",
+      "published": "2026-12-17T05:24:08+00:00",
+      "summary": "2026 年 8 月，我们发布了最新的风险报告，定期评估我们的人工智能系统造成的灾难性风险水平以及我们正在采取的降低风险的措施。 今天，我们发布了该报告的两个更新，以反映我们最新的内部模型如何改变了我们对错位和自动化人工智能研发 (AI R&D) 造成的灾难性风险的评估。",
+      "score": 65,
+      "original_title": "Anthropic / Claude：Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "translated": true,
       "priority": 0,
-      "uid": "1c262b0ddbb0"
+      "uid": "0cda65329c7a"
     },
     {
       "title": "动态奇怪的机器编程",
@@ -83,17 +83,17 @@
       "uid": "1ee962f7584a"
     },
     {
-      "title": "GEEKOM 预览首款已知 AMD \"Medusa Point\" 迷你主机，采用 LPCAMM2 内存模组",
-      "link": "https://www.ithome.com/1/043/079.htm",
+      "title": "华硕上线XG259QDPG显示器：24.5\" FHD 560Hz OLED，最高1800nits",
+      "link": "https://www.ithome.com/1/043/330.htm",
       "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-12-16T11:00:05+00:00",
-      "summary": "IT之家 12 月 16 日消息，迷你主机制造商 GEEKOM（积核）预览了首款已知的 搭载 AMD 下一代移动端处理器锐龙 (AI) 500 \"Medusa Point\" 的迷你主机 A10 Ultra。A10 Ultra 三维 147×118×46.3 (mm)，拥有金属机身， 内置均热板 + 双风扇 80W 散热系统 。其相当新颖地 采用 LPDDR5X-8533 LPCAMM2 内存模组 ，兼具带宽和可更换性；配备 2 个 M.2 2280 (PCIe Gen4 ×4) 插槽；无线网卡支持 Wi-Fi 7 & 蓝牙 5.该迷你主机正面提供 4 个 USB-C 10Gbps (2A2C)、1 个 3.5mm 音频插孔；反面提供 2 个 USB-C 40Gbps、2 个 USB-A 10Gbps、2 个 HDMI 2.",
-      "score": 25,
-      "original_title": "",
-      "translated": false,
-      "priority": 0,
-      "uid": "18c427812f50"
+      "published": "2026-12-17T04:01:37+00:00",
+      "summary": "IT之家 12 月 17 日消息，华硕 (ASUS) 现已正式在其官网上线 ROG Strix OLED XG259QDPG Ace 显示器。这一型号 采用 RGB 条纹子像素 QD-OLED 面板 ，覆盖 BlackShield 高强度 AGLR 镀膜。XG259QDPG 对角线长度 24.5\"，分辨率 1920×1080，刷新率 560Hz， 灰阶 (GtG) 响应时间 0.03ms ，获得 VESA DisplayHDR True Black 600 认证，SDR 亮度 350nits、 HDR 峰值亮度 1800nits ，色域 99% DCI-P3，色偏 ΔE＜2。该显示器提供 1 个 DisplayPort 1.4、2 个 HDMI 2.1 (FRL6)、音频输出插孔，并通过集线器扩展 2 个 USB-A 5Gbps；",
+      "score": 45,
+      "original_title": "华硕上线 XG259QDPG 显示器：24.5\" FHD 560Hz OLED，峰值 1800nits",
+      "translated": true,
+      "priority": 25,
+      "uid": "8aff6788e3ed"
     },
     {
       "title": "针对微软 IIS 漏洞的攻击在扩大",
@@ -109,6 +109,32 @@
       "uid": "dcf01836d4c9"
     },
     {
+      "title": "LG预告OLED显示器45GX950C：5K2K 165Hz，最高1700nits",
+      "link": "https://www.ithome.com/1/043/297.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-17T03:07:06+00:00",
+      "summary": "IT之家 12 月 17 日消息，LG 电子当地时间今日宣布将在 CES 2027 上发布型号为 45GX950C 的第三代 GX9 系列 5K2K (5120×2160) OLED 游戏显示器。这一产品相较同为 45\" 的初代 GX9 实现了多方位的改进。45GX950C 采用串联 WOLED 面板，曲率 800R；获得 VESA DisplayHDR True Black 600 认证， 拥有系列最高的 1700nits 峰值 HDR 亮度 ；刷新率 165Hz，灰阶 (GtG) 响应时间 0.支持 KVM 切换；抗反射性能也得到增强。而作为 LG UltraGear evo AI 家族的一员，45GX950C 支持 2 项新的增强功能：LG AIbyME 和 SideStage。LG AIbyME 是一款按需 AI 助手， 可分析主屏幕上的内容并以此作为上下文提供相关回答 ，无需手动描述或捕捉显示内容，这项技术同样也搭载于 40U990C 。",
+      "score": 20,
+      "original_title": "LG 预告 OLED 显示器 45GX950C：5K2K 165Hz，峰值 1700nits",
+      "translated": true,
+      "priority": 0,
+      "uid": "8f45ec56b540"
+    },
+    {
+      "title": "石油出口翻一番可增加 837,000 个就业岗位并使加拿大 GDP 增长 7.3%",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-17T01:00:00+00:00",
+      "summary": "加拿大不断增长的原油产量和出口、不断扩大的亚洲市场立足点，以及联邦政府支持的通往西海岸的日产量 100 万桶的新管道，促使弗雷泽研究所的经济学家建立了模型，分析到 2030 年石油出口翻一番对加拿大经济意味着什么。",
+      "score": 20,
+      "original_title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
+      "translated": true,
+      "priority": 0,
+      "uid": "7a0240b241a6"
+    },
+    {
       "title": "Gemini 4 如何帮助科学家加速他们的研究",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "source": "Google AI Blog",
@@ -122,82 +148,82 @@
       "uid": "364d11569da2"
     },
     {
-      "title": "高盛预测霍尔木兹危机后全球能源投资将繁荣",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/1-Goldman-Sachs-Predicts-Global-Energy-Investment-Boom-After-Hormuz-Crisis.html",
+      "title": "六周将决定纳米比亚的石油未来",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Six-Weeks-That-Will-Decide-Namibias-Oil-Future.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-16T10:20:00+00:00",
-      "summary": "高盛表示，特立尼达和多巴哥的原油库存……随着出口商和进口商寻求减轻霍尔木兹海峡中断后的供应风险，全球对石油和天然气供应和基础设施的能源投资将大幅增加。",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "一月底到期的两项答复将决定纳米比亚石油工业的发展方向。 TotalEnergies 表示，其对金星的最终投资决定 (FID) 必须在 2027 年之前做出，彭博社称该项目将每天生产约 16 万桶石油。该公司已收到承包商报价，正在等待政府的财政条款。",
       "score": 15,
-      "original_title": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
+      "original_title": "Six Weeks That Will Decide Namibia's Oil Future",
       "translated": true,
       "priority": 0,
-      "uid": "6db2e4fee024"
+      "uid": "891cd030b3e0"
     },
     {
-      "title": "日本原油进口价格飙升82%创历史新高",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Japans-Crude-Oil-Import-Prices-Soar-82-to-Record-High.html",
+      "title": "为什么中国斥资 40 亿美元进军全球最大天然气田却没有得到回报",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Why-Chinas-4bn-Push-Into-the-Worlds-Largest-Gas-Field-Isnt-Paying-Off.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-16T07:30:00+00:00",
-      "summary": "正在建设 4,000…油价因担忧而下滑…日本上个月以日元支付的原油进口金额创历史新高，期间平均价格为每千升 125,120 日元，本国货币贬值导致石油进口通胀。 从数量来看，11 月份原油进口量同比小幅增长 1%。 然而，即使以美元计算，日本上个月为原油支付了相当多的费用：每桶成本......",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "鉴于卡塔尔作为“主要非北约盟友”的地位，上周有消息称，作为价值 40 亿美元的一揽子计划的一部分，中国海洋石油工程公司 (COOEC) 已开始为该酋长国的旗舰液化天然气 (LNG) 北方油田生产可持续发展 (NFPS) 项目建造两个海上压缩平台，这可能会引起西方的一些关注。",
       "score": 15,
-      "original_title": "Japan’s Crude Oil Import Prices Soar 82% to Record High",
+      "original_title": "Why China’s $4bn Push Into the World’s Largest Gas Field Isn’t Paying Off",
       "translated": true,
       "priority": 0,
-      "uid": "4950e599756c"
+      "uid": "f81ac3d9e816"
     },
     {
-      "title": "通用汽车在巴拉继任猜测中提拔产品主管安德森和总裁罗伊斯",
-      "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+      "title": "政府和数十亿美元能让飞行变得更安全、更高效吗？",
+      "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
       "source": "CNBC",
       "category": "A股与宏观",
-      "published": "2026-12-15T16:54:45+00:00",
-      "summary": "底特律——通用汽车周二任命首席产品官斯特林·安德森(Sterling Anderson)为下一任总裁，让该公司的一位潜在首席执行官候选人对其软件和汽车开发进行额外的监督。 安德森将接替通用汽车总裁马克·罗伊斯（Mark Reuss），这位汽车制造商的资深人士将成为该公司的副主席。 该汽车制造商的一位发言人表示，促销活动将于一月生效。",
+      "published": "2026-12-16T18:35:10+00:00",
+      "summary": "从统计上来说，飞行是非常安全的。 根据安柏瑞德航空大学的数据，你死于狗咬伤的可能性比死于飞机事故的可能性更大。 安柏里德尔大学副教授克里斯蒂·基尔南 (Kristy Kiernan) 表示：“当事情发生时，各地都会进行报道，这是应该的，并且会进行彻底调查，这是应该的。” “这种可见性不应掩盖实际风险，这......",
       "score": 15,
-      "original_title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+      "original_title": "Can the government, and billions of dollars, make flying safer and more efficient?",
       "translated": true,
       "priority": 0,
-      "uid": "dacec2ce6060"
+      "uid": "fa415e32bad7"
     },
     {
-      "title": "空中客车公司将通过北卡罗来纳州的大规模扩建来增加美国的机身产量",
-      "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+      "title": "联合航空聘请美国前高管 Raja 运营利润丰厚的忠诚度计划",
+      "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
       "source": "CNBC",
       "category": "A股与宏观",
-      "published": "2026-12-15T16:13:49+00:00",
-      "summary": "空中客车公司正在北卡罗来纳州扩大其 A350 机身部分的生产，并转向美国来帮助提高广受欢迎的宽体喷气式飞机的产量。 该制造商周二表示，其位于北卡罗来纳州金斯顿的工厂扩建项目已破土动工，占地 365,000 平方英尺，扩建后将创造 300 个全职工作岗位。 目前该公司拥有约1000名员工，扩张规模超过其总员工数的50%...",
+      "published": "2026-12-16T17:57:28+00:00",
+      "summary": "另一位美国航空前高管正在联合航空晋升。 CNBC 看到，美联航周三发送的一份内部备忘录显示，该公司已任命美国航空前商务主管瓦苏·拉贾 (Vasu Raja) 负责运营其利润丰厚的前程万里 (MileagePlus) 忠诚度计划。 曼联首席执行官斯科特·柯比（Scott Kirby）也在十年前被美国航空解雇，不久后又被曼联挖走。",
       "score": 15,
-      "original_title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+      "original_title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
       "translated": true,
       "priority": 0,
-      "uid": "faaf952b5c59"
+      "uid": "c9f8b3becbc8"
     },
     {
-      "title": "辉瑞发布 2027 年软预测，预计专利到期将导致 50 亿美元损失",
-      "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-      "source": "CNBC",
-      "category": "A股与宏观",
-      "published": "2026-12-15T15:45:20+00:00",
-      "summary": "辉瑞公司周二预测 2027 年指引略低于部分预期，这标志着又一个过渡年，尽管新产品有所增长，但由于旧药专利到期和其他不利因素导致总收入下降。 该公司预计明年的销售额将下降，主要原因是某些旧产品失去独家经营权，导致收入同比下降 50 亿美元，这将暴露...",
-      "score": 15,
-      "original_title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-      "translated": true,
-      "priority": 0,
-      "uid": "23c1fbbe3df3"
-    },
-    {
-      "title": "根据新数据，科学家如何真正使用人工智能",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "title": "利用 Gemini Titanium 推进前沿网络防御",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Google AI Blog",
       "category": "AI与科技",
-      "published": "2026-12-15T15:00:00+00:00",
-      "summary": "新数据显示，科学家如何真正使用人工智能科学发现是长期经济增长的主要驱动力之一。 尽管人们仍然对人工智能将如何影响科学感到兴奋和担忧，但我们可用的数据有限，无法更好地了解研究人员如何实际使用这些工具。",
+      "published": "2026-12-16T16:00:00+00:00",
+      "summary": "利用 Gemini Titanium 推进前沿网络防御 全球人工智能辅助网络攻击激增，重塑了组织必须如何防御关键系统。 今天，我们推出 Gemini Titanium，这是我们的前沿网络安全模型，具有最先进的网络防御性能。",
       "score": 15,
-      "original_title": "How scientists really use AI, according to new data",
+      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
       "translated": true,
       "priority": 0,
-      "uid": "81bf948c2399"
+      "uid": "01e5f774a035"
+    },
+    {
+      "title": "美国航空多年来首次提高常旅客身份要求。 这是正在发生的变化",
+      "link": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
+      "source": "CNBC",
+      "category": "A股与宏观",
+      "published": "2026-12-16T14:00:01+00:00",
+      "summary": "美国航空四年来首次提高了精英常旅客身份的要求，并降低了非信用卡持有者的收入水平。 大规模的忠诚度计划改革是美国航空缩小与竞争对手利润差距的努力的一部分。 美国航空还增加了名为 AAdvantage Silverbird 的入门级套餐，其中包括第 5 组登机和首选座位折扣。",
+      "score": 15,
+      "original_title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+      "translated": true,
+      "priority": 0,
+      "uid": "37eba4be8014"
     },
     {
       "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
@@ -211,19 +237,6 @@
       "translated": false,
       "priority": 0,
       "uid": "f49ff492972f"
-    },
-    {
-      "title": "中国寒流提振需求，亚洲煤炭价格创三年新高",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Asian-Coal-Prices-Hit-Three-Year-High-as-Chinas-Cold-Snap-Boosts-Demand.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-16T11:30:00+00:00",
-      "summary": "美国钻机数量增加到……原计划的电池项目……寒流期间中国煤炭需求增加，推动亚洲基准煤炭价格本周升至三年多来的最高水平。 亚洲地区基准纽卡斯尔煤炭期货突破每吨 160 美元，收于 160 美元。 BL 引用的 ICE 欧洲期货数据显示，周二 65 美元/吨，为 2023 年 9 月以来的最高价格。",
-      "score": 10,
-      "original_title": "Asian Coal Prices Hit Three-Year High as China’s Cold Snap Boosts Demand",
-      "translated": true,
-      "priority": 0,
-      "uid": "e669ab1862bf"
     },
     {
       "title": "Google Flow 中更有用的广告素材代理",
@@ -243,31 +256,31 @@
     "indices": [
       {
         "name": "上证指数",
-        "price": 3622.139,
-        "change": -5.4253,
-        "pct": -0.15,
-        "amount_yi": 6620.28
+        "price": 3620.8418,
+        "change": -1.2972,
+        "pct": -0.04,
+        "amount_yi": 4503.46
       },
       {
         "name": "深证成指",
-        "price": 10806.19,
-        "change": 34.324,
-        "pct": 0.32,
-        "amount_yi": 7397.11
+        "price": 10854.13,
+        "change": 47.935,
+        "pct": 0.44,
+        "amount_yi": 5326.92
       },
       {
         "name": "创业板指",
-        "price": 2359.21,
-        "change": 30.054,
-        "pct": 1.29,
-        "amount_yi": 1559.39
+        "price": 2375.49,
+        "change": 16.281,
+        "pct": 0.69,
+        "amount_yi": 1103.8
       },
       {
         "name": "沪深300",
-        "price": 3995.2034,
-        "change": 3.8774,
-        "pct": 0.1,
-        "amount_yi": 4043.73
+        "price": 3998.6265,
+        "change": 3.4231,
+        "pct": 0.09,
+        "amount_yi": 2833.06
       }
     ],
     "holdings": [
@@ -276,10 +289,10 @@
         "symbol": "601088",
         "shares": 100,
         "cost": 31.7264,
-        "price": 50.36,
-        "market_value": 5036.0,
-        "pnl": 1863.36,
-        "pnl_pct": 58.73,
+        "price": 49.84,
+        "market_value": 4984.0,
+        "pnl": 1811.36,
+        "pnl_pct": 57.09,
         "weight_hint": "44.5%",
         "note": "",
         "available": true
@@ -289,10 +302,10 @@
         "symbol": "600900",
         "shares": 100,
         "cost": 26.9641,
-        "price": 30.67,
-        "market_value": 3067.0,
-        "pnl": 370.59,
-        "pnl_pct": 13.74,
+        "price": 30.3,
+        "market_value": 3030.0,
+        "pnl": 333.59,
+        "pnl_pct": 12.37,
         "weight_hint": "27.1%",
         "note": "",
         "available": true
@@ -302,10 +315,10 @@
         "symbol": "601398",
         "shares": 300,
         "cost": 6.2584,
-        "price": 8.77,
-        "market_value": 2631.0,
-        "pnl": 753.48,
-        "pnl_pct": 40.13,
+        "price": 8.65,
+        "market_value": 2595.0,
+        "pnl": 717.48,
+        "pnl_pct": 38.21,
         "weight_hint": "23.2%",
         "note": "",
         "available": true
@@ -315,10 +328,10 @@
         "symbol": "159995",
         "shares": 200,
         "cost": 1.59,
-        "price": 0.878,
-        "market_value": 175.6,
-        "pnl": -142.4,
-        "pnl_pct": -44.78,
+        "price": 0.88,
+        "market_value": 176.0,
+        "pnl": -142.0,
+        "pnl_pct": -44.65,
         "weight_hint": "1.6%",
         "note": "代码按芯片ETF近似跟踪，可按实际持仓代码修改",
         "available": true
@@ -328,10 +341,10 @@
         "symbol": "510300",
         "shares": 100,
         "cost": 4.97,
-        "price": 4.071,
-        "market_value": 407.1,
-        "pnl": -89.9,
-        "pnl_pct": -18.09,
+        "price": 4.073,
+        "market_value": 407.3,
+        "pnl": -89.7,
+        "pnl_pct": -18.05,
         "weight_hint": "3.6%",
         "note": "",
         "available": true
@@ -352,71 +365,50 @@
     ],
     "sectors": [
       {
-        "name": "新能源/光伏 · 光伏主材",
-        "pct": 1.6,
-        "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": 1.97,
-        "source": "东财行业"
-      },
-      {
-        "name": "煤炭 · 煤炭开采",
-        "pct": 1.37,
-        "why": "对应中国神华，关注煤价与高股息逻辑",
-        "main_flow_yi": 1.28,
+        "name": "半导体/电子 · 模拟芯片设计",
+        "pct": 2.25,
+        "why": "对应半导体ETF，关注景气与政策",
+        "main_flow_yi": -0.15,
         "source": "东财行业"
       },
       {
         "name": "半导体/电子 · 数字芯片设计",
-        "pct": 1.26,
+        "pct": 2.16,
         "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": -6.92,
+        "main_flow_yi": 18.4,
         "source": "东财行业"
       },
       {
-        "name": "新能源/光伏 · 电池化学品",
-        "pct": 0.84,
+        "name": "新能源/光伏 · 燃料电池",
+        "pct": 1.24,
         "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": 2.29,
+        "main_flow_yi": -0.01,
         "source": "东财行业"
-      },
-      {
-        "name": "煤炭 · 煤炭行业",
-        "pct": 0.83283913054689,
-        "why": "对应中国神华，关注煤价与高股息逻辑",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      },
-      {
-        "name": "金融/银行 · 国有大型银行Ⅲ",
-        "pct": 0.51,
-        "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": 1.84,
-        "source": "东财行业"
-      },
-      {
-        "name": "半导体/电子 · 半导体",
-        "pct": 0.49,
-        "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": -5.59,
-        "source": "东财行业"
-      },
-      {
-        "name": "金融/银行 · 金融行业",
-        "pct": -0.22121238103404,
-        "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": null,
-        "source": "新浪行业"
       },
       {
         "name": "石油 · 石油行业",
-        "pct": -1.3347489761869,
+        "pct": 0.38431975403536,
         "why": "能源价格联动，影响通胀与高股息板块风险偏好",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
-        "name": "电力/公用 · 电力行业",
-        "pct": -1.5521590100675,
+        "name": "金融/银行 · 金融行业",
+        "pct": -0.28701062111161,
+        "why": "对应工商银行，关注净息差与分红",
+        "main_flow_yi": null,
+        "source": "新浪行业"
+      },
+      {
+        "name": "煤炭 · 煤炭行业",
+        "pct": -0.4935304045415,
+        "why": "对应中国神华，关注煤价与高股息逻辑",
+        "main_flow_yi": null,
+        "source": "新浪行业"
+      },
+      {
+        "name": "电力/公用 · 供水供气",
+        "pct": -0.8240175175752,
         "why": "对应长江电力，关注来水与股息稳定性",
         "main_flow_yi": null,
         "source": "新浪行业"
@@ -425,50 +417,74 @@
     "policy_news": [],
     "industry_news": [
       {
-        "title": "汇丰调整交通银行持股会计处理方式 股东权益料减少85亿美元",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeirqi1807158.shtml",
+        "title": "180亿，抄底！中证1000ETF广发、科创50ETF易方达、中证500ETF嘉实、科创半导体ETF华夏等“吸金”居前",
+        "link": "https://finance.sina.com.cn/stock/marketresearch/2026-12-17/doc-inkemixu0988842.shtml",
+        "level": "中",
+        "tag": "行业"
+      },
+      {
+        "title": "存储芯片告别普涨，部分型号价格跌回一年前",
+        "link": "https://finance.sina.com.cn/wm/2026-12-17/doc-inkemixq6519665.shtml",
+        "level": "中",
+        "tag": "行业"
+      },
+      {
+        "title": "渣打银行支持中国农业发展银行发行46亿元生物多样性主题绿色债券",
+        "link": "https://finance.sina.com.cn/money/bank/gsdt/2026-12-17/doc-inkemixp1567452.shtml",
+        "level": "中",
+        "tag": "行业"
+      },
+      {
+        "title": "澳新银行：因AI热潮将韩国2027年GDP增长预测上调至4%",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemixp1549876.shtml",
         "level": "中",
         "tag": "行业"
       }
     ],
     "market_news": [
       {
-        "title": "十几万股民踩雷！两只A股提前锁定退市！一家是非ST股，董事长陷举报风波后告病，另一家前三季度亏超9亿元",
-        "link": "https://finance.sina.com.cn/stock/s/2026-12-16/doc-inkeirqk6910342.shtml",
+        "title": "外资买入日本国债规模创2005年以来新高，资金连续第11周净流入",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemixu0976752.shtml",
         "level": "中",
         "tag": "股市"
       },
       {
-        "title": "思索技术二度闯关创业板募资11.8亿？这四笔账需要算清楚",
-        "link": "https://finance.sina.com.cn/stock/roll/2026-12-16/doc-inkeirqq1242792.shtml",
+        "title": "紫金矿业于12月16日斥资2463.58万元回购100万股A股",
+        "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-17/doc-inkemiyc3769089.shtml",
         "level": "中",
         "tag": "股市"
       },
       {
-        "title": "视频 | 铜牛信息公告摆乌龙：开会时间写到600年以后",
-        "link": "https://finance.sina.com.cn/stock/roll/2026-12-16/doc-inkeirqs4554431.shtml",
+        "title": "三只A股，首次跌破1元",
+        "link": "https://finance.sina.com.cn/wm/2026-12-17/doc-inkemiyc3770573.shtml",
+        "level": "中",
+        "tag": "股市"
+      },
+      {
+        "title": "AI安全、物理AI板块，大面积涨停",
+        "link": "https://finance.sina.com.cn/stock/s/2026-12-17/doc-inkemiyc3748595.shtml",
         "level": "中",
         "tag": "股市"
       }
     ],
-    "total_market_value": 11316.7,
-    "total_pnl": 2755.13,
-    "total_amount_yi": 14017.39,
+    "total_market_value": 11192.3,
+    "total_pnl": 2630.73,
+    "total_amount_yi": 9830.38,
     "bias": "震荡",
-    "volume_note": "量能：两市合计约 14017 亿元（接口口径），成交偏活跃",
-    "sector_note": "行业分化：偏强 光伏主材、煤炭开采、数字芯片设计；偏弱 金融行业、石油行业、电力行业",
+    "volume_note": "量能：两市合计约 9830 亿元（接口口径），成交中等",
+    "sector_note": "行业分化：偏强 模拟芯片设计、数字芯片设计、燃料电池；偏弱 金融行业、煤炭行业、供水供气",
     "tip": "今天涨不代表明天涨，A股短期走势受情绪影响很大",
     "errors": []
   },
   "learning": {
-    "title": "满仓的代价",
-    "body": "现金几乎为0时，回调里没有子弹加仓。新手版仓位：核心防御60–70%，成长卫星20–30%，现金尽量留10–20%。",
+    "title": "板块轮动",
+    "body": "资金常在行业间切换，不是“好公司永远天天涨”。追昨天上涨板块，容易买在情绪高点；先看逻辑，再看价格。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "机油保养",
-    "text": "今儿聊【机油保养】。NWG150说明书写六千公里一换，你心里写“再挺挺”。车不说话，缸里知道；等它说话，说话的方式通常是异响。社会经验：省下的机油钱，最后都会变成修理厂的茶位费。"
+    "topic": "标书加班",
+    "text": "今儿聊【标书加班】。标书这东西，白天像散文，夜里像刑法。格式错一个空格，废一宿；价格错一个零，废一年。社会经验：投标不是写作文，是把自己活成附件——附件越全，人越空。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [
