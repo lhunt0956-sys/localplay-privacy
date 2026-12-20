@@ -1,5 +1,5 @@
 # Hunt 每日简报
-_生成时间：2026-12-19 12:41 (Asia/Shanghai)_
+_生成时间：2026-12-20 12:29 (Asia/Shanghai)_
 
 > 个性化源：stock-learning 持仓雷达 / 通信安防 / 头部AI（ChatGPT·Claude） / 健康出行
 
@@ -7,7 +7,7 @@ _生成时间：2026-12-19 12:41 (Asia/Shanghai)_
 
 **结论**：今日整体倾向 **震荡**
 **量能：两市合计约 13466 亿元（接口口径），成交偏活跃**
-**行业分化：偏强 供水供气、石油行业；偏弱 金融行业、煤炭行业、电子信息**
+**行业分化：偏强 供水供气、光伏发电、国有大型银行Ⅲ；偏弱 金融行业、煤炭行业、电子信息**
 
 ### 股市面 · 指数
 
@@ -19,7 +19,11 @@ _生成时间：2026-12-19 12:41 (Asia/Shanghai)_
 ### 行业面 · 你关注的板块
 
 - **电力/公用 · 供水供气** +1.28% — 对应长江电力，关注来水与股息稳定性
+- **新能源/光伏 · 光伏发电** +1.23% · 主力净流入约 2.59 亿 — 对应新能源ETF，波动大，只作卫星仓观察
+- **金融/银行 · 国有大型银行Ⅲ** +1.11% · 主力净流入约 0.28 亿 — 对应工商银行，关注净息差与分红
+- **电力/公用 · 电力** +1.10% · 主力净流入约 11.58 亿 — 对应长江电力，关注来水与股息稳定性
 - **石油 · 石油行业** +0.38% — 能源价格联动，影响通胀与高股息板块风险偏好
+- **半导体/电子 · 半导体设备** +0.29% · 主力净流入约 6.24 亿 — 对应半导体ETF，关注景气与政策
 - **金融/银行 · 金融行业** -0.01% — 对应工商银行，关注净息差与分红
 - **煤炭 · 煤炭行业** -0.02% — 对应中国神华，关注煤价与高股息逻辑
 - **半导体/电子 · 电子信息** -1.08% — 对应半导体ETF，关注景气与政策
@@ -37,82 +41,76 @@ _生成时间：2026-12-19 12:41 (Asia/Shanghai)_
 
 ### 政策面 · 值得关注
 
-- 【高】[套路曝光！先荐股，再反向收割！证监会重罚：一人被罚没超2亿元](https://finance.sina.com.cn/stock/zqgd/2026-12-19/doc-inkerrwx8919969.shtml)
+- 今日暂无高相关条目（或源站暂不可用）
 
 ### 行业面 · 相关资讯
 
-- 【中】[中信证券：金价进入友好区间，需求回暖 高股息具吸引力](https://finance.sina.com.cn/stock/marketresearch/2026-12-19/doc-inkerrvp0880678.shtml)
-- 【中】[AI推高芯片成本 Stellantis计划上调美国车型售价](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermps5526135.shtml)
+- 【中】[视频|特朗普强调中国台湾生产芯片，芯片是在中国合湾生产的](https://finance.sina.com.cn/stock/marketresearch/2026-12-20/doc-inketzar9779148.shtml)
+- 【中】[彩客新能源于12月18日斥资约47.69万港元回购50.5万股](https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzcv8264595.shtml)
 
 ### 股市面 · 市场资讯
 
-- 【中】[A股跨年行情在轮动中蓄势！这些行业2027年有望走出上涨行情！](https://finance.sina.com.cn/stock/marketresearch/2026-12-19/doc-inkerrwx8937893.shtml)
-- 【中】[本周A股机构调研：化工板块关注度明显提升，最受关注公司累计分红超190亿元](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerrvq5539896.shtml)
-- 【中】[年内90家企业终止A股IPO，央企也撤单](https://finance.sina.com.cn/wm/2026-12-19/doc-inkermps5555006.shtml)
+- 【中】[恒瑞医药于12月18日斥资约1211.97万元回购26.66万股A股](https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzea3657698.shtml)
+- 【中】[688717，10派31.25元！300475，10派7元......本周，27只A股分红落地！](https://finance.sina.com.cn/stock/marketresearch/2026-12-20/doc-inketzcy9146533.shtml)
 
-> 新手提醒：今天涨不代表明天涨，A股短期走势受情绪影响很大
+> 新手提醒：成交量放大+上涨，比缩量上涨更有参考价值
 
 ## A股与宏观
 
-- **[航空公司前所未有地押注富人，以在未来几年推动利润增长](https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html)** （CNBC · 12-18 23:21）
-  航空公司正在缩小经济舱空间，以腾出更多座位给那些愿意支付双倍甚至更多票价的旅客，从而迎合高消费群体，这是自上世纪中叶以来前所未有的方式。航空公司高管表示，这一转变是实现稳定利润的关键，而稳定利润是大型航空公司在前100年的运营中一直未能实现的。
+- **[航空公司以前所未有的方式押注于富人，以在未来几年增加利润](https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html)** （CNBC · 12-18 23:21）
+  航空公司正在缩小经济舱空间，以腾出更多座位给那些愿意支付双倍甚至更多票价的旅客，从而迎合高消费群体，这是自上世纪中叶以来前所未有的方式。航空公司高管表示，这一转变是实现稳定利润的关键，而稳定利润是大型航空公司在成立的前100年里一直未能实现的目标。
 - **[机场航站楼比以往任何时候都更美丽，但延误和拥堵仍然困扰着航空旅行](https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html)** （CNBC · 12-18 21:22）
   从地板到天花板的窗户，充满自然光的开放空间，户外区域，充足的座位，本地艺术作品。还有一个水景。如今建造的机场航站楼听起来更像豪华公寓，而不是十多年前当时的总统候选人唐纳德·特朗普和当时的副总统乔·拜登各自描述的“第三世界”的拥挤枢纽。
-- **[斯泰兰蒂斯股价回升，汽车制造商“坚决否认”增资计划](https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html)** （CNBC · 12-18 05:13）
+- **[斯泰兰蒂斯股价回升，汽车制造商‘坚决否认’筹资计划](https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html)** （CNBC · 12-18 05:13）
   底特律——斯泰兰蒂斯周四对有关潜在增资和在跨大西洋汽车制造商股价大幅下跌的情况下推迟支付供应商款项的“媒体报道和市场猜测”提出异议。公司表示，“坚决否认增资传闻”，并且“不会考虑增资”。
 
 ## 能源与电力
 
-- **[胡塞武装声称袭击了两座沙特炼油厂](https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html)** （OilPrice · 12-19 05:30）
-  LIS Technologies 股价上涨了 17%……欧盟天然气储量为……也门胡塞武装声称在周五对两座沙特炼油厂、两座发电站和一座天然气工厂发动袭击。沙特阿拉伯已确认对贾赞的一座电力分配站的攻击，但尚未报告对任何炼油厂或天然气工厂造成损害。
-- **[问题之人关于能源未来的不舒服真相](https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html)** （OilPrice · 12-19 04:00）
-  不久前，一位金融预测专家承认，从统计学角度来看，那些高薪华尔街人士每年的预测总是严重偏离实际。那么，他们为什么还要做预测呢？因为他们的所有竞争对手都在做吗？好吧，尽管有这样的开场白，现在是年终，而我们的内部评论员问题先生（TQM）已准备好发表高见。我们——你能谈谈石油的未来吗？
-- **[中国正在打破俄罗斯对中亚武器市场的控制](https://oilprice.com/Geopolitics/Asia/China-Is-Breaking-Russias-Grip-on-Central-Asias-Arms-Market.html)** （OilPrice · 12-19 03:00）
-  中国正在以高科技防空系统逐步但持续地进入中亚市场。在9月27日的一次军事阅兵中，土库曼斯坦首次展示了FK-2000，这是一种中国的短程防空系统。FK-2000是土库曼斯坦操作的第四种中国地对空导弹系统，与防空导弹系统HQ-12（KS-1A）、HQ-9远程系统一起……
+- **[德国可能需要 50 个新发电厂来维持供电](https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html)** （OilPrice · 12-20 08:00）
+  德国一直是欧盟能源转型的先锋，其能源转型计划旨在减少该国对碳氢化合物和核能的依赖，转而发展风能和太阳能。 该计划现在导致迫切需要建造 50 座新发电厂——即使能够建成，也可能还不够。
+- **[人工智能热潮正在推动拉丁美洲新一轮铜矿热潮](https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html)** （OilPrice · 12-20 06:00）
+  近年来，随着矿业公司竞相供应更多铜以支持全球绿色转型，拉丁美洲的铜储量吸引了大量国际投资。 现在，随着数据中心开发商的需求持续增长，铜矿开采预计将变得更具竞争力。
+- **[麻省理工学院正在测试可以进一步扩展美国铀燃料的添加剂](https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html)** （OilPrice · 12-20 04:00）
+  特朗普政府“让美国在全球核能市场上保持持久主导地位”的目标面临着一个重大的“第二十二条军规”。 随着核电行业的发展，对浓缩核燃料的需求也在增长——几乎所有燃料都来自海外。
 
 ## 通信与安防
 
-- **[“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI](https://www.ithome.com/1/044/403.htm)** （IT之家·通信安防 · 12-19 10:51）
-  IT之家 12 月 19 日消息，Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。他坦言自己的行为“有些反常”， 并称此事一半是自己的错，一半是 Claude 的错。IT之家附上相关截图如下： 阿尔珀格 11 月宣布破解黎曼猜想。他表示，自己使用的是内部模型，但 Claude 反复设置“捏造的规则”，阻止其整理证明，所以他只能发布杂乱的版本。他后来还调侃证明“全是垃圾”，激怒了希望从中学习的数学家。他还透露，Anthropic 担心最新成果可能加速密码学研究，而密码学是银行交易和在线隐私通信的基础。因此，他和同事推迟发布本月其他几项重大问题的成果，待安全评估其影响后再公开。他说，Claude 同样因标记出密码学关联而拒绝整理这些解法，导致发布内容中所有标签都是随机字符串。
-- **[影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题](https://www.ithome.com/1/044/394.htm)** （IT之家·通信安防 · 12-19 10:01）
-  IT之家 12 月 19 日消息，根据 Anthropic 状态页面显示， Claude Mythos 5.2 和 Claude Fable 5.2 两款模型昨日出现错误率上升问题，持续约 51 分钟，目前已经修复。IT之家附上本次问题事件时间情况如下： 事件 协调世界时 (12 月 18 日) 北京时间 影响开始 15:08 12 月 18 日 23:08 已确认（Identified） 15:27 12 月 18 日 23:27 影响结束 15:27 12 月 18 日 23:27 监控（Monitoring） 15:32 12 月 18 日 23:32 已解决（Resolved） 15:59 12 月 18 日 23:59 官方公布的影响时间是 15:08 到 15:27 UTC，也就是北京时间 23:08 到 23:27，共约 19 分钟。
-- **[跨越 70 年、约 50 TB 档案失而复得：美国电视台 Nine PBS 两度起诉云存储商后成功取回](https://www.ithome.com/1/044/414.htm)** （IT之家·通信安防 · 12-19 11:43）
-  IT之家 12 月 19 日消息，据外媒 Ars Technica 当地时间 12 月 18 日报道，美国圣路易斯公共电视台 Nine PBS 已找回一批一度无法访问的节目和历史影像，其中包括该台对 1993 年美国中西部大洪水等事件的报道。这批资料 最早的已有 70 年历史，可追溯至创台之初 。为取回这约有 50 TB 的档案，这家电视台先后起诉了云存储服务商和存放服务器的数据中心运营商。Nine PBS 与云存储服务商 Open Source Storage（OSS）于 2019 年签订合同，后者为电视台 提供软硬件与云存储，合同每年续签 。Nine PBS 会将数据存储在现场的 Open Source 服务器上，当存储量接近约 100 TB 的容量时，就会自动转移一部分内容到云服务器上。数据一旦转移到云端，就无法再在本地服务器上访问，而此次 Nine PBS 所追回的正是转移到云服务器上的 50TB 数据。
+- **[华为 Mate X8 折叠屏手机 16GB+2TB 典藏版开售，20999 元](https://www.ithome.com/1/044/697.htm)** （IT之家·通信安防 · 12-20 12:10）
+  IT之家 12 月 20 日消息，华为 Mate X8 折叠屏手机 16GB+2TB 典藏版今日正式开售。该机搭载麒麟 9050 Pro 逻辑折叠 τ 芯片，支持四卡三待通信， 售价 20999 元 。京东 HUAWEI Mate X8 典藏版 16GB+2TB 20999 元 直达链接 据IT之家此前报道，华为 Mate X8 号称“华为史上最强大折叠”，采用“钇晶宝石嵌入寰宇星环”的设计思路，提供紫金锦、青云锦、丹霞锦、苍穹黑、雪域白五款配色。该机外屏搭载第二代灵珑屏，1% APL 峰值亮度达 12000nits；内屏采用新一代超高亮发光材料，1% APL 峰值亮度达 8000nits。该机搭载蜂窝 Wi-Fi 融合天线，天线面积扩大 3 倍、信号强度提升 2dB，并支持 5A 速度。Mate X8 还后置 5000 万像素连续可变光圈 OIS RYYB LOFIC 18EV 超高动态摄像头 + 5000 万像素 RYYB F2.
+- **[再传尚界将退出鸿蒙智行，微博 CEO 王高飞在线吃瓜](https://www.ithome.com/1/044/688.htm)** （IT之家·通信安防 · 12-20 11:22）
+  IT之家 12 月 20 日消息，据博主 @影总聊智驾 透露， 尚界将退出鸿蒙智行 。博主 @DONG察万象 发文，称上汽加入鸿蒙智行搞尚界，是为了向华为学习如何把 IPD 流程植入造车全过程，并不完全为销量。他认为：“ 上汽跟华为也磨合了一两年，该学的也学到位了，差不多也可以考虑退出了。” 随后，微博 CEO 王高飞转发并参与了该讨论： 倒也不是～～这个模式跟“东方甄选”或者“交个朋友”是类似的，大家对 xx 甄选的信任度高于厂家， 一个是相信甄选选品，一个是相信甄选的服务 —— 鸿蒙智行定位产品定义和渠道也是类似 —— 但如果 xx 甄选的货出了质量问题（低概率不代表永远为 0），xx 甄选应该怎么处理？IT之家注：尚界是上海汽车集团股份有限公司与华为技术有限公司以华为智选车模式合作打造的智能新能源汽车品牌，属鸿蒙智行生态一员，2025 年 4 月 16 日发布，成为继问界、智界、享界、尊界之后的鸿蒙智行“第五界”。
+- **[中国开始允许大学师生合规访问 Google 等网站](https://www.solidot.org/story?sid=86213)** （Solidot·通信 · 12-20 01:09）
+  东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务由中国教育部建设管理的“中国教育和科研计算机网”（CERNET）推出，需要师生连接校园网、完成实名认证、下载专用浏览器并通过导航页面，才能正常使用。CERNET 介绍：“服务覆盖学术检索、开源软件、技术社区、人工智能模型等多种科研场景，基本能够满足高校师生大部分常见国际学术科研资源的访问需求。
 
 ## 头部AI动态
 
-- **[Anthropic / Claude：Anthropic 和 OpenAI 关于最近加密技术进展的联合声明](https://www.anthropic.com/news/joint-statement-cryptography)** （Anthropic / Claude · 12-19 12:41）
-  在过去几个月里，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术存在弱点。这些弱点存在于基础数学中，并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。
-- **[我们如何在 ChatGPT 中构建智能用户界面](https://openai.com/index/how-we-built-intelligent-ui)** （OpenAI / ChatGPT · 12-18 16:00）
-  - Markdown # 我们如何构建的 - JavaScript const [ui, build] = useState() - JSX <Heading state={ui} /> 我们如何在 ChatGPT 中实现智能 UI 人们向 ChatGPT 提出的各种问题和任务几乎没有限制。在发布的四年里，我们的模型在回答问题和完成任务方面变得更加高效，主要是在文本中。最终，答案的格式本身也成为了...
-- **[通过 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)** （Google DeepMind · 12-17 04:03）
-  通过 Gemini Live 1 和 Gemini Live Duplex 1 推进自然对话的前沿 今天，我们推出了 Gemini Live 1 和 Gemini Live Duplex 1，推动自然、实时音视频对话的前沿。这两种模型都基于我们 Gemini 4 Live 模型的升级基础——拥有更温暖、更自然、更具表现力的语音，以及实时的视频和屏幕理解能力。
-- **[Anthropic / Claude：更新我们八月风险报告中的对齐和人工智能研发风险评估](https://www.anthropic.com/news/risk-report-updates)** （Anthropic / Claude · 12-19 12:41）
-  2026年8月，我们发布了最新的风险报告，这是对我们的人工智能系统所带来灾难性风险水平以及我们正在采取的减缓措施的定期评估。今天，我们发布该报告的两个更新，以反映我们最新的内部模型如何改变了我们对灾难性风险的评估，这些风险来自于错误对齐和自动化人工智能研究与开发（AI R&D）。
-- **[推出 GPT-Live-1.2，支持全双工视频](https://openai.com/index/introducing-gpt-live-1-2)** （OpenAI / ChatGPT · 12-18 16:00）
-  我们正在推出 GPT‑Live‑1.2，这是我们迄今为止最智能、最自然的语音模型，原生支持全双工视频。借助 GPT‑Live‑1.2，ChatGPT 可以同时听、说和看，保持与早期 GPT‑Live 模型相同的自然互动。实时视频在逐步指导、主动反馈以及翻译书面文本等方面尤其有用。
+- **[Anthropic / Claude：Anthropic 和 OpenAI 关于密码学最新进展的联合声明](https://www.anthropic.com/news/joint-statement-cryptography)** （Anthropic / Claude · 12-20 12:30）
+  近几个月来，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的密码学的弱点。 弱点在于基础数学并且一直存在。 这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。
+- **[我们如何在 ChatGPT 中构建智能 UI](https://openai.com/index/how-we-built-intelligent-ui)** （OpenAI / ChatGPT · 12-18 16:00）
+  - Markdown # 我们如何构建 - JavaScript const [ui, build] = useState() - JSX <Heading state={ui} /> 我们如何在 ChatGPT 中使用智能 UI 人们向 ChatGPT 提出的问题和任务类型几乎没有限制。 自推出以来的四年里，我们的模型已经变得更有能力回答问题和完成任务（主要是通过文本）。 最终，答案格式本身成为了限制...
+- **[使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)** （Google DeepMind · 12-17 04:03）
+  使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿今天，我们推出 Gemini Live 1 和 Gemini Live Duplex 1，推动自然、实时音频和视频对话的前沿。 两款型号均采用 Gemini 4 Live 型号的升级版基础 — 具有更温暖、更自然、更具表现力的声音以及实时视频和屏幕理解。
+- **[Anthropic / Claude：更新我们八月风险报告中的一致性和人工智能研发风险评估](https://www.anthropic.com/news/risk-report-updates)** （Anthropic / Claude · 12-20 12:30）
+  2026 年 8 月，我们发布了最新的风险报告，定期评估我们的人工智能系统造成的灾难性风险水平以及我们正在采取的降低风险的措施。 今天，我们发布了该报告的两个更新，以反映我们最新的内部模型如何改变了我们对错位和自动化人工智能研发 (AI R&D) 造成的灾难性风险的评估。
+- **[推出具有全双工视频的 GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2)** （OpenAI / ChatGPT · 12-18 16:00）
+  我们正在推出 GPT‑Live‑1。 2，我们迄今为止最智能、最自然的语音模型，原生支持全双工视频。 使用 GPT-Live-1。 2、ChatGPT 可以同时听、说和看，就像您在早期 GPT‑Live 型号中所习惯的那样自然地来回交流。 实时视频对于分步指导、主动反馈和翻译书面文本等特别有用。
 
 ## AI与科技
 
-- **[谷歌2026年度回顾：面向自主时代的研究突破](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** （Google AI Blog · 12-19 00:00）
-  谷歌2026年度回顾：智能时代的研究突破。今年人工智能的发展速度令人惊叹。前沿的进展开启了智能时代，并改变了人们的工作、创造和解决问题的方式。
-- **[在 iOS 上试用新的 Google Finance 应用，以获取实时市场数据和即时洞察。](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/)** （Google AI Blog · 12-18 01:00）
+- **[谷歌2026年回顾：代理时代的研究突破](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** （Google AI Blog · 12-19 00:00）
+  谷歌2026年回顾：代理时代的研究突破今年人工智能的进展速度令人震惊。 前沿的进步开创了代理时代，并改变了人们工作、创造和解决问题的方式。
+- **[在 iOS 上试用新的 Google Finance 应用，获取实时市场数据和即时洞察。](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/)** （Google AI Blog · 12-18 01:00）
   在 iOS 上试用全新的 Google 财经应用，获取实时市场数据和即时洞察。今天，Google 财经应用在 iOS 上全球上线，此前已于今年早些时候在 Android 上首发。使用全新应用，比以往任何时候都更容易随时了解市场动态。您可以：- 使用实时数据关注市场：随时掌握突发新闻和自定义观察列表。
 - **[推出用于生物医学的EmbeddingGemma](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** （Google AI Blog · 12-18 01:00）
-  今天推出生物医学用EmbeddingGemma，我们正在发布生物医学用EmbeddingGemma，这是一个开放的、轻量级的多模态嵌入模型，专为健康人工智能开发者设计。
-
-## 健康生活
-
-- **[消息称“虚假招聘面试”成黑客新型攻击手段，近期已致多家企业出现重大网络安全事故](https://www.ithome.com/1/044/404.htm)** （IT之家·出行 · 12-19 10:51）
-  IT之家 12 月 19 日消息，据外媒 Businessinsider 报道，近期虚假招聘面试成为黑客攻击企业的新手段。大量攻击者通过伪装成 HR，诱骗计划跳槽的员工参与所谓的技术面试或编程测试，再借机让其下载包含恶意代码的项目文件，从而渗透员工设备，窃取其公司凭据信息。例如，密码管理服务商 1Password 近期就遭遇了类似攻击。该公司此前披露，攻击者于 11 月 17 日利用窃取的 GitHub 令牌，访问并下载了其平台源代码及相关数据。两天后，攻击者又利用同一令牌向内部环境推送恶意代码，并将其部署到一项后端服务中。1Password 周四发布的技术分析报告披露， 此次攻击始于一名员工收到虚假招聘人员的联系。对方声称，某家大型欧洲金融科技企业正在招聘开发人员，并邀请该员工参与面试 。1Password 表示，这名开发人员同意参加招聘流程及一项“实时编程挑战”。
+  今天推出生物医学用EmbeddingGemma，我们发布了生物医学用EmbeddingGemma，这是一个开放的、轻量级的多模态嵌入模型，专为健康人工智能开发者设计。
 
 ## 📚 今日学习点
 
-**护城河（初识）**：护城河指公司难以被抢走的优势。长电的水电资产、神华的煤电一体，都是“不好复制”的例子——但护城河也会随产业政策变化。
+**什么是指数**：沪深300（Shanghai-Shenzhen 300 Index，沪深两市规模大、流动性好的300家公司）像“大盘平均分”。你买的300ETF，本质上就是在跟踪这个平均分。
 
 ## 😄【郭式一乐】
 
-今儿聊【绿茶黑咖啡】。上午绿茶续命，下午咖啡续命，晚上想着早睡，躺下开始续念头。念头一续就到两点，两点一过，第二天的方案开始穿睡衣上班。社会经验：提神饮品解决不了睡眠债，只能把欠条写得更工整。
+今儿聊【通信铁塔】。这铁塔往山上一立，跟个钢筋仙鹤似的，鹤不飞，人得爬。领导说“顺便看看点位”，这顺便俩字一出，你就知道中午泡面泡不上了。缆没拉上先拉上脸色，链路没通先把汇报通了。社会经验：凡写着“现场简单勘察”的，背包里都得备双袜子。
 
 ---
 
@@ -120,6 +118,5 @@ _生成时间：2026-12-19 12:41 (Asia/Shanghai)_
 
 ## 抓取提醒
 
-- 东财行业板块失败: HTTP Error 502: Bad Gateway
 - 36氪: 解析失败 (<unknown>:11:168: not well-formed (invalid token))
 - InfoQ 中文: 解析失败 (<unknown>:2:0: syntax error)
