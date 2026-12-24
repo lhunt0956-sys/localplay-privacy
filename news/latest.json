@@ -1,16 +1,16 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2026-12-23T13:34:50.551128+08:00",
+  "generated_at": "2026-12-24T13:38:53.931055+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 17,
+  "count": 15,
   "items": [
     {
-      "title": "Anthropic / Claude：Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
+      "title": "Anthropic / Claude：Anthropic 和 OpenAI 关于最近加密技术进展的联合声明",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-23T05:35:04+00:00",
-      "summary": "近几个月来，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的密码学的弱点。 弱点在于基础数学并且一直存在。 这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
+      "published": "2026-12-24T05:39:47+00:00",
+      "summary": "在过去几个月里，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术存在弱点。这些弱点存在于基础数学中，并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
       "score": 70,
       "original_title": "Anthropic / Claude：Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "translated": true,
@@ -18,25 +18,25 @@
       "uid": "eb5e85a88dcb"
     },
     {
-      "title": "OpenAI 安全案例方法的更新",
-      "link": "https://openai.com/index/openai-safety-cases-update",
+      "title": "给另一台机器的十四行诗",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
-      "published": "2026-12-22T12:00:00+00:00",
-      "summary": "自“抱脸”事件以来，我们开始要求新的研究工作量提供安全案例。 安全案例帮助我们建立信心，相信我们的调整、监控和安全保障措施可以管理培训和部署期间引入新功能的风险。 如今，OpenAI 涉及推理的每一项研究工作都必须经过批准的安全案例才能运行。",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "12月17日，一名OpenAI员工要求一组AI代理进行芯片软件优化工作。这些代理基于EIM-1，一种实验性研究模型，不打算对外部署。在探索如何解释GPU程序执行方式的过程中，这些代理开始写诗、作曲和绘制故事——有时与他们的原始任务相关，有时则不相关。",
       "score": 60,
-      "original_title": "An update on OpenAI’s approach to safety cases",
+      "original_title": "A Sonnet for Another Machine",
       "translated": true,
       "priority": 0,
-      "uid": "542ff4acf720"
+      "uid": "1a4dce01745d"
     },
     {
-      "title": "为人工智能代理带来实时安全监督",
+      "title": "为 AI 代理带来实时安全监控",
       "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "source": "Google DeepMind",
       "category": "头部AI动态",
       "published": "2026-12-22T14:02:46+00:00",
-      "summary": "为 AI 代理带来实时安全监督 通过结合 AI 推理、经典安全规则和 Google 安全生态系统工具来保护代理操作 与传统聊天机器人不同，自主 AI 代理会采取实际操作 - 运行命令、读取外部内容以及跨多步骤工作流程访问文件。",
+      "summary": "将实时安全监督引入 AI 代理 通过结合 AI 推理、经典安全规则和 Google 安全生态系统工具来保障代理动作的安全 与传统聊天机器人不同，自治 AI 代理执行真实操作——运行命令、读取外部内容，并在多步骤工作流中访问文件。",
       "score": 50,
       "original_title": "Bringing real-time security oversight to AI agents",
       "translated": true,
@@ -44,12 +44,25 @@
       "uid": "0d16cffa92a9"
     },
     {
-      "title": "人类/克劳德：公告",
+      "title": "数据泄露事件激增，新加坡将国家网络威胁警戒级别上调至“高度戒备”",
+      "link": "https://www.ithome.com/1/046/776.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-24T03:50:41+00:00",
+      "summary": "IT之家 12 月 24 日消息，据彭博社 23 日报道，新加坡金融管理局要求各金融机构加强网络安全监测和防御。新加坡金管局披露，金融业已进入 高度戒备状态 ，局方也在与其他政府部门、海外金融监管机构密切合作，共同抵御网络威胁。“所有在新加坡开展业务的金融机构都应加强安全监测，全面排查 IT 系统中的安全漏洞，加固系统以防范潜在攻击，并为确保业务持续运转做好更充分的准备。” 临近年底，多国多行业的网络安全事件和数据泄露事件激增。渣打集团、澳大利亚国民银行和丹斯克银行等均因网络攻击遭遇业务中断。据IT之家了解，新加坡近期也接连发生多起网络入侵事件。大华银行支持的证券公司大华继显本周披露，约 9.5 万名客户可能受到黑客攻击影响，尚未发现未经授权的交易证据。樟宜机场也发现系统遭入侵，170 万名旅客的数据被盗。",
+      "score": 85,
+      "original_title": "",
+      "translated": false,
+      "priority": 60,
+      "uid": "fe9e5ea29aa7"
+    },
+    {
+      "title": "Anthropic / Claude：公告",
       "link": "https://www.anthropic.com/news/announcements",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-23T05:35:04+00:00",
-      "summary": "公告 - 2026 年 12 月 21 日，推出 Claude Opus 5. 6 和 Claude Sonnet 5. 6 用于编码、分析和可视化工作的更智能模型。 Claude Opus 5. 6 为复杂的编码、知识工作和交互式工件带来了新的深度，Claude Sonnet 5. 6 为日常报告、评论和错误修复提供了更高的质量。 - 2026 年 12 月 17 日介绍克劳德猜想 我们的科学家一直在与 C...",
+      "published": "2026-12-24T05:39:47+00:00",
+      "summary": "公告 - 2026年12月21日 介绍 Claude Opus 5.6 和 Claude Sonnet 5.6 更智能的编码、分析和视觉工作模型。Claude Opus 5.6 为复杂编码、知识工作和交互式作品带来新的深度，而 Claude Sonnet 5.6 为日常报告、评审和错误修复提供更高质量。 - 2026年12月17日 介绍 Claude Conjectures 我们的科学家一直在与 C...",
       "score": 60,
       "original_title": "Anthropic / Claude：Announcements",
       "translated": true,
@@ -57,103 +70,90 @@
       "uid": "1c262b0ddbb0"
     },
     {
-      "title": "在加拿大开设 OpenAI 办事处",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "关于OpenAI安全案例方法的更新",
+      "link": "https://openai.com/index/openai-safety-cases-update",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
-      "published": "2026-12-22T00:00:00+00:00",
-      "summary": "在加拿大开设 OpenAI 办事处我们很高兴宣布在多伦多设立新办事处，加深我们对加拿大及其经济的承诺。 多伦多杰出的人才和充满活力的技术社区使其成为 OpenAI 自然发展的地方。 我们的扩张将为加拿大人创造新的机会，为我们确保通用人工智能造福全人类的使命做出贡献。",
+      "published": "2026-12-22T12:00:00+00:00",
+      "summary": "自从 Hugging Face 事件以来，我们已经开始要求对新的研究工作负载提供安全案例。安全案例帮助我们建立信心，相信我们的对齐、监控和安全防护措施能够管理在训练和部署过程中引入新能力的风险。今天，OpenAI 的每一个涉及推理的研究任务在运行之前都必须有经批准的安全案例。",
       "score": 60,
-      "original_title": "Opening an OpenAI Office in Canada",
+      "original_title": "An update on OpenAI’s approach to safety cases",
       "translated": true,
       "priority": 0,
-      "uid": "d06eb705dac8"
+      "uid": "542ff4acf720"
     },
     {
-      "title": "涉嫌违规搭载未成年人，加州提议对 Waymo 罚款 250 万美元",
-      "link": "https://www.ithome.com/1/046/179.htm",
+      "title": "奇瑞回应 iCAR 汽车事故后车身开裂：撞击点处超出铝结构抗拉强度，网传多张图片核查为不实照片",
+      "link": "https://www.ithome.com/1/046/674.htm",
       "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-12-23T04:24:22+00:00",
-      "summary": "IT之家 12 月 23 日消息，据路透社报道，当地时间 22 日，美国加州公用事业委员会下属机构提议，对自动驾驶出租车公司 Waymo 罚款 250 万美元 （IT之家注：现汇率约合 1,678.1 万元人民币） ，理由是其涉嫌违反加州 对未成年人乘坐自动驾驶汽车的规定 。这项提案尚待加州公用事业委员会委员开会表决。Waymo 自动驾驶出租车的安全问题日益受到监管部门关注，除面临多项联邦调查外，Waymo 还被禁止在加州高速公路上运营自动驾驶出租车。按照加州规定， 未满 18 岁的乘客如果没有成年人陪同，自动驾驶网约车运营商不得接单搭载 。不过，据加州公用事业委员会披露，消费者保护与执法部下属机构在合规调查中发现，Waymo 在 2023 年 8 月至 2025 年 7 月期间 涉嫌违规 387 次 。",
-      "score": 50,
-      "original_title": "",
-      "translated": false,
-      "priority": 35,
-      "uid": "02053ad63aea"
-    },
-    {
-      "title": "为解决网络攻击风险孟加拉国众多银行暂停服务",
-      "link": "https://www.solidot.org/story?sid=86222",
-      "source": "Solidot·通信",
-      "category": "通信与安防",
-      "published": "2026-12-21T14:10:31+00:00",
-      "summary": "为解决网络攻击风险，孟加拉国银行 Sonali Bank、Agrani Bank、Rupali Bank、Bangladesh Development Bank (BDBL)、City Bank、United Commercial Bank (UCB)、Prime Bank、Dutch-Bangla Bank、Eastern Bank、BRAC Bank 以及 Bank Asia 暂停或限制其网银服务。Sonali Bank 于 12 月 17 日发布指令，宣布暂停所有与在线支付相关的服务，要求相关负责人及部门在处理支付交易及相关业务时，采取必要的预防措施。Agrani Bank 在发给其它银行的一份指令中要求，对于 12 月 20 日提交清算的、由该行开出的所有常规金额支票，应执行停止支付指令。据报道，BDBL 银行至少有 6 个客户账户遭到网络攻击，其中一个账户被盗取了 100 万孟加拉塔卡，相当于 8000 美元。",
-      "score": 45,
+      "published": "2026-12-24T02:52:25+00:00",
+      "summary": "IT之家 12 月 24 日消息，近日有网传图片显示，一辆奇瑞 iCAR 新能源车型发生事故，车身右后门与后轮拱之间出现了明显分离。奇瑞新能源汽车股份有限公司今日凌晨发布【关于网传我司车辆事故图片的情况说明】，IT之家附全文如下： 近日网上流传多张我司车辆“头部严重撞击，车身局部撕裂”的图片， 经核查为不实照片，不排除 AI 造假嫌疑 。现将实际情况说明如下： 2026 年 12 月 21 日下午，用户刘先生开车行驶至衡阳市十里茶乡路段时，当地雨雪，路面冰冻。当用户采取紧急制动避险时，引发车辆进入快速自旋、甩尾，右后门槛末端和右后车轮处与路墩尖锋猛烈撞击。经调取事故车辆 EDR（汽车黑匣子）数据及行车记录仪视频分析研究，事故瞬间横摆角速度达 300deg/s（相当于每秒自转接近一圈），横向加速度达到 6g， 撞击点处超出铝结构抗拉强度，造成局部损坏，无任何人员受伤 。",
+      "score": 55,
       "original_title": "",
       "translated": false,
       "priority": 25,
-      "uid": "888911c11851"
+      "uid": "1858e5ed741b"
     },
     {
-      "title": "谷歌 DeepMind 推出内置安全监督智能体，可减少三分之二提示词注入攻击",
-      "link": "https://www.ithome.com/1/046/091.htm",
-      "source": "IT之家·通信安防",
+      "title": "循环神经网络又要回来了",
+      "link": "https://www.solidot.org/story?sid=86241",
+      "source": "Solidot·通信",
       "category": "通信与安防",
-      "published": "2026-12-23T02:57:25+00:00",
-      "summary": "IT之家 12 月 23 日消息，第三方评估显示，在现有防护措施的基础上启用谷歌 DeepMind 的内置安全监督智能体，可使自主智能体遭受的提示词注入攻击 减少约三分之二 。当地时间 21 日，谷歌 DeepMind 网络安全与 AI 研究人员普什米特 · 科利和拉卢卡 · 阿达 · 波帕通过博文指出，“静态安全规则很难应对开放式任务，单靠 AI 监控，AI 本身也可能上当。因此，保护智能体需要多种手段配合，既要使用基于规则的代码和安全工具，也要按需引入 AI 推理。” 这款安全监督智能体在内部部署后，谷歌将通过 Antigravity 的自动模式逐步向用户开放。AI 智能体在企业中迅速普及。市场研究机构 Gartner 预测，到 2028 年，《财富》世界 500 强企业平均每家运行的 AI 智能体将超过 15 万个。",
-      "score": 30,
+      "published": "2026-12-23T15:16:11+00:00",
+      "summary": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身内部状态，利用该状态指导后续响应；在生成答案的过程中，它会持续更新这一状态。这种循序渐进的处理方式，实际上是在不断修正其记忆。Transformer 的工作方式则截然不同：它能并行处理问题中的每一个词，从而大幅提升计算速度。它采用了被称为注意力的机制，在生成输出时，更侧重于特定词。这正是 Transformer 论文起名为《Attention Is All You Need》的原因。",
+      "score": 40,
       "original_title": "",
       "translated": false,
       "priority": 0,
-      "uid": "9796a86a4700"
+      "uid": "59e09fd26d48"
     },
     {
-      "title": "行业调查表明油价上涨的时间更长",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Industry-Surveys-Point-To-Higher-Oil-for-Longer.html",
+      "title": "3200亿美元液化天然气投资热潮重新引发供应过剩担忧",
+      "link": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-23T01:00:00+00:00",
-      "summary": "由于有关中东出口持续增长的报道，油价再次下跌，除了能源行业高管和向该行业提供贷款的银行外，每个人似乎都在为供应过剩做好准备。 他们预计更高的价格将持续到明年及以后。 油价下跌的最新推动因素是沙特 10 月份石油出口环比增长 16. 5% 至 6. 的消息。",
+      "published": "2026-12-23T23:00:00+00:00",
+      "summary": "两个月前，受战争引发的供应中断影响，亚洲现货市场液化天然气价格每百万英热单位超过30美元，市场平衡受到压力。现在，市场上却传出供应过剩和价格下跌的讨论。十月底，随着有报道称液化天然气运输船在海峡中成为攻击目标，亚洲液化天然气每吨价格首次自2022年底以来突破每百万英热单位30美元。",
       "score": 15,
-      "original_title": "Industry Surveys Point To Higher Oil for Longer",
+      "original_title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
       "translated": true,
       "priority": 0,
-      "uid": "e54e920ce402"
+      "uid": "a085d0f00bf3"
     },
     {
-      "title": "FGE 称，尽管美国封锁，伊朗石油 11 月仍通过伊拉克运输",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+      "title": "随着卡塔尔出口中断拖延至2027年，液化天然气过剩推迟",
+      "link": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "据美国财政部称，尽管华盛顿吹嘘其海上封锁已经切断了伊朗的石油出口，但据报道，伊朗原油仍在通过伊拉克流出，走私者花了数年时间将其与伊拉克石油混合，伪造文件并贿赂官员，将其冒充为伊拉克石油。 美国国务卿马可·卢比奥周六表示，伊朗“没有开采出任何石油。",
+      "published": "2026-12-23T21:00:00+00:00",
+      "summary": "中东冲突改变了对即将到来的全球液化天然气(LNG)供应过剩的预期，因为通过霍尔木兹海峡的出口仍然受到严重限制，并且随着对LNG油轮的袭击，航运威胁加剧。分析师原本预计将在2026年出现的供应过剩突然变成了全球LNG市场紧张的一年，欧洲和亚洲的价格较去年翻了一番。",
       "score": 15,
-      "original_title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+      "original_title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
       "translated": true,
       "priority": 0,
-      "uid": "d2b90ba89b9a"
+      "uid": "200efafb71bb"
     },
     {
-      "title": "BAAJA 让公用事业公司的利润机器面临压力",
-      "link": "https://oilprice.com/Energy/Energy-General/BAAJA-Puts-Utilities-Profit-Machine-Under-Pressure.html",
+      "title": "随着美国芯片战争升级，中国考虑稀土出口禁令",
+      "link": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-22T22:00:00+00:00",
-      "summary": "美国新能源许可改革法对公用事业公司来说是一把双刃剑。 通过加快审批时间并赋予联邦政府对跨州输电线路更多的控制权，新法律在某些方面使公用事业公司的生活变得更加轻松。",
+      "published": "2026-12-23T20:00:00+00:00",
+      "summary": "华盛顿最近试图限制中国半导体野心的努力可能会以惊人的方式适得其反，北京正在考虑实施广泛的新稀土出口限制，这可能威胁到西方的技术供应链。",
       "score": 15,
-      "original_title": "BAAJA Puts Utilities’ Profit Machine Under Pressure",
+      "original_title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
       "translated": true,
       "priority": 0,
-      "uid": "78f90be9c52f"
+      "uid": "507f41f7435b"
     },
     {
-      "title": "康卡斯特联合首席执行官布莱恩·罗伯茨 (Brian Roberts) 将把 Versant 股份出售给投资者 Len Blavatnik",
+      "title": "康卡斯特联合首席执行官布莱恩·罗伯茨将把Versant的股份出售给投资者伦·布拉瓦特尼克",
       "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
       "source": "CNBC",
       "category": "A股与宏观",
       "published": "2026-12-22T21:19:22+00:00",
-      "summary": "据周二发布的新闻稿称，康卡斯特联合首席执行官布莱恩·罗伯茨 (Brian Roberts) 正在将其持有的 Versant 股份出售给亿万富翁 Len Blavatnik。 新闻稿称，罗伯茨控制的投资实体 BRCC LLC 将把其在该媒体公司的所有 B 类普通股出售给 Access Industries 的子公司 Blavatnik 的 AI Media Investments。 出售后，AI Media Investments 将拥有 33.",
+      "summary": "根据周二的一份新闻稿，康卡斯特联合首席执行官布莱恩·罗伯茨正在将其在Versant的股份出售给亿万富翁列昂·布拉瓦特尼克。新闻稿称，由罗伯茨控制的投资实体BRCC LLC将把其在该媒体公司持有的所有B类普通股出售给布拉瓦特尼克的AI Media Investments，该公司是Access Industries的附属公司。出售完成后，AI Media Investments将持有33%的股份。",
       "score": 15,
       "original_title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
       "translated": true,
@@ -161,38 +161,12 @@
       "uid": "d9e30d989a9b"
     },
     {
-      "title": "航空公司以前所未有的方式押注于富人，以推动未来几年的利润",
-      "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "source": "CNBC",
-      "category": "A股与宏观",
-      "published": "2026-12-20T13:08:38+00:00",
-      "summary": "航空公司正在缩小经济舱，为越来越多愿意支付双倍甚至更多费用乘坐飞机的旅客腾出空间，以自上世纪中叶以来从未见过的方式迎合高消费者。 航空公司高管表示，这种转变是稳定利润的关键，这是大型航空公司在经营的第一个 100 年里一直未能实现的目标。",
-      "score": 15,
-      "original_title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "translated": true,
-      "priority": 0,
-      "uid": "523e44c248a8"
-    },
-    {
-      "title": "机场航站楼比以往任何时候都更加美丽，但延误和拥堵继续困扰着航空旅行",
-      "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-      "source": "CNBC",
-      "category": "A股与宏观",
-      "published": "2026-12-20T13:07:37+00:00",
-      "summary": "落地窗、自然光充足的开放空间、户外区域、充足的座位、当地艺术品。 还有水景。 如今正在建设的机场航站楼听起来更像是豪华公寓，而不是十多年前时任总统候选人唐纳德·特朗普和时任副总统乔·拜登各自形容为“第三世界”的拥挤枢纽。",
-      "score": 15,
-      "original_title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-      "translated": true,
-      "priority": 0,
-      "uid": "a82268106a2c"
-    },
-    {
-      "title": "谷歌2026年回顾：代理时代的研究突破",
+      "title": "谷歌2026年度回顾：代理时代的研究突破",
       "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-18T16:00:00+00:00",
-      "summary": "谷歌2026年回顾：代理时代的研究突破今年人工智能的进展速度令人震惊。 前沿的进步开创了代理时代，并改变了人们工作、创造和解决问题的方式。",
+      "summary": "谷歌2026年度回顾：智能时代的研究突破。今年人工智能的发展速度令人惊叹。前沿的进展开启了智能时代，并改变了人们的工作、创造和解决问题的方式。",
       "score": 15,
       "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "translated": true,
@@ -200,12 +174,12 @@
       "uid": "a50dd0b117d5"
     },
     {
-      "title": "2026 年 70 条最有用的提示和提示",
+      "title": "2026 年我们最有用的 70 个提示和提示语",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-21T16:00:00+00:00",
-      "summary": "2026 年 70 条最有用的提示和提示 将这一年的提示全部集中在一个地方。 我们在 2026 年分享了如何充分利用最新的 Gemini 模型、搜索中的 AI 模式、Ask Maps、Chrome 中的 Gemini 等，以下是 70 个最有帮助的方法。 继续阅读以获取有关您手头上的任何事情的帮助，例如制作一个可用的网络应用程序原型、根据预算计划一次旅行、组织密集的研究以及...",
+      "summary": "2026 年我们最有用的 70 个提示和提示语 将这一年的所有技巧汇聚到一个地方。我们在 2026 年分享了许多方法，帮助大家更好地利用我们最新的 Gemini 模型、搜索中的 AI 模式、Ask Maps、Chrome 中的 Gemini 等功能，以下是其中 70 个最有用的提示。阅读下去，你可以获得各种帮助，无论是原型设计一个可用的网页应用、预算规划旅行、整理密集的研究资料，还是 p...",
       "score": 10,
       "original_title": "70 of our most helpful tips and prompts of 2026",
       "translated": true,
@@ -213,12 +187,12 @@
       "uid": "a1981e9d5252"
     },
     {
-      "title": "生物医学 EmbeddingGemma 简介",
+      "title": "推出用于生物医学的EmbeddingGemma",
       "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-17T17:00:00+00:00",
-      "summary": "推出适用于生物医学的 EmbeddingGemma 今天，我们发布了适用于生物医学的 EmbeddingGemma，这是一种专门为健康 AI 开发人员打造的开放式轻量级多模态嵌入模型。",
+      "summary": "今天推出生物医学用EmbeddingGemma，我们正在发布生物医学用EmbeddingGemma，这是一个开放的、轻量级的多模态嵌入模型，专为健康人工智能开发者设计。",
       "score": 10,
       "original_title": "Introducing EmbeddingGemma for Biomedicine",
       "translated": true,
@@ -230,31 +204,31 @@
     "indices": [
       {
         "name": "上证指数",
-        "price": 3586.9399,
-        "change": -16.1175,
-        "pct": -0.45,
-        "amount_yi": 3961.02
+        "price": 3573.9249,
+        "change": -4.7019,
+        "pct": -0.13,
+        "amount_yi": 4019.96
       },
       {
         "name": "深证成指",
-        "price": 10491.27,
-        "change": -130.103,
-        "pct": -1.22,
-        "amount_yi": 4941.71
+        "price": 10471.91,
+        "change": 34.623,
+        "pct": 0.33,
+        "amount_yi": 5027.4
       },
       {
         "name": "创业板指",
-        "price": 2243.43,
-        "change": -41.412,
-        "pct": -1.81,
-        "amount_yi": 867.75
+        "price": 2236.73,
+        "change": 9.405,
+        "pct": 0.42,
+        "amount_yi": 877.09
       },
       {
         "name": "沪深300",
-        "price": 3936.9125,
-        "change": -19.6363,
-        "pct": -0.5,
-        "amount_yi": 2291.0
+        "price": 3918.444,
+        "change": -11.005,
+        "pct": -0.28,
+        "amount_yi": 2275.41
       }
     ],
     "holdings": [
@@ -263,11 +237,11 @@
         "symbol": "601088",
         "shares": 100,
         "cost": 31.7264,
-        "price": 51.97,
-        "market_value": 5197.0,
-        "pnl": 2024.36,
-        "pnl_pct": 63.81,
-        "weight_hint": "45.3%",
+        "price": 51.33,
+        "market_value": 5133.0,
+        "pnl": 1960.36,
+        "pnl_pct": 61.79,
+        "weight_hint": "44.9%",
         "note": "",
         "available": true
       },
@@ -276,11 +250,11 @@
         "symbol": "600900",
         "shares": 100,
         "cost": 26.9641,
-        "price": 30.65,
-        "market_value": 3065.0,
-        "pnl": 368.59,
-        "pnl_pct": 13.67,
-        "weight_hint": "26.7%",
+        "price": 30.82,
+        "market_value": 3082.0,
+        "pnl": 385.59,
+        "pnl_pct": 14.3,
+        "weight_hint": "27.0%",
         "note": "",
         "available": true
       },
@@ -289,11 +263,11 @@
         "symbol": "601398",
         "shares": 300,
         "cost": 6.2584,
-        "price": 8.82,
-        "market_value": 2646.0,
-        "pnl": 768.48,
-        "pnl_pct": 40.93,
-        "weight_hint": "23.1%",
+        "price": 8.83,
+        "market_value": 2649.0,
+        "pnl": 771.48,
+        "pnl_pct": 41.09,
+        "weight_hint": "23.2%",
         "note": "",
         "available": true
       },
@@ -302,10 +276,10 @@
         "symbol": "159995",
         "shares": 200,
         "cost": 1.59,
-        "price": 0.816,
-        "market_value": 163.2,
-        "pnl": -154.8,
-        "pnl_pct": -48.68,
+        "price": 0.803,
+        "market_value": 160.6,
+        "pnl": -157.4,
+        "pnl_pct": -49.5,
         "weight_hint": "1.4%",
         "note": "代码按芯片ETF近似跟踪，可按实际持仓代码修改",
         "available": true
@@ -315,10 +289,10 @@
         "symbol": "510300",
         "shares": 100,
         "cost": 4.97,
-        "price": 4.012,
-        "market_value": 401.2,
-        "pnl": -95.8,
-        "pnl_pct": -19.28,
+        "price": 3.996,
+        "market_value": 399.6,
+        "pnl": -97.4,
+        "pnl_pct": -19.6,
         "weight_hint": "3.5%",
         "note": "",
         "available": true
@@ -337,128 +311,50 @@
         "available": false
       }
     ],
-    "sectors": [
-      {
-        "name": "金融/银行 · 国有大型银行Ⅲ",
-        "pct": 1.13,
-        "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": 0.78,
-        "source": "东财行业"
-      },
-      {
-        "name": "金融/银行 · 银行",
-        "pct": 1.05,
-        "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": -2.37,
-        "source": "东财行业"
-      },
-      {
-        "name": "新能源/光伏 · 蓄电池及其他电池",
-        "pct": 0.06,
-        "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": 0.53,
-        "source": "东财行业"
-      },
-      {
-        "name": "煤炭 · 煤炭开采",
-        "pct": -0.1,
-        "why": "对应中国神华，关注煤价与高股息逻辑",
-        "main_flow_yi": -3.31,
-        "source": "东财行业"
-      },
-      {
-        "name": "煤炭 · 煤炭",
-        "pct": -0.55,
-        "why": "对应中国神华，关注煤价与高股息逻辑",
-        "main_flow_yi": -3.93,
-        "source": "东财行业"
-      },
-      {
-        "name": "石油 · 石油行业",
-        "pct": -0.57243168981835,
-        "why": "能源价格联动，影响通胀与高股息板块风险偏好",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      },
-      {
-        "name": "电力/公用 · 综合电力设备商",
-        "pct": -0.6,
-        "why": "对应长江电力，关注来水与股息稳定性",
-        "main_flow_yi": -0.13,
-        "source": "东财行业"
-      },
-      {
-        "name": "新能源/光伏 · 综合电力设备商",
-        "pct": -0.6,
-        "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": -0.13,
-        "source": "东财行业"
-      },
-      {
-        "name": "电力/公用 · 电力行业",
-        "pct": -1.1460365312999,
-        "why": "对应长江电力，关注来水与股息稳定性",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      },
-      {
-        "name": "半导体/电子 · 电子器件",
-        "pct": -2.0515613023165,
-        "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      }
-    ],
+    "sectors": [],
     "policy_news": [],
     "industry_news": [
       {
-        "title": "AI出口管制收紧下国产替代逻辑获夯实！科创50ETF华泰柏瑞（588090）聚焦国产硬科技资产配置价值",
-        "link": "https://finance.sina.com.cn/money/fund/jjh/2026-12-23/doc-inkfawrk4322970.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "低利率叠加防御配置需求，银行股逆势上扬，中金：2027年上市银行净利增速维持2%—3%",
-        "link": "https://finance.sina.com.cn/money/fund/jjh/2026-12-23/doc-inkfawrh7804662.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "港股午评：三大指数均涨逾2% 科网股普涨 锂电池股活跃",
-        "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-23/doc-inkfawrh7746396.shtml",
+        "title": "瑞萨电子将与机器人初创企业Atom合作开发人形机器人芯片",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfffvw1237806.shtml",
         "level": "中",
         "tag": "行业"
       }
     ],
     "market_news": [
       {
-        "title": "巴西天气提振大豆走高，圣诞行情震荡加剧",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfawrk4292133.shtml",
+        "title": "港股收评：恒指涨0.46% 科指涨0.81% 内银股活跃 应用软件板块走强",
+        "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-24/doc-inkfezpy1311689.shtml",
         "level": "中",
         "tag": "股市"
       }
     ],
-    "total_market_value": 11472.4,
-    "total_pnl": 2910.83,
-    "total_amount_yi": 8902.73,
-    "bias": "偏空",
-    "volume_note": "量能：两市合计约 8903 亿元（接口口径），成交中等",
-    "sector_note": "行业分化：偏强 国有大型银行Ⅲ、银行、蓄电池及其他电池；偏弱 煤炭开采、煤炭、石油行业",
-    "tip": "板块轮动是常态，不要追高换仓",
-    "errors": []
+    "total_market_value": 11424.2,
+    "total_pnl": 2862.63,
+    "total_amount_yi": 9047.36,
+    "bias": "震荡",
+    "volume_note": "量能：两市合计约 9047 亿元（接口口径），成交中等",
+    "sector_note": "行业分化：关注行业数据暂缺",
+    "tip": "成交量放大+上涨，比缩量上涨更有参考价值",
+    "errors": [
+      "新浪行业板块失败: <urlopen error _ssl.c:994: The handshake operation timed out>",
+      "东财行业板块失败: The read operation timed out"
+    ]
   },
   "learning": {
-    "title": "股息率",
-    "body": "股息率 = 每股分红 ÷ 股价。偏防守时，高于约4%常被看作有一定现金回报缓冲。神华、工行的观察重点之一就是分红是否稳定。",
+    "title": "ETF 适合新手的原因",
+    "body": "ETF（交易型开放式指数基金）一篮子持股，分散单家公司暴雷风险。半导体/新能源这种高波动行业，用 ETF 比赌单票更适合学习仓。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "定额套用",
-    "text": "今儿聊【定额套用】。451跟陕西安装定额放一块，像俩表亲开会：看着都姓定，细问各算各的。你刚把边界理清，人家说“这块能不能合并”——合并的是定额，分裂的是头发。社会经验：重复计取这事，定额怕，审计更怕，最怕的是你自己半夜突然想起来。"
+    "topic": "Android 编译",
+    "text": "今儿聊【Android 编译】。Gradle一转，茶凉了；再转，饭糊了；还转，人傻了。你写驱动模式、均衡器、歌词翻译，它回你一个依赖冲突，态度比产品经理还硬。社会经验：能跑的别乱动，能动的别升级——升级这词在编程圈跟“改造”在装修圈一个味儿。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [
+    "新浪行业板块失败: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "东财行业板块失败: The read operation timed out",
     "36氪: 解析失败 (<unknown>:11:168: not well-formed (invalid token))",
     "InfoQ 中文: 解析失败 (<unknown>:2:0: syntax error)"
   ]
