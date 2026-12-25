@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hunt 每日简报</title>
+  <style>
+    :root {
+      --ink: #1a1f2e;
+      --muted: #5c6578;
+      --paper: #f6f3ec;
+      --panel: rgba(255,255,255,0.78);
+      --accent: #0e7c66;
+      --line: rgba(26,31,46,0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #d7efe8 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #f2e6c9 0%, transparent 50%),
+        linear-gradient(180deg, #eef2f0 0%, var(--paper) 40%, #ebe6dc 100%);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    header {
+      margin-bottom: 36px;
+      animation: rise 0.7s ease both;
+    }
+    .brand {
+      font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin: 0 0 10px;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 36em;
+    }
+    .cat {
+      background: var(--panel);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      animation: rise 0.8s ease both;
+    }
+    .humor, .learning, .market {
+      border-color: rgba(14,124,102,0.25);
+      background: linear-gradient(180deg, rgba(14,124,102,0.08), var(--panel));
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    li:first-child { border-top: 0; padding-top: 0; }
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      line-height: 1.45;
+    }
+    a:hover { color: var(--accent); }
+    .meta {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .sum {
+      margin: 10px 0 0;
+      color: #3d4556;
+      font-size: 0.95rem;
+      line-height: 1.75;
+      white-space: normal;
+    }
+    .disclaimer {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.6;
+    }
+    .errors {
+      margin-top: 24px;
+      color: #8a5a00;
+      font-size: 0.9rem;
+    }
+    .empty { color: var(--muted); }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: none; }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="brand">Hunt 每日简报</p>
+      <p class="sub">stock-learning · 通信安防 · ChatGPT/Claude · 健康 · 2026年12月25日 13:27 · 共 18 条</p>
+    </header>
+    <section class="cat market"><h2>📈 A股晨间雷达</h2><p class='sum'><strong>结论：</strong>今日整体倾向 偏空；量能：两市合计约 8772 亿元（接口口径），成交中等；行业分化：偏强 电池化学品、金融控股、国有大型银行Ⅲ；偏弱 煤炭行业、煤炭开采、综合电力设备商</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 指数</h3><ul><li><strong>上证指数</strong> 3568.95 <span style='color:#b42318'>-0.41%</span> · 约3898亿</li><li><strong>深证成指</strong> 10379.97 <span style='color:#b42318'>-0.94%</span> · 约4874亿</li><li><strong>创业板指</strong> 2211.08 <span style='color:#b42318'>-1.20%</span> · 约832亿</li><li><strong>沪深300</strong> 3915.71 <span style='color:#b42318'>-0.35%</span> · 约2047亿</li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 你关注的板块</h3><ul><li><strong>新能源/光伏 · 电池化学品</strong> <span style='color:#0e7c66'>+2.18%</span> · 净流入约6.56亿<div class='meta'>对应新能源ETF，波动大，只作卫星仓观察</div></li><li><strong>金融/银行 · 金融控股</strong> <span style='color:#0e7c66'>+1.74%</span> · 净流入约2.94亿<div class='meta'>对应工商银行，关注净息差与分红</div></li><li><strong>金融/银行 · 国有大型银行Ⅲ</strong> <span style='color:#0e7c66'>+1.49%</span> · 净流入约1.15亿<div class='meta'>对应工商银行，关注净息差与分红</div></li><li><strong>新能源/光伏 · 电池</strong> <span style='color:#0e7c66'>+1.25%</span> · 净流入约7.83亿<div class='meta'>对应新能源ETF，波动大，只作卫星仓观察</div></li><li><strong>煤炭 · 煤炭行业</strong> <span style='color:#b42318'>-0.58%</span><div class='meta'>对应中国神华，关注煤价与高股息逻辑</div></li><li><strong>煤炭 · 煤炭开采</strong> <span style='color:#b42318'>-0.92%</span> · 净流入约-3.95亿<div class='meta'>对应中国神华，关注煤价与高股息逻辑</div></li><li><strong>电力/公用 · 综合电力设备商</strong> <span style='color:#b42318'>-0.93%</span> · 净流入约-0.12亿<div class='meta'>对应长江电力，关注来水与股息稳定性</div></li><li><strong>电力/公用 · 电力行业</strong> <span style='color:#b42318'>-0.98%</span><div class='meta'>对应长江电力，关注来水与股息稳定性</div></li><li><strong>石油 · 石油行业</strong> <span style='color:#b42318'>-1.96%</span><div class='meta'>能源价格联动，影响通胀与高股息板块风险偏好</div></li><li><strong>半导体/电子 · 电子器件</strong> <span style='color:#b42318'>-2.31%</span><div class='meta'>对应半导体ETF，关注景气与政策</div></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>持仓快照</h3><ul><li><strong>中国神华</strong>（601088） 现价 51.800 · 盈亏 <span style='color:#0e7c66'>+2007.36（+63.27%）</span> · 仓位约 44.9%</li><li><strong>长江电力</strong>（600900） 现价 30.950 · 盈亏 <span style='color:#0e7c66'>+398.59（+14.78%）</span> · 仓位约 26.9%</li><li><strong>工商银行</strong>（601398） 现价 8.980 · 盈亏 <span style='color:#0e7c66'>+816.48（+43.49%）</span> · 仓位约 23.4%</li><li><strong>半导体ETF</strong>（159995） 现价 0.791 · 盈亏 <span style='color:#b42318'>-159.80（-50.25%）</span> · 仓位约 1.4%</li><li><strong>300ETF</strong>（510300） 现价 3.995 · 盈亏 <span style='color:#b42318'>-97.50（-19.62%）</span> · 仓位约 3.5%</li><li>新能源ETF博时（516580）：暂无报价</li></ul><p class='sum'>持仓合计约 11526.70 元，浮动盈亏约 +2965.13 元。</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>政策面 · 值得关注</h3><ul><li>今日暂无高相关条目</li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 相关资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikuw0968258.shtml' target='_blank' rel='noopener'>日本数字厅：Mynaportal遭非法访问 恐致约30万人个人信息及1.1万个银行账号泄露</a></li><li>【中】<a href='https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfikve7146780.shtml' target='_blank' rel='noopener'>央企资产总额首次突破百万亿！央企红利ETF华泰柏瑞（561580）助力捕捉央企改革机遇</a></li><li>【中】<a href='https://finance.sina.com.cn/money/fund/jjh/2026-12-25/doc-inkfikve7141421.shtml' target='_blank' rel='noopener'>布局大盘核心资产追求更高胜率 富国沪深300量化增强今日发行</a></li><li>【中】<a href='https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikve7082724.shtml' target='_blank' rel='noopener'>印度银行疑遭数据泄露暂停资金转账</a></li><li>【中】<a href='https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikuw0901613.shtml' target='_blank' rel='noopener'>三井住友银行据悉寻求将印度Yes Bank持股比例提升至51%以上</a></li><li>【中】<a href='https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikuw0869323.shtml' target='_blank' rel='noopener'>印度银行暂停资金转账功能 此前检测到未遂网络攻击事件</a></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 市场资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfikve7141083.shtml' target='_blank' rel='noopener'>专家：A股调整已近尾声，有望走出独立行情，前提是美股得先跌一把</a></li></ul><p class='sum'>新手提醒：今天涨不代表明天涨，A股短期走势受情绪影响很大</p></section>
+    
+    <section class="cat"><h2>A股与宏观</h2><ul><li><a href="https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html" target="_blank" rel="noopener">康卡斯特联合首席执行官布莱恩·罗伯茨将把Versant的股份出售给投资者伦·布拉瓦特尼克</a><div class="meta">CNBC · 12-23 05:19</div><p class="sum">根据周二的一份新闻稿，康卡斯特联合首席执行官布莱恩·罗伯茨正在将其在Versant的股份出售给亿万富翁列昂·布拉瓦特尼克。新闻稿称，由罗伯茨控制的投资实体BRCC有限责任公司将把其在这家媒体公司的所有B类普通股出售给布拉瓦特尼克的AI Media Investments，该公司是Access Industries的附属公司。出售完成后，AI Media Investments将持有33%的股份。</p></li></ul></section><section class="cat"><h2>能源与电力</h2><ul><li><a href="https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html" target="_blank" rel="noopener">油价在油轮遭袭引发反弹后回吐战争溢价</a><div class="meta">OilPrice · 12-24 23:08</div><p class="sum">由于对油轮的袭击以及关于沙特能源设施罢工的报道提高了中东供应的风险，本周油商将战争溢价重新计入原油价格。到了周三，在唐纳德·特朗普总统表示美国没有针对伊朗的立即新军事行动计划后，卖方开始回吐部分涨幅。这一回落抹去了周二WTI和布伦特原油的涨幅，但二月WTI仍略高于...</p></li><li><a href="https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html" target="_blank" rel="noopener">2027年之后的天然气需求取决于人工智能是否能自我偿付</a><div class="meta">OilPrice · 12-24 09:00</div><p class="sum">华尔街对于人工智能收入是否足够快增长以支付数据中心建设成本存在分歧，而这是未来天然气需求的万亿级问题。Morningstar 认为包括 SpaceX 在内的超级大企业今年将在资本支出上花费约 9000 亿美元，Janus Henderson 的 Jonathan Cofsky 告诉 Morningstar，2026 年将是“首次总体运营现金流不足以覆盖所有资本支出的一年”。</p></li><li><a href="https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html" target="_blank" rel="noopener">日本的核能复兴正面临时间紧迫</a><div class="meta">OilPrice · 12-25 04:00</div><p class="sum">日本在经历了十多年逐渐减少核能使用之后，对核能扩张有雄心勃勃的计划。其核能目标支持政府更广泛的脱碳计划。然而，除非日本加倍努力加快这一转型，否则若干挑战可能会阻碍其实现绿色转型目标。</p></li></ul></section><section class="cat"><h2>通信与安防</h2><ul><li><a href="https://www.ithome.com/1/047/332.htm" target="_blank" rel="noopener">智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令</a><div class="meta">IT之家·通信安防 · 12-25 11:09</div><p class="sum">IT之家 12 月 25 日消息，据路透社报道，当地时间 24 日，荷兰法院下令 Meta 立即停止在当地销售智能眼镜，成为全球迄今对摄像头智能眼镜采取的影响范围最广的限制措施之一。随着 Meta 旗下 Ray-Ban 智能眼镜走向普及，各国政府、法院和监管机构开始审视其隐私风险。监管机构担心，佩戴者可能利用智能眼镜 在他人毫不知情的情况下拍照、录像或录音 。Meta 则为产品辩护，称智能眼镜能够 为社会带来益处 ，并强调拍摄内容由用户自行决定，滥用产品的责任也应由用户承担。路透社列出了各国及地区围绕智能眼镜隐私与安全问题采取的主要行动，IT之家汇总如下。澳大利亚 澳大利亚联邦政府 9 月表示，考虑 禁止在政府办公场所使用 带摄像头的智能眼镜，主要出于隐私和安全方面的担忧。英国 英国政府 11 月宣布，考虑 限制智能眼镜在部分场所的使用 ，以及向特定人群销售这类产品，以防止设备遭到滥用，并被用于针对妇女和女孩的暴力行为。</p></li><li><a href="https://www.ithome.com/1/047/337.htm" target="_blank" rel="noopener">铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存</a><div class="meta">IT之家·通信安防 · 12-25 11:21</div><p class="sum">IT之家 12 月 25 日消息，MINISFORUM（铭凡）在其 CES 2027 预热中展示了一款 PCIe AIC 形态的算力卡。 该产品型号为 &quot;AI 6000&quot;，采用半高 (HH) 单槽设计， 具备 240 TOPS 整数 AI 算力 ，配备 96GB 内存，采用单涡轮风扇散热。铭凡并未透露其芯片方案和功耗信息。 铭凡还将在 CES 2027 上展示 一系列基于 GX4 算力平台的本地 AI 解决方案 。其中 GX4 单机搭载 PCIe Gen5 交换芯片，配备 4 卡；另有 2 机 10&quot; 迷你机架、8 机 19&quot; 标准机架的系统方案。</p></li><li><a href="https://www.solidot.org/story?sid=86241" target="_blank" rel="noopener">循环神经网络又要回来了</a><div class="meta">Solidot·通信 · 12-23 23:16</div><p class="sum">2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身内部状态，利用该状态指导后续响应；在生成答案的过程中，它会持续更新这一状态。这种循序渐进的处理方式，实际上是在不断修正其记忆。Transformer 的工作方式则截然不同：它能并行处理问题中的每一个词，从而大幅提升计算速度。它采用了被称为注意力的机制，在生成输出时，更侧重于特定词。这正是 Transformer 论文起名为《Attention Is All You Need》的原因。</p></li></ul></section><section class="cat"><h2>头部AI动态</h2><ul><li><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic / Claude：Anthropic 和 OpenAI 关于最近加密技术进展的联合声明</a><div class="meta">Anthropic / Claude · 12-25 13:27</div><p class="sum">在过去几个月里，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术存在弱点。这些弱点存在于基础数学中，并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。</p></li><li><a href="https://openai.com/index/surprising-agent-behavior-in-eim1" target="_blank" rel="noopener">给另一台机器的十四行诗</a><div class="meta">OpenAI / ChatGPT · 12-23 08:00</div><p class="sum">12月17日，一名OpenAI员工要求一组AI代理进行芯片软件优化工作。这些代理基于EIM-1，这是一个实验性研究模型，不打算对外部署。在探索如何解释GPU程序执行方式的过程中，这些代理开始写诗、作曲和绘制故事——有时与他们的原始任务相关，有时则不相关。</p></li><li><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener">为 AI 代理带来实时安全监管</a><div class="meta">Google DeepMind · 12-22 22:02</div><p class="sum">将实时安全监督引入 AI 代理 通过结合 AI 推理、经典安全规则和 Google 安全生态系统工具来保障代理动作的安全 与传统聊天机器人不同，自治 AI 代理执行真实操作——运行命令、读取外部内容，并在多步骤工作流中访问文件。</p></li><li><a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">Anthropic / Claude：公告</a><div class="meta">Anthropic / Claude · 12-25 13:27</div><p class="sum">公告 - 2026年12月21日 介绍 Claude Opus 5.6 和 Claude Sonnet 5.6 更智能的编码、分析和视觉工作模型。Claude Opus 5.6 为复杂编码、知识工作和交互式作品带来新的深度，而 Claude Sonnet 5.6 则为日常报告、评审和错误修复提供更高质量。 - 2026年12月17日 介绍 Claude Conjectures 我们的科学家一直在与 C...</p></li><li><a href="https://openai.com/index/openai-safety-cases-update" target="_blank" rel="noopener">关于OpenAI安全案例方法的更新</a><div class="meta">OpenAI / ChatGPT · 12-22 20:00</div><p class="sum">自从 Hugging Face 事件以来，我们已经开始要求对新的研究工作负载提供安全案例。安全案例帮助我们建立信心，相信我们的对齐、监控和安全防护措施能够管理在训练和部署新能力时引入的风险。今天，OpenAI 的每一个涉及推理的研究任务在运行之前都必须有经批准的安全案例。</p></li></ul></section><section class="cat"><h2>AI与科技</h2><ul><li><a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener">谷歌2026年度回顾：面向自主时代的研究突破</a><div class="meta">Google AI Blog · 12-19 00:00</div><p class="sum">谷歌2026年度回顾：智能时代的研究突破。今年人工智能的发展速度令人惊叹。前沿的进展开启了智能时代，并改变了人们的工作、创造和解决问题的方式。</p></li><li><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/" target="_blank" rel="noopener">2026 年我们最有用的 70 个提示和提示语</a><div class="meta">Google AI Blog · 12-22 00:00</div><p class="sum">2026 年我们最有用的 70 个提示和提示语 将这一年的所有技巧汇聚到一个地方。我们在 2026 年分享了许多方法，帮助大家更好地利用我们最新的 Gemini 模型、搜索中的 AI 模式、Ask Maps、Chrome 中的 Gemini 等，这里整理出了 70 个最有用的提示。继续阅读，可获得与任何工作相关的帮助，例如原型制作可用的网络应用程序、预算旅行规划、整理大量研究资料等……</p></li><li><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" target="_blank" rel="noopener">推出用于生物医学的EmbeddingGemma</a><div class="meta">Google AI Blog · 12-18 01:00</div><p class="sum">今天推出生物医学用EmbeddingGemma，我们发布了生物医学用EmbeddingGemma，这是一个开放的、轻量级的多模态嵌入模型，专为健康人工智能开发者设计。</p></li></ul></section><section class="cat"><h2>健康生活</h2><ul><li><a href="https://www.ithome.com/1/047/336.htm" target="_blank" rel="noopener">围棋世界冠军柯洁谈 AI 焦虑：技术能一日千里，生活还得一天天过</a><div class="meta">IT之家·出行 · 12-25 11:13</div><p class="sum">IT之家 12 月 25 日消息，@棋士柯洁 昨日（12 月 24 日）发布微博， 分享了 AI 时代的一些思考，并称“时代可以一日千里，生活还得一天天过”。 在长微博中，柯洁表示，近期不少人因 AI 发展速度而焦虑，自己作为较早经历 AI 冲击的人，对此十分理解。 柯洁回顾称，AlphaGo 出现后，职业棋手十几年甚至几十年积累的理论和经验，大部分在短时间内价值趋近于零，此后更重要的是学习和运用 AI 的能力。 但多年过去，围棋比赛并未因 AI 而更加精彩，技术天翻地覆，生产关系和分配关系却没有根本改变。 对于现阶段的 AI 发展，他给出几点建议： 减少长期消耗时间和精力的不平等关系，珍惜真实、平等的人际关系； 在留足储蓄的前提下，多为自己的快乐花钱； 不要把太多快乐留给未来，同时不要透支身体健康。 IT之家附上相关微博截图如下： 柯洁是中国围棋职业九段棋手，1997 年 8 月 2 日出生于浙江丽水，是中国围棋史上最年轻的八冠王。他于 2015 年 1 月夺得首个世界冠军，当时 17 岁。此后他拿下三星杯、梦百合杯、新奥杯等顶级赛事。</p></li><li><a href="https://www.ithome.com/1/047/391.htm" target="_blank" rel="noopener">苹果 Apple Watch 圣诞宣传视频：放弃是安逸的，但别向它低头</a><div class="meta">IT之家·出行 · 12-25 12:04</div><p class="sum">IT之家 12 月 25 日消息，苹果公司昨日（12 月 24 日）发布圣诞 Apple Watch 宣传视频， 核心文案为“放弃是安逸的，但别向它低头”。 IT之家附上相关视频如下： 该宣传视频用轻松幽默的方式表现“坚持”的意义。画面中出现枕头从空中掉落的场景，这些柔软舒适的枕头象征着让人想要停下、躺平的诱惑。即便如此，主角依然没有被打断，继续奔跑。 这条广告延续了苹果近年来 Apple Watch 营销思路，不强调参数与功能，主要围绕健康生活方式讲故事，把“合上圆环”与日常自律联系起来。 活动圆环是 Apple Watch 最具辨识度的功能之一，通过运动、站立和活动三个维度，激励用户每天完成目标。</p></li><li><a href="https://www.ithome.com/1/047/327.htm" target="_blank" rel="noopener">荣耀手表 Fit 6 开售：5ATM 级防水、22 天续航，549 元（国补后 466 元）</a><div class="meta">IT之家·出行 · 12-25 10:59</div><p class="sum">IT之家 12 月 25 日消息，荣耀手表 Fit 6 现已在京东发售，这款手表主打“知冷知热、风雪无阻、夯级耐造、放肆玩乐”，号称军规品质， 定价为 549 元 ，部分地区国补后低至 466 元。京东 荣耀手表 Fit6 549 元起 直达链接 据介绍，荣耀手表 Fit 6 提供苔原绿、峡湾蓝、破晓橙、碳索黑、岩壁黑 5 种配色，尺寸为 47.39mm，适配 130-200mm 手腕尺寸；内置 620mAh 大容量电池，号称“告别电量焦虑”，提供最长 22 天续航。97 英寸 AMOLED 彩色全面屏，支持全屏触摸操作，拥有 1.82mm 超窄边框（屏占比 81.2%），分辨率为 410*502，拥有 332 PPI、60Hz 高刷。荣耀手表 Fit 6 重约 31.8g（不含表带的重量），中框和底壳采用增强型聚合纤维材质，配备 TPU 材质表带。</p></li></ul></section>
+    <section class="cat learning"><h2>📚 今日学习点</h2><p class="sum"><strong>T+1 是什么</strong>：A股当天买进，最早第二天才能卖。所以冲动追高的容错更低——买之前先问自己：逻辑还在吗，还是只是看着涨？</p></section>
+    <section class="cat humor"><h2>😄【郭式一乐】</h2><p class="sum">今儿聊【血压小计】。坐一天跟焊在椅子上似的，心血管在心里敲锣：该运动了！你说忙，它说行，那我先升高点；你说回头，它说回头是岸，岸上是跑步机。社会经验：指标不吓人的时候最该吓人——等它吓人，你就只剩吓自己了。</p></section>
+    <p class="disclaimer">⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。</p>
+    <section class='errors'><h2>抓取提醒</h2><ul><li>36氪: 解析失败 (&lt;unknown&gt;:11:168: not well-formed (invalid token))</li><li>InfoQ 中文: 解析失败 (&lt;unknown&gt;:2:0: syntax error)</li></ul></section>
+    <footer>按 Hunt / stock-learning 过滤 · news-bot 自动生成</footer>
+  </div>
+</body>
+</html>
