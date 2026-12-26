@@ -1,15 +1,15 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2026-12-25T13:27:37.632299+08:00",
+  "generated_at": "2026-12-26T13:23:57.538456+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 18,
+  "count": 14,
   "items": [
     {
       "title": "Anthropic / Claude：Anthropic 和 OpenAI 关于最近加密技术进展的联合声明",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-25T05:27:54+00:00",
+      "published": "2026-12-26T05:24:21+00:00",
       "summary": "在过去几个月里，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术存在弱点。这些弱点存在于基础数学中，并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
       "score": 70,
       "original_title": "Anthropic / Claude：Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -44,12 +44,25 @@
       "uid": "0d16cffa92a9"
     },
     {
+      "title": "工信部：将积极推进 6G 创新发展，开展电信资费方案清理规范专项，深化骚扰电话整治",
+      "link": "https://www.ithome.com/1/047/818.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-26T03:15:03+00:00",
+      "summary": "IT之家 12 月 26 日消息，据工信微报，12 月 25 日至 26 日，全国工业和信息化工作会议在京召开。会议强调，2027 年，要持续推进信息通信业高质量发展。 加快建设新一代通信网，积极推进 6G 创新发展 ，建设超大规模智算集群。制定“人工智能 + 平台经济健康发展”政策措施。办好“信息通信暖心服务十件实事”， 开展电信资费方案清理规范专项，深化骚扰电话整治 。加大电信网络诈骗防范治理力度。强化网络和数据安全保障，筑牢电磁空间安全屏障。 IT之家从会议内容获悉，工信部还提出，全力保持工业经济平稳增长。发挥重点地区重点行业带动作用。实施“人工智能 + 三品”专项行动，推动人工智能终端消费应用，培育 银发产品、超高清、虚拟现实等消费增长点 。建立保持制造业合理比重投入机制，推动工业领域大规模设备更新。发挥国家产融合作平台作用。保持烟草行业平稳发展。增强新型工业化吸纳就业能力。",
+      "score": 90,
+      "original_title": "",
+      "translated": false,
+      "priority": 65,
+      "uid": "83ebfa46ff56"
+    },
+    {
       "title": "Anthropic / Claude：公告",
       "link": "https://www.anthropic.com/news/announcements",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-25T05:27:54+00:00",
-      "summary": "公告 - 2026年12月21日 介绍 Claude Opus 5.6 和 Claude Sonnet 5.6 更智能的编码、分析和视觉工作模型。Claude Opus 5.6 为复杂编码、知识工作和交互式作品带来新的深度，而 Claude Sonnet 5.6 则为日常报告、评审和错误修复提供更高质量。 - 2026年12月17日 介绍 Claude Conjectures 我们的科学家一直在与 C...",
+      "published": "2026-12-26T05:24:21+00:00",
+      "summary": "公告 - 2026年12月21日 介绍 Claude Opus 5.6 和 Claude Sonnet 5.6 更智能的编码、分析和视觉工作模型。Claude Opus 5.6 为复杂编码、知识工作和交互式作品带来新的深度，而 Claude Sonnet 5.6 则为日常报告、评审和漏洞修复提供更高质量。 - 2026年12月17日 介绍 Claude Conjectures 我们的科学家一直在与 C...",
       "score": 60,
       "original_title": "Anthropic / Claude：Announcements",
       "translated": true,
@@ -62,7 +75,7 @@
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
       "published": "2026-12-22T12:00:00+00:00",
-      "summary": "自从 Hugging Face 事件以来，我们已经开始要求对新的研究工作负载提供安全案例。安全案例帮助我们建立信心，相信我们的对齐、监控和安全防护措施能够管理在训练和部署新能力时引入的风险。今天，OpenAI 的每一个涉及推理的研究任务在运行之前都必须有经批准的安全案例。",
+      "summary": "自从 Hugging Face 事件以来，我们已经开始要求对新的研究工作负载提供安全案例。安全案例帮助我们建立信心，相信我们的对齐、监控和安全防护措施能够管理在训练和部署过程中引入新能力的风险。今天，OpenAI 的每一个涉及推理的研究任务在运行之前都必须有经批准的安全案例。",
       "score": 60,
       "original_title": "An update on OpenAI’s approach to safety cases",
       "translated": true,
@@ -70,82 +83,30 @@
       "uid": "542ff4acf720"
     },
     {
-      "title": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令",
-      "link": "https://www.ithome.com/1/047/332.htm",
+      "title": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 首销：12000mAh 大电池，国补价 2379.15 元起",
+      "link": "https://www.ithome.com/1/047/807.htm",
       "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-12-25T03:09:36+00:00",
-      "summary": "IT之家 12 月 25 日消息，据路透社报道，当地时间 24 日，荷兰法院下令 Meta 立即停止在当地销售智能眼镜，成为全球迄今对摄像头智能眼镜采取的影响范围最广的限制措施之一。随着 Meta 旗下 Ray-Ban 智能眼镜走向普及，各国政府、法院和监管机构开始审视其隐私风险。监管机构担心，佩戴者可能利用智能眼镜 在他人毫不知情的情况下拍照、录像或录音 。Meta 则为产品辩护，称智能眼镜能够 为社会带来益处 ，并强调拍摄内容由用户自行决定，滥用产品的责任也应由用户承担。路透社列出了各国及地区围绕智能眼镜隐私与安全问题采取的主要行动，IT之家汇总如下。澳大利亚 澳大利亚联邦政府 9 月表示，考虑 禁止在政府办公场所使用 带摄像头的智能眼镜，主要出于隐私和安全方面的担忧。英国 英国政府 11 月宣布，考虑 限制智能眼镜在部分场所的使用 ，以及向特定人群销售这类产品，以防止设备遭到滥用，并被用于针对妇女和女孩的暴力行为。",
-      "score": 55,
-      "original_title": "",
-      "translated": false,
-      "priority": 35,
-      "uid": "859ffb5d0af2"
-    },
-    {
-      "title": "铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存",
-      "link": "https://www.ithome.com/1/047/337.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-12-25T03:21:22+00:00",
-      "summary": "IT之家 12 月 25 日消息，MINISFORUM（铭凡）在其 CES 2027 预热中展示了一款 PCIe AIC 形态的算力卡。 该产品型号为 \"AI 6000\"，采用半高 (HH) 单槽设计， 具备 240 TOPS 整数 AI 算力 ，配备 96GB 内存，采用单涡轮风扇散热。铭凡并未透露其芯片方案和功耗信息。 铭凡还将在 CES 2027 上展示 一系列基于 GX4 算力平台的本地 AI 解决方案 。其中 GX4 单机搭载 PCIe Gen5 交换芯片，配备 4 卡；另有 2 机 10\" 迷你机架、8 机 19\" 标准机架的系统方案。",
-      "score": 50,
+      "published": "2026-12-26T02:19:04+00:00",
+      "summary": "IT之家 12 月 26 日消息，OPPO A7 Ultra 手机于今天开启首销，该机主打耐用，宣称是“OPPO 史上最抗摔的 A”，定价 3099 元起，首销回馈叠加国补到手价 2379.6GB + 256GB 官方零售价 3099 元，首销回馈叠加国补到手价 2379.15 元 8GB + 256GB 官方零售价 3299 元，首销回馈叠加国补到手价 2549.15 元 12GB + 256GB 官方零售价 3599 元，首销回馈叠加国补到手价 2804.15 元 8GB + 512GB 官方零售价 3799 元，首销回馈叠加国补到手价 2999 元 12GB + 512GB 官方零售价 3999 元，首销回馈叠加国补到手价 3199 元 京东 OPPO A7 Ultra 手机 3099 元起 直达链接 该机支持 IP68 + IP69 + IP69K 防尘防水，可选瑞雪白、凝光红、沙月灰三款配色，机身采用 3D 浮光工艺，搭载微光金属镜组、流晶微弧中框。",
+      "score": 45,
       "original_title": "",
       "translated": false,
       "priority": 25,
-      "uid": "61f0a4273368"
+      "uid": "808604b60e6f"
     },
     {
-      "title": "循环神经网络又要回来了",
-      "link": "https://www.solidot.org/story?sid=86241",
+      "title": "招商银行否认客户信息泄漏",
+      "link": "https://www.solidot.org/story?sid=86256",
       "source": "Solidot·通信",
       "category": "通信与安防",
-      "published": "2026-12-23T15:16:11+00:00",
-      "summary": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身内部状态，利用该状态指导后续响应；在生成答案的过程中，它会持续更新这一状态。这种循序渐进的处理方式，实际上是在不断修正其记忆。Transformer 的工作方式则截然不同：它能并行处理问题中的每一个词，从而大幅提升计算速度。它采用了被称为注意力的机制，在生成输出时，更侧重于特定词。这正是 Transformer 论文起名为《Attention Is All You Need》的原因。",
-      "score": 40,
+      "published": "2026-12-25T10:20:51+00:00",
+      "summary": "财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。卖家还附上一份样本，列出两笔据称属于同一名客户、发生于今年 9月 的交易。招商银行随后回应说“正在核查中”。当天中午，招商银行首席科技官周天虹告诉财新，“已核实，全部是假数据”，“否则也不可能只卖 780 美元”。招商银行同日公开发布声明称，个别账号近期在境外网络平台发布有人贩卖所谓招行客户信息的情况；经核查，网传信息与招商银行真实客户信息不符，不存在客户信息泄露的情况。",
+      "score": 45,
       "original_title": "",
       "translated": false,
-      "priority": 0,
-      "uid": "59e09fd26d48"
-    },
-    {
-      "title": "围棋世界冠军柯洁谈 AI 焦虑：技术能一日千里，生活还得一天天过",
-      "link": "https://www.ithome.com/1/047/336.htm",
-      "source": "IT之家·出行",
-      "category": "健康生活",
-      "published": "2026-12-25T03:13:40+00:00",
-      "summary": "IT之家 12 月 25 日消息，@棋士柯洁 昨日（12 月 24 日）发布微博， 分享了 AI 时代的一些思考，并称“时代可以一日千里，生活还得一天天过”。 在长微博中，柯洁表示，近期不少人因 AI 发展速度而焦虑，自己作为较早经历 AI 冲击的人，对此十分理解。 柯洁回顾称，AlphaGo 出现后，职业棋手十几年甚至几十年积累的理论和经验，大部分在短时间内价值趋近于零，此后更重要的是学习和运用 AI 的能力。 但多年过去，围棋比赛并未因 AI 而更加精彩，技术天翻地覆，生产关系和分配关系却没有根本改变。 对于现阶段的 AI 发展，他给出几点建议： 减少长期消耗时间和精力的不平等关系，珍惜真实、平等的人际关系； 在留足储蓄的前提下，多为自己的快乐花钱； 不要把太多快乐留给未来，同时不要透支身体健康。 IT之家附上相关微博截图如下： 柯洁是中国围棋职业九段棋手，1997 年 8 月 2 日出生于浙江丽水，是中国围棋史上最年轻的八冠王。他于 2015 年 1 月夺得首个世界冠军，当时 17 岁。此后他拿下三星杯、梦百合杯、新奥杯等顶级赛事。",
-      "score": 20,
-      "original_title": "",
-      "translated": false,
-      "priority": 0,
-      "uid": "ecc1d00a5ba2"
-    },
-    {
-      "title": "苹果 Apple Watch 圣诞宣传视频：放弃是安逸的，但别向它低头",
-      "link": "https://www.ithome.com/1/047/391.htm",
-      "source": "IT之家·出行",
-      "category": "健康生活",
-      "published": "2026-12-25T04:04:09+00:00",
-      "summary": "IT之家 12 月 25 日消息，苹果公司昨日（12 月 24 日）发布圣诞 Apple Watch 宣传视频， 核心文案为“放弃是安逸的，但别向它低头”。 IT之家附上相关视频如下： 该宣传视频用轻松幽默的方式表现“坚持”的意义。画面中出现枕头从空中掉落的场景，这些柔软舒适的枕头象征着让人想要停下、躺平的诱惑。即便如此，主角依然没有被打断，继续奔跑。 这条广告延续了苹果近年来 Apple Watch 营销思路，不强调参数与功能，主要围绕健康生活方式讲故事，把“合上圆环”与日常自律联系起来。 活动圆环是 Apple Watch 最具辨识度的功能之一，通过运动、站立和活动三个维度，激励用户每天完成目标。",
-      "score": 15,
-      "original_title": "",
-      "translated": false,
-      "priority": 0,
-      "uid": "08642e5f1cc9"
-    },
-    {
-      "title": "荣耀手表 Fit 6 开售：5ATM 级防水、22 天续航，549 元（国补后 466 元）",
-      "link": "https://www.ithome.com/1/047/327.htm",
-      "source": "IT之家·出行",
-      "category": "健康生活",
-      "published": "2026-12-25T02:59:39+00:00",
-      "summary": "IT之家 12 月 25 日消息，荣耀手表 Fit 6 现已在京东发售，这款手表主打“知冷知热、风雪无阻、夯级耐造、放肆玩乐”，号称军规品质， 定价为 549 元 ，部分地区国补后低至 466 元。京东 荣耀手表 Fit6 549 元起 直达链接 据介绍，荣耀手表 Fit 6 提供苔原绿、峡湾蓝、破晓橙、碳索黑、岩壁黑 5 种配色，尺寸为 47.39mm，适配 130-200mm 手腕尺寸；内置 620mAh 大容量电池，号称“告别电量焦虑”，提供最长 22 天续航。97 英寸 AMOLED 彩色全面屏，支持全屏触摸操作，拥有 1.82mm 超窄边框（屏占比 81.2%），分辨率为 410*502，拥有 332 PPI、60Hz 高刷。荣耀手表 Fit 6 重约 31.8g（不含表带的重量），中框和底壳采用增强型聚合纤维材质，配备 TPU 材质表带。",
-      "score": 15,
-      "original_title": "",
-      "translated": false,
-      "priority": 0,
-      "uid": "d0b691f56a7e"
+      "priority": 25,
+      "uid": "7bb4be7fb4a8"
     },
     {
       "title": "油价在油轮遭袭引发反弹后回吐战争溢价",
@@ -153,7 +114,7 @@
       "source": "OilPrice",
       "category": "能源与电力",
       "published": "2026-12-24T15:08:00+00:00",
-      "summary": "由于对油轮的袭击以及关于沙特能源设施罢工的报道提高了中东供应的风险，本周油商将战争溢价重新计入原油价格。到了周三，在唐纳德·特朗普总统表示美国没有针对伊朗的立即新军事行动计划后，卖方开始回吐部分涨幅。这一回落抹去了周二WTI和布伦特原油的涨幅，但二月WTI仍略高于...",
+      "summary": "由于对油轮的袭击和据报对沙特能源设施的罢工提高了中东供应的风险，本周油商将战争溢价重新计入原油价格。到周三，在唐纳德·特朗普总统表示美国暂时没有针对伊朗的新军事行动计划后，卖方开始回吐部分涨幅。这一回调抹去了周二WTI和布伦特的涨幅，但二月交割的WTI仍略高于前一交易日的收盘价...",
       "score": 15,
       "original_title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
       "translated": true,
@@ -161,33 +122,7 @@
       "uid": "af97aecd8417"
     },
     {
-      "title": "2027年之后的天然气需求取决于人工智能是否能自我偿付",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-24T01:00:00+00:00",
-      "summary": "华尔街对于人工智能收入是否足够快增长以支付数据中心建设成本存在分歧，而这是未来天然气需求的万亿级问题。Morningstar 认为包括 SpaceX 在内的超级大企业今年将在资本支出上花费约 9000 亿美元，Janus Henderson 的 Jonathan Cofsky 告诉 Morningstar，2026 年将是“首次总体运营现金流不足以覆盖所有资本支出的一年”。",
-      "score": 15,
-      "original_title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
-      "translated": true,
-      "priority": 0,
-      "uid": "da5a88aba101"
-    },
-    {
-      "title": "康卡斯特联合首席执行官布莱恩·罗伯茨将把Versant的股份出售给投资者伦·布拉瓦特尼克",
-      "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-      "source": "CNBC",
-      "category": "A股与宏观",
-      "published": "2026-12-22T21:19:22+00:00",
-      "summary": "根据周二的一份新闻稿，康卡斯特联合首席执行官布莱恩·罗伯茨正在将其在Versant的股份出售给亿万富翁列昂·布拉瓦特尼克。新闻稿称，由罗伯茨控制的投资实体BRCC有限责任公司将把其在这家媒体公司的所有B类普通股出售给布拉瓦特尼克的AI Media Investments，该公司是Access Industries的附属公司。出售完成后，AI Media Investments将持有33%的股份。",
-      "score": 15,
-      "original_title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-      "translated": true,
-      "priority": 0,
-      "uid": "d9e30d989a9b"
-    },
-    {
-      "title": "谷歌2026年度回顾：面向自主时代的研究突破",
+      "title": "谷歌2026年度回顾：代理时代的研究突破",
       "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "source": "Google AI Blog",
       "category": "AI与科技",
@@ -200,17 +135,30 @@
       "uid": "a50dd0b117d5"
     },
     {
-      "title": "日本的核能复兴正面临时间紧迫",
-      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+      "title": "世界上最大的风电场在北海开始运营",
+      "link": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-24T20:00:00+00:00",
-      "summary": "日本在经历了十多年逐渐减少核能使用之后，对核能扩张有雄心勃勃的计划。其核能目标支持政府更广泛的脱碳计划。然而，除非日本加倍努力加快这一转型，否则若干挑战可能会阻碍其实现绿色转型目标。",
+      "published": "2026-12-25T22:00:00+00:00",
+      "summary": "位于英格兰诺福克海岸约74英里处的世界上最大的风电场的风机已经开始运转。霍恩西3号海上风电场项目首次发电，该项目由丹麦的Ørsted公司和阿波罗管理的基金共同拥有。该场地覆盖约269平方英里或696平方公里。根据新闻稿，当完全投运时，霍恩西3号将能够产生2。",
       "score": 10,
-      "original_title": "Japan’s Nuclear Comeback Is Running Out of Time",
+      "original_title": "World’s Largest Wind Farm Begins Operations in North Sea",
       "translated": true,
       "priority": 0,
-      "uid": "0e9a44a42b8a"
+      "uid": "2673730ecbfb"
+    },
+    {
+      "title": "尼日利亚能成为石油强国和清洁能源领导者吗？",
+      "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-25T20:00:00+00:00",
+      "summary": "尼日利亚正在稳步扩大其石油和天然气产量，同时也在追求长期发展可再生能源能力以支持绿色转型的目标。政府希望通过发展国家的炼油能力为钻探作业增值。同时，更多风能和太阳能项目的发展预计将帮助尼日利亚实现其长期能源安全目标。",
+      "score": 10,
+      "original_title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+      "translated": true,
+      "priority": 0,
+      "uid": "9584c4769217"
     },
     {
       "title": "2026 年我们最有用的 70 个提示和提示语",
@@ -218,7 +166,7 @@
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-21T16:00:00+00:00",
-      "summary": "2026 年我们最有用的 70 个提示和提示语 将这一年的所有技巧汇聚到一个地方。我们在 2026 年分享了许多方法，帮助大家更好地利用我们最新的 Gemini 模型、搜索中的 AI 模式、Ask Maps、Chrome 中的 Gemini 等，这里整理出了 70 个最有用的提示。继续阅读，可获得与任何工作相关的帮助，例如原型制作可用的网络应用程序、预算旅行规划、整理大量研究资料等……",
+      "summary": "2026 年我们最有用的 70 个提示和提示语 将这一年的所有技巧汇聚到一个地方。我们在 2026 年分享了许多方法，帮助大家更好地利用我们最新的 Gemini 模型、搜索中的 AI 模式、Ask Maps、Chrome 中的 Gemini 等功能，这里整理出了 70 个最有用的提示。阅读下去，你可以获得各种帮助，比如原型制作一个可运行的网络应用程序、预算计划旅行、整理密集的研究资料，以及更多……",
       "score": 10,
       "original_title": "70 of our most helpful tips and prompts of 2026",
       "translated": true,
@@ -243,31 +191,31 @@
     "indices": [
       {
         "name": "上证指数",
-        "price": 3568.9451,
-        "change": -14.779,
-        "pct": -0.41,
-        "amount_yi": 3897.98
+        "price": 3557.7365,
+        "change": -25.9876,
+        "pct": -0.73,
+        "amount_yi": 5563.86
       },
       {
         "name": "深证成指",
-        "price": 10379.97,
-        "change": -98.087,
-        "pct": -0.94,
-        "amount_yi": 4874.21
+        "price": 10310.05,
+        "change": -168.004,
+        "pct": -1.6,
+        "amount_yi": 6701.11
       },
       {
         "name": "创业板指",
-        "price": 2211.08,
-        "change": -26.968,
-        "pct": -1.2,
-        "amount_yi": 832.47
+        "price": 2189.33,
+        "change": -48.709,
+        "pct": -2.18,
+        "amount_yi": 1168.01
       },
       {
         "name": "沪深300",
-        "price": 3915.7073,
-        "change": -13.79,
-        "pct": -0.35,
-        "amount_yi": 2047.05
+        "price": 3902.8422,
+        "change": -26.6551,
+        "pct": -0.68,
+        "amount_yi": 3054.81
       }
     ],
     "holdings": [
@@ -276,10 +224,10 @@
         "symbol": "601088",
         "shares": 100,
         "cost": 31.7264,
-        "price": 51.8,
-        "market_value": 5180.0,
-        "pnl": 2007.36,
-        "pnl_pct": 63.27,
+        "price": 51.63,
+        "market_value": 5163.0,
+        "pnl": 1990.36,
+        "pnl_pct": 62.74,
         "weight_hint": "44.9%",
         "note": "",
         "available": true
@@ -289,10 +237,10 @@
         "symbol": "600900",
         "shares": 100,
         "cost": 26.9641,
-        "price": 30.95,
-        "market_value": 3095.0,
-        "pnl": 398.59,
-        "pnl_pct": 14.78,
+        "price": 30.91,
+        "market_value": 3091.0,
+        "pnl": 394.59,
+        "pnl_pct": 14.63,
         "weight_hint": "26.9%",
         "note": "",
         "available": true
@@ -302,10 +250,10 @@
         "symbol": "601398",
         "shares": 300,
         "cost": 6.2584,
-        "price": 8.98,
-        "market_value": 2694.0,
-        "pnl": 816.48,
-        "pnl_pct": 43.49,
+        "price": 8.96,
+        "market_value": 2688.0,
+        "pnl": 810.48,
+        "pnl_pct": 43.17,
         "weight_hint": "23.4%",
         "note": "",
         "available": true
@@ -315,10 +263,10 @@
         "symbol": "159995",
         "shares": 200,
         "cost": 1.59,
-        "price": 0.791,
-        "market_value": 158.2,
-        "pnl": -159.8,
-        "pnl_pct": -50.25,
+        "price": 0.789,
+        "market_value": 157.8,
+        "pnl": -160.2,
+        "pnl_pct": -50.38,
         "weight_hint": "1.4%",
         "note": "代码按芯片ETF近似跟踪，可按实际持仓代码修改",
         "available": true
@@ -328,10 +276,10 @@
         "symbol": "510300",
         "shares": 100,
         "cost": 4.97,
-        "price": 3.995,
-        "market_value": 399.5,
-        "pnl": -97.5,
-        "pnl_pct": -19.62,
+        "price": 3.978,
+        "market_value": 397.8,
+        "pnl": -99.2,
+        "pnl_pct": -19.96,
         "weight_hint": "3.5%",
         "note": "",
         "available": true
@@ -352,71 +300,71 @@
     ],
     "sectors": [
       {
-        "name": "新能源/光伏 · 电池化学品",
-        "pct": 2.18,
-        "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": 6.56,
+        "name": "金融/银行 · 国有大型银行Ⅲ",
+        "pct": 1.39,
+        "why": "对应工商银行，关注净息差与分红",
+        "main_flow_yi": -1.37,
         "source": "东财行业"
       },
       {
         "name": "金融/银行 · 金融控股",
-        "pct": 1.74,
+        "pct": 1.26,
         "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": 2.94,
-        "source": "东财行业"
-      },
-      {
-        "name": "金融/银行 · 国有大型银行Ⅲ",
-        "pct": 1.49,
-        "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": 1.15,
-        "source": "东财行业"
-      },
-      {
-        "name": "新能源/光伏 · 电池",
-        "pct": 1.25,
-        "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": 7.83,
+        "main_flow_yi": 3.09,
         "source": "东财行业"
       },
       {
         "name": "煤炭 · 煤炭行业",
-        "pct": -0.57670126874279,
+        "pct": -0.58980811575967,
         "why": "对应中国神华，关注煤价与高股息逻辑",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
         "name": "煤炭 · 煤炭开采",
-        "pct": -0.92,
+        "pct": -1.23,
         "why": "对应中国神华，关注煤价与高股息逻辑",
-        "main_flow_yi": -3.95,
+        "main_flow_yi": -5.21,
         "source": "东财行业"
       },
       {
-        "name": "电力/公用 · 综合电力设备商",
-        "pct": -0.93,
-        "why": "对应长江电力，关注来水与股息稳定性",
-        "main_flow_yi": -0.12,
+        "name": "新能源/光伏 · 锂电池",
+        "pct": -1.41,
+        "why": "对应新能源ETF，波动大，只作卫星仓观察",
+        "main_flow_yi": -3.09,
         "source": "东财行业"
       },
       {
         "name": "电力/公用 · 电力行业",
-        "pct": -0.98288960526612,
+        "pct": -1.4472824004148,
         "why": "对应长江电力，关注来水与股息稳定性",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
+        "name": "电力/公用 · 综合电力设备商",
+        "pct": -1.48,
+        "why": "对应长江电力，关注来水与股息稳定性",
+        "main_flow_yi": -0.32,
+        "source": "东财行业"
+      },
+      {
+        "name": "新能源/光伏 · 综合电力设备商",
+        "pct": -1.48,
+        "why": "对应新能源ETF，波动大，只作卫星仓观察",
+        "main_flow_yi": -0.32,
+        "source": "东财行业"
+      },
+      {
         "name": "石油 · 石油行业",
-        "pct": -1.9647909462433,
+        "pct": -2.3734674630619,
         "why": "能源价格联动，影响通胀与高股息板块风险偏好",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
         "name": "半导体/电子 · 电子器件",
-        "pct": -2.3137406777072,
+        "pct": -3.1941843815398,
         "why": "对应半导体ETF，关注景气与政策",
         "main_flow_yi": null,
         "source": "新浪行业"
@@ -425,68 +373,56 @@
     "policy_news": [],
     "industry_news": [
       {
-        "title": "日本数字厅：Mynaportal遭非法访问 恐致约30万人个人信息及1.1万个银行账号泄露",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikuw0968258.shtml",
+        "title": "明年美国电力行业会如何？盯着SpaceX就行了",
+        "link": "https://finance.sina.com.cn/stock/t/2026-12-26/doc-inkfmpum6051921.shtml",
         "level": "中",
         "tag": "行业"
       },
       {
-        "title": "央企资产总额首次突破百万亿！央企红利ETF华泰柏瑞（561580）助力捕捉央企改革机遇",
-        "link": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfikve7146780.shtml",
+        "title": "日本邮政银行称国际汇款系统遭入侵 客户数据泄露",
+        "link": "https://finance.sina.com.cn/world/2026-12-26/doc-inkfminr6665493.shtml",
         "level": "中",
         "tag": "行业"
       },
       {
-        "title": "布局大盘核心资产追求更高胜率 富国沪深300量化增强今日发行",
-        "link": "https://finance.sina.com.cn/money/fund/jjh/2026-12-25/doc-inkfikve7141421.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "印度银行疑遭数据泄露暂停资金转账",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikve7082724.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "三井住友银行据悉寻求将印度Yes Bank持股比例提升至51%以上",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikuw0901613.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "印度银行暂停资金转账功能 此前检测到未遂网络攻击事件",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikuw0869323.shtml",
+        "title": "意大利支付巨头Nexi遭黑客入侵：银行卡详情等交易数据外泄，事态已获控制",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfksqx6833436.shtml",
         "level": "中",
         "tag": "行业"
       }
     ],
     "market_news": [
       {
-        "title": "专家：A股调整已近尾声，有望走出独立行情，前提是美股得先跌一把",
-        "link": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfikve7141083.shtml",
+        "title": "2.2亿元资金落空且重组协议解除，*ST康乐扣留3000万元保证金并面临退市重压",
+        "link": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfminr6614548.shtml",
+        "level": "中",
+        "tag": "股市"
+      },
+      {
+        "title": "Coinbase确认企业资金遭黑客攻击",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwv6773332.shtml",
         "level": "中",
         "tag": "股市"
       }
     ],
-    "total_market_value": 11526.7,
-    "total_pnl": 2965.13,
-    "total_amount_yi": 8772.19,
+    "total_market_value": 11497.6,
+    "total_pnl": 2936.03,
+    "total_amount_yi": 12264.97,
     "bias": "偏空",
-    "volume_note": "量能：两市合计约 8772 亿元（接口口径），成交中等",
-    "sector_note": "行业分化：偏强 电池化学品、金融控股、国有大型银行Ⅲ；偏弱 煤炭行业、煤炭开采、综合电力设备商",
-    "tip": "今天涨不代表明天涨，A股短期走势受情绪影响很大",
+    "volume_note": "量能：两市合计约 12265 亿元（接口口径），成交偏活跃",
+    "sector_note": "行业分化：偏强 国有大型银行Ⅲ、金融控股；偏弱 煤炭行业、煤炭开采、锂电池",
+    "tip": "板块轮动是常态，不要追高换仓",
     "errors": []
   },
   "learning": {
-    "title": "T+1 是什么",
-    "body": "A股当天买进，最早第二天才能卖。所以冲动追高的容错更低——买之前先问自己：逻辑还在吗，还是只是看着涨？",
+    "title": "满仓的代价",
+    "body": "现金几乎为0时，回调里没有子弹加仓。新手版仓位：核心防御60–70%，成长卫星20–30%，现金尽量留10–20%。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "血压小计",
-    "text": "今儿聊【血压小计】。坐一天跟焊在椅子上似的，心血管在心里敲锣：该运动了！你说忙，它说行，那我先升高点；你说回头，它说回头是岸，岸上是跑步机。社会经验：指标不吓人的时候最该吓人——等它吓人，你就只剩吓自己了。"
+    "topic": "机油保养",
+    "text": "今儿聊【机油保养】。NWG150说明书写六千公里一换，你心里写“再挺挺”。车不说话，缸里知道；等它说话，说话的方式通常是异响。社会经验：省下的机油钱，最后都会变成修理厂的茶位费。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [

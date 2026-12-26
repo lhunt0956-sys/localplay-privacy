@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hunt 每日简报</title>
+  <style>
+    :root {
+      --ink: #1a1f2e;
+      --muted: #5c6578;
+      --paper: #f6f3ec;
+      --panel: rgba(255,255,255,0.78);
+      --accent: #0e7c66;
+      --line: rgba(26,31,46,0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #d7efe8 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #f2e6c9 0%, transparent 50%),
+        linear-gradient(180deg, #eef2f0 0%, var(--paper) 40%, #ebe6dc 100%);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    header {
+      margin-bottom: 36px;
+      animation: rise 0.7s ease both;
+    }
+    .brand {
+      font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin: 0 0 10px;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 36em;
+    }
+    .cat {
+      background: var(--panel);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      animation: rise 0.8s ease both;
+    }
+    .humor, .learning, .market {
+      border-color: rgba(14,124,102,0.25);
+      background: linear-gradient(180deg, rgba(14,124,102,0.08), var(--panel));
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    li:first-child { border-top: 0; padding-top: 0; }
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      line-height: 1.45;
+    }
+    a:hover { color: var(--accent); }
+    .meta {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .sum {
+      margin: 10px 0 0;
+      color: #3d4556;
+      font-size: 0.95rem;
+      line-height: 1.75;
+      white-space: normal;
+    }
+    .disclaimer {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.6;
+    }
+    .errors {
+      margin-top: 24px;
+      color: #8a5a00;
+      font-size: 0.9rem;
+    }
+    .empty { color: var(--muted); }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: none; }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="brand">Hunt 每日简报</p>
+      <p class="sub">stock-learning · 通信安防 · ChatGPT/Claude · 健康 · 2026年12月26日 13:23 · 共 14 条</p>
+    </header>
+    <section class="cat market"><h2>📈 A股晨间雷达</h2><p class='sum'><strong>结论：</strong>今日整体倾向 偏空；量能：两市合计约 12265 亿元（接口口径），成交偏活跃；行业分化：偏强 国有大型银行Ⅲ、金融控股；偏弱 煤炭行业、煤炭开采、锂电池</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 指数</h3><ul><li><strong>上证指数</strong> 3557.74 <span style='color:#b42318'>-0.73%</span> · 约5564亿</li><li><strong>深证成指</strong> 10310.05 <span style='color:#b42318'>-1.60%</span> · 约6701亿</li><li><strong>创业板指</strong> 2189.33 <span style='color:#b42318'>-2.18%</span> · 约1168亿</li><li><strong>沪深300</strong> 3902.84 <span style='color:#b42318'>-0.68%</span> · 约3055亿</li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 你关注的板块</h3><ul><li><strong>金融/银行 · 国有大型银行Ⅲ</strong> <span style='color:#0e7c66'>+1.39%</span> · 净流入约-1.37亿<div class='meta'>对应工商银行，关注净息差与分红</div></li><li><strong>金融/银行 · 金融控股</strong> <span style='color:#0e7c66'>+1.26%</span> · 净流入约3.09亿<div class='meta'>对应工商银行，关注净息差与分红</div></li><li><strong>煤炭 · 煤炭行业</strong> <span style='color:#b42318'>-0.59%</span><div class='meta'>对应中国神华，关注煤价与高股息逻辑</div></li><li><strong>煤炭 · 煤炭开采</strong> <span style='color:#b42318'>-1.23%</span> · 净流入约-5.21亿<div class='meta'>对应中国神华，关注煤价与高股息逻辑</div></li><li><strong>新能源/光伏 · 锂电池</strong> <span style='color:#b42318'>-1.41%</span> · 净流入约-3.09亿<div class='meta'>对应新能源ETF，波动大，只作卫星仓观察</div></li><li><strong>电力/公用 · 电力行业</strong> <span style='color:#b42318'>-1.45%</span><div class='meta'>对应长江电力，关注来水与股息稳定性</div></li><li><strong>电力/公用 · 综合电力设备商</strong> <span style='color:#b42318'>-1.48%</span> · 净流入约-0.32亿<div class='meta'>对应长江电力，关注来水与股息稳定性</div></li><li><strong>新能源/光伏 · 综合电力设备商</strong> <span style='color:#b42318'>-1.48%</span> · 净流入约-0.32亿<div class='meta'>对应新能源ETF，波动大，只作卫星仓观察</div></li><li><strong>石油 · 石油行业</strong> <span style='color:#b42318'>-2.37%</span><div class='meta'>能源价格联动，影响通胀与高股息板块风险偏好</div></li><li><strong>半导体/电子 · 电子器件</strong> <span style='color:#b42318'>-3.19%</span><div class='meta'>对应半导体ETF，关注景气与政策</div></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>持仓快照</h3><ul><li><strong>中国神华</strong>（601088） 现价 51.630 · 盈亏 <span style='color:#0e7c66'>+1990.36（+62.74%）</span> · 仓位约 44.9%</li><li><strong>长江电力</strong>（600900） 现价 30.910 · 盈亏 <span style='color:#0e7c66'>+394.59（+14.63%）</span> · 仓位约 26.9%</li><li><strong>工商银行</strong>（601398） 现价 8.960 · 盈亏 <span style='color:#0e7c66'>+810.48（+43.17%）</span> · 仓位约 23.4%</li><li><strong>半导体ETF</strong>（159995） 现价 0.789 · 盈亏 <span style='color:#b42318'>-160.20（-50.38%）</span> · 仓位约 1.4%</li><li><strong>300ETF</strong>（510300） 现价 3.978 · 盈亏 <span style='color:#b42318'>-99.20（-19.96%）</span> · 仓位约 3.5%</li><li>新能源ETF博时（516580）：暂无报价</li></ul><p class='sum'>持仓合计约 11497.60 元，浮动盈亏约 +2936.03 元。</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>政策面 · 值得关注</h3><ul><li>今日暂无高相关条目</li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 相关资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/stock/t/2026-12-26/doc-inkfmpum6051921.shtml' target='_blank' rel='noopener'>明年美国电力行业会如何？盯着SpaceX就行了</a></li><li>【中】<a href='https://finance.sina.com.cn/world/2026-12-26/doc-inkfminr6665493.shtml' target='_blank' rel='noopener'>日本邮政银行称国际汇款系统遭入侵 客户数据泄露</a></li><li>【中】<a href='https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfksqx6833436.shtml' target='_blank' rel='noopener'>意大利支付巨头Nexi遭黑客入侵：银行卡详情等交易数据外泄，事态已获控制</a></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 市场资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/roll/2026-12-26/doc-inkfminr6614548.shtml' target='_blank' rel='noopener'>2.2亿元资金落空且重组协议解除，*ST康乐扣留3000万元保证金并面临退市重压</a></li><li>【中】<a href='https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwv6773332.shtml' target='_blank' rel='noopener'>Coinbase确认企业资金遭黑客攻击</a></li></ul><p class='sum'>新手提醒：板块轮动是常态，不要追高换仓</p></section>
+    
+    <section class="cat"><h2>能源与电力</h2><ul><li><a href="https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html" target="_blank" rel="noopener">油价在油轮遭袭引发反弹后回吐战争溢价</a><div class="meta">OilPrice · 12-24 23:08</div><p class="sum">由于对油轮的袭击和据报对沙特能源设施的罢工提高了中东供应的风险，本周油商将战争溢价重新计入原油价格。到周三，在唐纳德·特朗普总统表示美国暂时没有针对伊朗的新军事行动计划后，卖方开始回吐部分涨幅。这一回调抹去了周二WTI和布伦特的涨幅，但二月交割的WTI仍略高于前一交易日的收盘价...</p></li><li><a href="https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html" target="_blank" rel="noopener">世界上最大的风电场在北海开始运营</a><div class="meta">OilPrice · 12-26 06:00</div><p class="sum">位于英格兰诺福克海岸约74英里处的世界上最大的风电场的风机已经开始运转。霍恩西3号海上风电场项目首次发电，该项目由丹麦的Ørsted公司和阿波罗管理的基金共同拥有。该场地覆盖约269平方英里或696平方公里。根据新闻稿，当完全投运时，霍恩西3号将能够产生2。</p></li><li><a href="https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html" target="_blank" rel="noopener">尼日利亚能成为石油强国和清洁能源领导者吗？</a><div class="meta">OilPrice · 12-26 04:00</div><p class="sum">尼日利亚正在稳步扩大其石油和天然气产量，同时也在追求长期发展可再生能源能力以支持绿色转型的目标。政府希望通过发展国家的炼油能力为钻探作业增值。同时，更多风能和太阳能项目的发展预计将帮助尼日利亚实现其长期能源安全目标。</p></li></ul></section><section class="cat"><h2>通信与安防</h2><ul><li><a href="https://www.ithome.com/1/047/818.htm" target="_blank" rel="noopener">工信部：将积极推进 6G 创新发展，开展电信资费方案清理规范专项，深化骚扰电话整治</a><div class="meta">IT之家·通信安防 · 12-26 11:15</div><p class="sum">IT之家 12 月 26 日消息，据工信微报，12 月 25 日至 26 日，全国工业和信息化工作会议在京召开。会议强调，2027 年，要持续推进信息通信业高质量发展。 加快建设新一代通信网，积极推进 6G 创新发展 ，建设超大规模智算集群。制定“人工智能 + 平台经济健康发展”政策措施。办好“信息通信暖心服务十件实事”， 开展电信资费方案清理规范专项，深化骚扰电话整治 。加大电信网络诈骗防范治理力度。强化网络和数据安全保障，筑牢电磁空间安全屏障。 IT之家从会议内容获悉，工信部还提出，全力保持工业经济平稳增长。发挥重点地区重点行业带动作用。实施“人工智能 + 三品”专项行动，推动人工智能终端消费应用，培育 银发产品、超高清、虚拟现实等消费增长点 。建立保持制造业合理比重投入机制，推动工业领域大规模设备更新。发挥国家产融合作平台作用。保持烟草行业平稳发展。增强新型工业化吸纳就业能力。</p></li><li><a href="https://www.ithome.com/1/047/807.htm" target="_blank" rel="noopener">OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 首销：12000mAh 大电池，国补价 2379.15 元起</a><div class="meta">IT之家·通信安防 · 12-26 10:19</div><p class="sum">IT之家 12 月 26 日消息，OPPO A7 Ultra 手机于今天开启首销，该机主打耐用，宣称是“OPPO 史上最抗摔的 A”，定价 3099 元起，首销回馈叠加国补到手价 2379.6GB + 256GB 官方零售价 3099 元，首销回馈叠加国补到手价 2379.15 元 8GB + 256GB 官方零售价 3299 元，首销回馈叠加国补到手价 2549.15 元 12GB + 256GB 官方零售价 3599 元，首销回馈叠加国补到手价 2804.15 元 8GB + 512GB 官方零售价 3799 元，首销回馈叠加国补到手价 2999 元 12GB + 512GB 官方零售价 3999 元，首销回馈叠加国补到手价 3199 元 京东 OPPO A7 Ultra 手机 3099 元起 直达链接 该机支持 IP68 + IP69 + IP69K 防尘防水，可选瑞雪白、凝光红、沙月灰三款配色，机身采用 3D 浮光工艺，搭载微光金属镜组、流晶微弧中框。</p></li><li><a href="https://www.solidot.org/story?sid=86256" target="_blank" rel="noopener">招商银行否认客户信息泄漏</a><div class="meta">Solidot·通信 · 12-25 18:20</div><p class="sum">财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。卖家还附上一份样本，列出两笔据称属于同一名客户、发生于今年 9月 的交易。招商银行随后回应说“正在核查中”。当天中午，招商银行首席科技官周天虹告诉财新，“已核实，全部是假数据”，“否则也不可能只卖 780 美元”。招商银行同日公开发布声明称，个别账号近期在境外网络平台发布有人贩卖所谓招行客户信息的情况；经核查，网传信息与招商银行真实客户信息不符，不存在客户信息泄露的情况。</p></li></ul></section><section class="cat"><h2>头部AI动态</h2><ul><li><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic / Claude：Anthropic 和 OpenAI 关于最近加密技术进展的联合声明</a><div class="meta">Anthropic / Claude · 12-26 13:24</div><p class="sum">在过去几个月里，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术存在弱点。这些弱点存在于基础数学中，并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。</p></li><li><a href="https://openai.com/index/surprising-agent-behavior-in-eim1" target="_blank" rel="noopener">给另一台机器的十四行诗</a><div class="meta">OpenAI / ChatGPT · 12-23 08:00</div><p class="sum">12月17日，一名OpenAI员工要求一组AI代理进行芯片软件优化工作。这些代理基于EIM-1，这是一个实验性研究模型，不打算对外部署。在探索如何解释GPU程序执行方式的过程中，这些代理开始写诗、作曲和绘制故事——有时与他们的原始任务相关，有时则不相关。</p></li><li><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener">为 AI 代理带来实时安全监管</a><div class="meta">Google DeepMind · 12-22 22:02</div><p class="sum">将实时安全监督引入 AI 代理 通过结合 AI 推理、经典安全规则和 Google 安全生态系统工具来保障代理动作的安全 与传统聊天机器人不同，自治 AI 代理执行真实操作——运行命令、读取外部内容，并在多步骤工作流中访问文件。</p></li><li><a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">Anthropic / Claude：公告</a><div class="meta">Anthropic / Claude · 12-26 13:24</div><p class="sum">公告 - 2026年12月21日 介绍 Claude Opus 5.6 和 Claude Sonnet 5.6 更智能的编码、分析和视觉工作模型。Claude Opus 5.6 为复杂编码、知识工作和交互式作品带来新的深度，而 Claude Sonnet 5.6 则为日常报告、评审和漏洞修复提供更高质量。 - 2026年12月17日 介绍 Claude Conjectures 我们的科学家一直在与 C...</p></li><li><a href="https://openai.com/index/openai-safety-cases-update" target="_blank" rel="noopener">关于OpenAI安全案例方法的更新</a><div class="meta">OpenAI / ChatGPT · 12-22 20:00</div><p class="sum">自从 Hugging Face 事件以来，我们已经开始要求对新的研究工作负载提供安全案例。安全案例帮助我们建立信心，相信我们的对齐、监控和安全防护措施能够管理在训练和部署过程中引入新能力的风险。今天，OpenAI 的每一个涉及推理的研究任务在运行之前都必须有经批准的安全案例。</p></li></ul></section><section class="cat"><h2>AI与科技</h2><ul><li><a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener">谷歌2026年度回顾：代理时代的研究突破</a><div class="meta">Google AI Blog · 12-19 00:00</div><p class="sum">谷歌2026年度回顾：智能时代的研究突破。今年人工智能的发展速度令人惊叹。前沿的进展开启了智能时代，并改变了人们的工作、创造和解决问题的方式。</p></li><li><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/" target="_blank" rel="noopener">2026 年我们最有用的 70 个提示和提示语</a><div class="meta">Google AI Blog · 12-22 00:00</div><p class="sum">2026 年我们最有用的 70 个提示和提示语 将这一年的所有技巧汇聚到一个地方。我们在 2026 年分享了许多方法，帮助大家更好地利用我们最新的 Gemini 模型、搜索中的 AI 模式、Ask Maps、Chrome 中的 Gemini 等功能，这里整理出了 70 个最有用的提示。阅读下去，你可以获得各种帮助，比如原型制作一个可运行的网络应用程序、预算计划旅行、整理密集的研究资料，以及更多……</p></li><li><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" target="_blank" rel="noopener">推出用于生物医学的EmbeddingGemma</a><div class="meta">Google AI Blog · 12-18 01:00</div><p class="sum">今天推出生物医学用EmbeddingGemma，我们发布了生物医学用EmbeddingGemma，这是一个开放的、轻量级的多模态嵌入模型，专为健康人工智能开发者设计。</p></li></ul></section>
+    <section class="cat learning"><h2>📚 今日学习点</h2><p class="sum"><strong>满仓的代价</strong>：现金几乎为0时，回调里没有子弹加仓。新手版仓位：核心防御60–70%，成长卫星20–30%，现金尽量留10–20%。</p></section>
+    <section class="cat humor"><h2>😄【郭式一乐】</h2><p class="sum">今儿聊【机油保养】。NWG150说明书写六千公里一换，你心里写“再挺挺”。车不说话，缸里知道；等它说话，说话的方式通常是异响。社会经验：省下的机油钱，最后都会变成修理厂的茶位费。</p></section>
+    <p class="disclaimer">⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。</p>
+    <section class='errors'><h2>抓取提醒</h2><ul><li>36氪: 解析失败 (&lt;unknown&gt;:11:168: not well-formed (invalid token))</li><li>InfoQ 中文: 解析失败 (&lt;unknown&gt;:2:0: syntax error)</li></ul></section>
+    <footer>按 Hunt / stock-learning 过滤 · news-bot 自动生成</footer>
+  </div>
+</body>
+</html>
