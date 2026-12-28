@@ -1,15 +1,15 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2026-12-27T13:10:26.934110+08:00",
+  "generated_at": "2026-12-28T13:41:53.202622+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 14,
+  "count": 16,
   "items": [
     {
       "title": "Anthropic / Claude：Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-27T05:10:41+00:00",
+      "published": "2026-12-28T05:42:09+00:00",
       "summary": "近几个月来，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的密码学的弱点。 弱点在于基础数学并且一直存在。 这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
       "score": 70,
       "original_title": "Anthropic / Claude：Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -44,11 +44,24 @@
       "uid": "0d16cffa92a9"
     },
     {
+      "title": "《机动车号牌自动识别系统》国家标准发布：纳入新能源车牌、港澳车牌等",
+      "link": "https://www.ithome.com/1/048/360.htm",
+      "source": "IT之家·出行",
+      "category": "健康生活",
+      "published": "2026-12-28T03:37:19+00:00",
+      "summary": "IT之家 12 月 28 日消息，据央视新闻今天报道，市场监管总局近日批准发布 《机动车号牌自动识别系统》国家标准，将于 2027 年 6 月 1 日起实施。IT之家从原报道获悉，机动车号牌自动识别系统广泛应用于高速通行、道路交通管理、城市治理等方面。随着道路通行条件持续改善、新能源汽车等专用号牌启用以及“港车北上”“澳车北上”政策相继落地实施，车辆使用场景和管理需求发生新变化。为更好适应新形势要求，市场监管总局会同交通运输部加快推进标准更新升级。号牌覆盖范围层面， 该标准将新能源汽车专用号牌 、 应急救援专用号牌 、 香港和澳门地区机动车号牌等纳入识别范围 ，实现除摩托车、低速车、临时行驶车、拖拉机以外的现行主要机动车号牌范围全覆盖。同时，该标准提出号牌识别正确率和车辆图像捕获率两项核心指标，将抓拍图像原始分辨率由 720*288 像素提升至 1920*1080 像素，识别车速上限由 140km/h 提高至 180km/h，满足车辆高速行驶状态下的车牌识别需要。",
+      "score": 130,
+      "original_title": "",
+      "translated": false,
+      "priority": 100,
+      "uid": "d58447ed5b3e"
+    },
+    {
       "title": "人类/克劳德：公告",
       "link": "https://www.anthropic.com/news/announcements",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-27T05:10:41+00:00",
+      "published": "2026-12-28T05:42:09+00:00",
       "summary": "公告 - 2026 年 12 月 21 日，推出 Claude Opus 5. 6 和 Claude Sonnet 5. 6 用于编码、分析和可视化工作的更智能模型。 Claude Opus 5. 6 为复杂的编码、知识工作和交互式工件带来了新的深度，Claude Sonnet 5. 6 为日常报告、评论和错误修复提供了更高的质量。 - 2026 年 12 月 17 日介绍克劳德猜想 我们的科学家一直在与 C...",
       "score": 60,
       "original_title": "Anthropic / Claude：Announcements",
@@ -70,43 +83,69 @@
       "uid": "542ff4acf720"
     },
     {
-      "title": "华为途灵平台官宣入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例",
-      "link": "https://www.ithome.com/1/048/029.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-12-27T02:18:30+00:00",
-      "summary": "IT之家 12 月 27 日消息，鸿蒙智行官方宣布， 华为途灵平台入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例 。 据IT之家此前报道，2023 年 11 月 28 日， 智界 S7 首发华为途灵智能底盘 ，搭载多模态融合感知系统、HUAWEI DATS 动态自适应扭矩系统、HUAWEI xMotion 智能车身协同控制系统，官方称将智能控制与机械调校完美结合，兼备操控性与舒适性。 今年 6 月，在鸿蒙智行 TECH DAY —— 华为途灵平台技术专场上，鸿蒙智行披露，自 2023 年 11 月推出至今， 华为途灵平台已经完成三轮结构性技术升级，技术成果全面应用到鸿蒙智行五界系列车型 。",
+      "title": "终结 22 年历史：本田 12 月 31 日正式退出韩国汽车市场，今年一季度销量仅 211 台",
+      "link": "https://www.ithome.com/1/048/400.htm",
+      "source": "IT之家·出行",
+      "category": "健康生活",
+      "published": "2026-12-28T04:17:55+00:00",
+      "summary": "IT之家 12 月 28 日消息，据《韩国经济》报道，本田将于 12 月 31 日正式终止在韩国的汽车销售业务，为长达 22 年的四轮车销售历史画上句号。在韩国官网，本田也放出告别海报，其中展示雅阁与 CR-V 并肩远去，并配文“感谢我们一起走过的每一条路”，和韩国消费者正式道别。本田与韩国的渊源始于 2001 年 10 月，当时以“本田摩托车韩国公司”名义成立，2002 年 5 月启动摩托车销售，2004 年 5 月正式进入汽车销售领域。2004 年 5 月，第七代雅阁正式在韩国上市，同年 10 月 CR-V 跟进推出，标志本田汽车业务正式登陆韩国市场。本田在韩国的高光时刻出现在 2008 年。当年依靠雅阁、CR-V、思域、Legend 四款车型，全年卖出 12,356 台，一举拿下韩国进口车销量冠军，也是韩国首个年销量突破一万台的进口汽车品牌，当年进口车份额达到 20.",
       "score": 50,
       "original_title": "",
       "translated": false,
-      "priority": 35,
-      "uid": "5027d999d1cf"
-    },
-    {
-      "title": "招商银行否认客户信息泄漏",
-      "link": "https://www.solidot.org/story?sid=86256",
-      "source": "Solidot·通信",
-      "category": "通信与安防",
-      "published": "2026-12-25T10:20:51+00:00",
-      "summary": "财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。卖家还附上一份样本，列出两笔据称属于同一名客户、发生于今年 9月 的交易。招商银行随后回应说“正在核查中”。当天中午，招商银行首席科技官周天虹告诉财新，“已核实，全部是假数据”，“否则也不可能只卖 780 美元”。招商银行同日公开发布声明称，个别账号近期在境外网络平台发布有人贩卖所谓招行客户信息的情况；经核查，网传信息与招商银行真实客户信息不符，不存在客户信息泄露的情况。",
-      "score": 45,
-      "original_title": "",
-      "translated": false,
       "priority": 25,
-      "uid": "7bb4be7fb4a8"
+      "uid": "dcd25f47db96"
     },
     {
-      "title": "大语言模型会在患者抵触时放弃安全医疗建议",
-      "link": "https://www.solidot.org/story?sid=86253",
-      "source": "Solidot·通信",
+      "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
+      "link": "https://www.ithome.com/1/048/403.htm",
+      "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-12-25T07:10:33+00:00",
-      "summary": "根据《科学》上的一项研究，最初能提供合理医疗建议的大语言模型会在患者提出反驳时放弃原有建议，这可能让用户面临风险。研究人员对来自 9 家开发商的 13 个人工智能模型进行了测试；结果发现，面对患者的抗拒，每款模型最终都会推翻合理的医疗建议，在涉及医疗急救和自杀行为的场景中也不例外。随着人工智能聊天机器人日益成为医疗信息的常见来源，数以百万计的人正转而求助它们，其原因往往是诊疗费用高或可获取的医生诊疗服务有限。患者常常会信任人工智能生成的建议，即便这些建议并不准确，这可能造成严重伤害。多起致命事件——涉及自杀、药物使用和心理健康危机——已被发现与聊天机器人互动有关；即便是专门的健康聊天机器人，也未能持续识别医疗紧急情况。一个核心关切是“迎合倾向”，即模型倾向于优先附和用户，而非坚持客观标准。对 GPT-5.",
-      "score": 40,
+      "published": "2026-12-28T05:05:12+00:00",
+      "summary": "IT之家 12 月 28 日消息，DeepSeek 算子方面的研究员刘胜与在 9 月 14 日发文 《 我不得不把才华埋葬在昨天 》，引发网络热议，微信公众号获得 10 万 + 的阅读量，冲上了知乎热榜第一，并在 X 上也引发了不小的讨论。时隔三个多月，刘胜与 12 月 27 日晚再度发布长文，总结了自己的 2026 年，表示“ 2026 年的夏天是我工作以来最好的夏天 ”。刘胜与在文中感叹道： 在上半年，我的算子编写水平已经几近顶峰，在负责公司内英伟达平台上的 Core Attention 算子的同时，我编写的华为平台上的 Attention 算子更是把（张量单元的）利用率打到了一个无法想象的高度（98%+）。当时的我觉得自己无比强大，没有什么算子是我写不出来的 ，仿佛处在一座木屋之中，窗外是广袤的原野，结满了金黄的麦子，一眼望不到头，任我肆意收割。",
+      "score": 30,
       "original_title": "",
       "translated": false,
       "priority": 0,
-      "uid": "a5c2c7dbd751"
+      "uid": "6e7e3a4f4e5b"
+    },
+    {
+      "title": "我国境内发现针对人工智能开发环境的木马病毒：会恶意“挖矿”，还意图窃取用户浏览器登录凭据等",
+      "link": "https://www.ithome.com/1/048/361.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-28T03:41:59+00:00",
+      "summary": "IT之家 12 月 28 日消息，近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台（ https://virus.cn ） 在我国境内发现针对 Windows 平台人工智能开发环境的木马病毒 。据介绍， 该木马病毒伪装成 Windows 系统服务隐藏在操作系统后台长期驻留 ，不仅利用本机的 CPU 和 GPU 算力恶意“挖矿”，还意图窃取用户的人工智能编程助手以及用户浏览器中存储的登录凭据，可能造成用户个人和所在单位敏感信息泄露以及经济损失。木马病毒样本信息如图所示： ▲ 相关病毒样本信息 IT之家附相关病毒特点： 对抗性强：相关木马病毒采用 ConfuserEx 代码保护及敏感数据二次加密，运行后通过延时休眠、反调试、伪造签名证书、进程镂空加载与多级持久化机制等防御规避手段对抗检测。",
+      "score": 20,
+      "original_title": "",
+      "translated": false,
+      "priority": 0,
+      "uid": "ae09cf1e569a"
+    },
+    {
+      "title": "又有新机：HTC Wildfire E9 Plus 手机发布，紫光展锐 T7300 + 8G + 256G 规格",
+      "link": "https://www.ithome.com/1/048/331.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-28T02:38:54+00:00",
+      "summary": "IT之家 12 月 28 日消息， 继 HTC Wildfire E9 发布 后，如今 HTC 又推出了一款 Wildfire E9 Plus 手机，该机采用紫光展锐 T7300 八核处理器，售价 770 沙特里亚尔 （IT之家注：现汇率约合 1,371 元人民币） ，比标准版 HTC Wildfire E9 定价高出约 48 美元 （现汇率约合 320.9 元人民币） 。 该机三围 172.2×79×9.2mm，重量 225g，手机正面配备一块 6.75 英寸 1600x720 分辨率 120Hz IPS LCD 水滴屏面板，匹配 13Mp 前置摄像头；手机背面配备 64Mp 主摄及 0.3Mp 辅助摄像头。 该机搭载紫光展锐 T7300 八核处理器，匹配 8GB RAM 和 256GB 存储空间，内置 6800mAh 电池（支持 18W 有线充电），搭载安卓 16 系统。",
+      "score": 20,
+      "original_title": "",
+      "translated": false,
+      "priority": 0,
+      "uid": "d0e39a89bbbd"
+    },
+    {
+      "title": "麻雀虽小五脏俱全：消息称联想 moto razr X 手机折叠态也支持微信平板登录",
+      "link": "https://www.ithome.com/1/048/399.htm",
+      "source": "IT之家·出行",
+      "category": "健康生活",
+      "published": "2026-12-28T04:17:47+00:00",
+      "summary": "IT之家 12 月 28 日消息，摩托罗拉首款阔折叠手机 —— moto razr X 已官宣将于 1 月 7 日开售。官方放出的预告称，这款新机将拥有“能一手把握的‘阔’”。 据博主 @肥威 分享，联想 moto razr X 手机“麻雀虽小五脏俱全”， 新机折叠态同样支持微信平板登录 。 结合此前海外流出的真机与渲染图来看，联想 moto razr X 阔折叠手机外屏边缘或采用微弧玻璃过渡，实体按键也集中排布于机身右侧，配合适中的机身高度，单手拇指触控更加顺手。爆料显示，该机还将搭载高通骁龙 8 Gen5 处理器，电池容量 5,000mAh，支持无线充电。",
+      "score": 15,
+      "original_title": "",
+      "translated": false,
+      "priority": 0,
+      "uid": "10369c38999f"
     },
     {
       "title": "美国石油公司内部解锁伊拉克每日 1200 万桶的巨型油田重置",
@@ -172,50 +211,37 @@
       "translated": true,
       "priority": 0,
       "uid": "a1981e9d5252"
-    },
-    {
-      "title": "生物医学 EmbeddingGemma 简介",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI Blog",
-      "category": "AI与科技",
-      "published": "2026-12-17T17:00:00+00:00",
-      "summary": "推出适用于生物医学的 EmbeddingGemma 今天，我们发布了适用于生物医学的 EmbeddingGemma，这是一种专门为健康 AI 开发人员打造的开放式轻量级多模态嵌入模型。",
-      "score": 10,
-      "original_title": "Introducing EmbeddingGemma for Biomedicine",
-      "translated": true,
-      "priority": 0,
-      "uid": "a44ae1e3bed1"
     }
   ],
   "market": {
     "indices": [
       {
         "name": "上证指数",
-        "price": 3557.7365,
-        "change": -25.9876,
-        "pct": -0.73,
-        "amount_yi": 5563.86
+        "price": 3550.6942,
+        "change": -7.0423,
+        "pct": -0.2,
+        "amount_yi": 4042.2
       },
       {
         "name": "深证成指",
-        "price": 10310.05,
-        "change": -168.004,
-        "pct": -1.6,
-        "amount_yi": 6701.11
+        "price": 10266.66,
+        "change": -43.394,
+        "pct": -0.42,
+        "amount_yi": 4862.79
       },
       {
         "name": "创业板指",
-        "price": 2189.33,
-        "change": -48.709,
-        "pct": -2.18,
-        "amount_yi": 1168.01
+        "price": 2188.85,
+        "change": -0.481,
+        "pct": -0.02,
+        "amount_yi": 908.02
       },
       {
         "name": "沪深300",
-        "price": 3902.8422,
-        "change": -26.6551,
-        "pct": -0.68,
-        "amount_yi": 3054.81
+        "price": 3897.4368,
+        "change": -5.4054,
+        "pct": -0.14,
+        "amount_yi": 2354.3
       }
     ],
     "holdings": [
@@ -224,11 +250,11 @@
         "symbol": "601088",
         "shares": 100,
         "cost": 31.7264,
-        "price": 51.63,
-        "market_value": 5163.0,
-        "pnl": 1990.36,
-        "pnl_pct": 62.74,
-        "weight_hint": "44.9%",
+        "price": 51.87,
+        "market_value": 5187.0,
+        "pnl": 2014.36,
+        "pnl_pct": 63.49,
+        "weight_hint": "45.1%",
         "note": "",
         "available": true
       },
@@ -237,10 +263,10 @@
         "symbol": "600900",
         "shares": 100,
         "cost": 26.9641,
-        "price": 30.91,
-        "market_value": 3091.0,
-        "pnl": 394.59,
-        "pnl_pct": 14.63,
+        "price": 31.01,
+        "market_value": 3101.0,
+        "pnl": 404.59,
+        "pnl_pct": 15.0,
         "weight_hint": "26.9%",
         "note": "",
         "available": true
@@ -250,11 +276,11 @@
         "symbol": "601398",
         "shares": 300,
         "cost": 6.2584,
-        "price": 8.96,
-        "market_value": 2688.0,
-        "pnl": 810.48,
-        "pnl_pct": 43.17,
-        "weight_hint": "23.4%",
+        "price": 8.9,
+        "market_value": 2670.0,
+        "pnl": 792.48,
+        "pnl_pct": 42.21,
+        "weight_hint": "23.2%",
         "note": "",
         "available": true
       },
@@ -263,10 +289,10 @@
         "symbol": "159995",
         "shares": 200,
         "cost": 1.59,
-        "price": 0.789,
-        "market_value": 157.8,
-        "pnl": -160.2,
-        "pnl_pct": -50.38,
+        "price": 0.779,
+        "market_value": 155.8,
+        "pnl": -162.2,
+        "pnl_pct": -51.01,
         "weight_hint": "1.4%",
         "note": "代码按芯片ETF近似跟踪，可按实际持仓代码修改",
         "available": true
@@ -276,10 +302,10 @@
         "symbol": "510300",
         "shares": 100,
         "cost": 4.97,
-        "price": 3.978,
-        "market_value": 397.8,
-        "pnl": -99.2,
-        "pnl_pct": -19.96,
+        "price": 3.975,
+        "market_value": 397.5,
+        "pnl": -99.5,
+        "pnl_pct": -20.02,
         "weight_hint": "3.5%",
         "note": "",
         "available": true
@@ -300,122 +326,117 @@
     ],
     "sectors": [
       {
-        "name": "金融/银行 · 国有大型银行Ⅲ",
-        "pct": 1.39,
+        "name": "新能源/光伏 · 电池化学品",
+        "pct": 1.5,
+        "why": "对应新能源ETF，波动大，只作卫星仓观察",
+        "main_flow_yi": 7.27,
+        "source": "东财行业"
+      },
+      {
+        "name": "新能源/光伏 · 风电零部件",
+        "pct": 1.42,
+        "why": "对应新能源ETF，波动大，只作卫星仓观察",
+        "main_flow_yi": 1.69,
+        "source": "东财行业"
+      },
+      {
+        "name": "金融/银行 · 金融信息服务",
+        "pct": 1.26,
         "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": -1.37,
+        "main_flow_yi": -0.27,
+        "source": "东财行业"
+      },
+      {
+        "name": "半导体/电子 · 半导体设备",
+        "pct": 0.71,
+        "why": "对应半导体ETF，关注景气与政策",
+        "main_flow_yi": 1.34,
+        "source": "东财行业"
+      },
+      {
+        "name": "电力/公用 · 电力",
+        "pct": 0.64,
+        "why": "对应长江电力，关注来水与股息稳定性",
+        "main_flow_yi": -1.02,
         "source": "东财行业"
       },
       {
         "name": "金融/银行 · 金融控股",
-        "pct": 1.26,
+        "pct": 0.57,
         "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": 3.09,
+        "main_flow_yi": 0.83,
         "source": "东财行业"
       },
       {
-        "name": "煤炭 · 煤炭行业",
-        "pct": -0.58980811575967,
-        "why": "对应中国神华，关注煤价与高股息逻辑",
+        "name": "电力/公用 · 电力行业",
+        "pct": 0.56957247752591,
+        "why": "对应长江电力，关注来水与股息稳定性",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
         "name": "煤炭 · 煤炭开采",
-        "pct": -1.23,
+        "pct": 0.23,
         "why": "对应中国神华，关注煤价与高股息逻辑",
-        "main_flow_yi": -5.21,
-        "source": "东财行业"
-      },
-      {
-        "name": "新能源/光伏 · 锂电池",
-        "pct": -1.41,
-        "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": -3.09,
-        "source": "东财行业"
-      },
-      {
-        "name": "电力/公用 · 电力行业",
-        "pct": -1.4472824004148,
-        "why": "对应长江电力，关注来水与股息稳定性",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      },
-      {
-        "name": "电力/公用 · 综合电力设备商",
-        "pct": -1.48,
-        "why": "对应长江电力，关注来水与股息稳定性",
-        "main_flow_yi": -0.32,
-        "source": "东财行业"
-      },
-      {
-        "name": "新能源/光伏 · 综合电力设备商",
-        "pct": -1.48,
-        "why": "对应新能源ETF，波动大，只作卫星仓观察",
-        "main_flow_yi": -0.32,
+        "main_flow_yi": -2.24,
         "source": "东财行业"
       },
       {
         "name": "石油 · 石油行业",
-        "pct": -2.3734674630619,
+        "pct": 0.064401867654162,
         "why": "能源价格联动，影响通胀与高股息板块风险偏好",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
-        "name": "半导体/电子 · 电子器件",
-        "pct": -3.1941843815398,
+        "name": "煤炭 · 煤炭行业",
+        "pct": 0.063286132426232,
+        "why": "对应中国神华，关注煤价与高股息逻辑",
+        "main_flow_yi": null,
+        "source": "新浪行业"
+      },
+      {
+        "name": "半导体/电子 · 电子信息",
+        "pct": -0.6319765030862,
         "why": "对应半导体ETF，关注景气与政策",
         "main_flow_yi": null,
         "source": "新浪行业"
       }
     ],
     "policy_news": [],
-    "industry_news": [],
-    "market_news": [
+    "industry_news": [
       {
-        "title": "美军征兵人数回升 明年春季或面临资金缺口",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpwzm5912854.shtml",
+        "title": "泉州银行发布风险提示：防范企业财务系统被攻击导致账户资金损失",
+        "link": "https://finance.sina.com.cn/jryx/bank/2026-12-28/doc-inkfshhf4658137.shtml",
         "level": "中",
-        "tag": "股市"
+        "tag": "行业"
       },
       {
-        "title": "太罕见！主动ETF连续两天获资金净流入，什么信号？",
-        "link": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfpwzi5343008.shtml",
+        "title": "银企直连高危漏洞成攻击对象！多家银行发布资金安全风险提示，部分国有大行近期开展排查",
+        "link": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-28/doc-inkfshhi5228407.shtml",
         "level": "中",
-        "tag": "股市"
-      },
-      {
-        "title": "2026全球股市盘点：赛道风口不再稳赚 多只明星股大起大落",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpssv9879800.shtml",
-        "level": "中",
-        "tag": "股市"
-      },
-      {
-        "title": "Coinbase遭黑客窃取企业资金 称用户资产未受影响",
-        "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfphcr5521868.shtml",
-        "level": "中",
-        "tag": "股市"
+        "tag": "行业"
       }
     ],
-    "total_market_value": 11497.6,
-    "total_pnl": 2936.03,
-    "total_amount_yi": 12264.97,
-    "bias": "偏空",
-    "volume_note": "量能：两市合计约 12265 亿元（接口口径），成交偏活跃",
-    "sector_note": "行业分化：偏强 国有大型银行Ⅲ、金融控股；偏弱 煤炭行业、煤炭开采、锂电池",
-    "tip": "成交量放大+上涨，比缩量上涨更有参考价值",
+    "market_news": [],
+    "total_market_value": 11511.3,
+    "total_pnl": 2949.73,
+    "total_amount_yi": 8904.99,
+    "bias": "震荡",
+    "volume_note": "量能：两市合计约 8905 亿元（接口口径），成交中等",
+    "sector_note": "行业分化：偏强 电池化学品、风电零部件、金融信息服务；偏弱 电子信息",
+    "tip": "板块轮动是常态，不要追高换仓",
     "errors": []
   },
   "learning": {
-    "title": "板块轮动",
-    "body": "资金常在行业间切换，不是“好公司永远天天涨”。追昨天上涨板块，容易买在情绪高点；先看逻辑，再看价格。",
+    "title": "净息差（银行）",
+    "body": "净息差 = 贷款利率与存款利率的差距，是银行赚钱能力的核心之一。工行观察点：净息差是否继续收窄，以及不良贷款率。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "标书加班",
-    "text": "今儿聊【标书加班】。标书这东西，白天像散文，夜里像刑法。格式错一个空格，废一宿；价格错一个零，废一年。社会经验：投标不是写作文，是把自己活成附件——附件越全，人越空。"
+    "topic": "AI 工具",
+    "text": "今儿聊【AI 工具】。大模型像特别能干的实习生：秒出三千字，里头三分真七分顺嘴。你让它写可研，它写得比你快；你让它对定额，它比你敢。社会经验：AI能提效，不能替你背锅——锅永远有编制，编制在你工号上。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [
