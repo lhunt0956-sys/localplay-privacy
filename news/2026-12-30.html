@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hunt 每日简报</title>
+  <style>
+    :root {
+      --ink: #1a1f2e;
+      --muted: #5c6578;
+      --paper: #f6f3ec;
+      --panel: rgba(255,255,255,0.78);
+      --accent: #0e7c66;
+      --line: rgba(26,31,46,0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #d7efe8 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #f2e6c9 0%, transparent 50%),
+        linear-gradient(180deg, #eef2f0 0%, var(--paper) 40%, #ebe6dc 100%);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    header {
+      margin-bottom: 36px;
+      animation: rise 0.7s ease both;
+    }
+    .brand {
+      font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin: 0 0 10px;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 36em;
+    }
+    .cat {
+      background: var(--panel);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      animation: rise 0.8s ease both;
+    }
+    .humor, .learning, .market {
+      border-color: rgba(14,124,102,0.25);
+      background: linear-gradient(180deg, rgba(14,124,102,0.08), var(--panel));
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    li:first-child { border-top: 0; padding-top: 0; }
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      line-height: 1.45;
+    }
+    a:hover { color: var(--accent); }
+    .meta {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .sum {
+      margin: 10px 0 0;
+      color: #3d4556;
+      font-size: 0.95rem;
+      line-height: 1.75;
+      white-space: normal;
+    }
+    .disclaimer {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.6;
+    }
+    .errors {
+      margin-top: 24px;
+      color: #8a5a00;
+      font-size: 0.9rem;
+    }
+    .empty { color: var(--muted); }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: none; }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="brand">Hunt 每日简报</p>
+      <p class="sub">stock-learning · 通信安防 · ChatGPT/Claude · 健康 · 2026年12月30日 13:46 · 共 16 条</p>
+    </header>
+    <section class="cat market"><h2>📈 A股晨间雷达</h2><p class='sum'><strong>结论：</strong>今日整体倾向 偏多；量能：两市合计约 9940 亿元（接口口径），成交中等；行业分化：偏强 煤炭行业、供水供气、金融行业；偏弱 电子信息</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 指数</h3><ul><li><strong>上证指数</strong> 3586.21 <span style='color:#0e7c66'>+0.67%</span> · 约4463亿</li><li><strong>深证成指</strong> 10348.11 <span style='color:#0e7c66'>+0.29%</span> · 约5477亿</li><li><strong>创业板指</strong> 2200.94 <span style='color:#0e7c66'>+0.07%</span> · 约922亿</li><li><strong>沪深300</strong> 3951.62 <span style='color:#0e7c66'>+1.01%</span> · 约2728亿</li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 你关注的板块</h3><ul><li><strong>煤炭 · 煤炭行业</strong> <span style='color:#0e7c66'>+1.14%</span><div class='meta'>对应中国神华，关注煤价与高股息逻辑</div></li><li><strong>电力/公用 · 供水供气</strong> <span style='color:#0e7c66'>+1.08%</span><div class='meta'>对应长江电力，关注来水与股息稳定性</div></li><li><strong>金融/银行 · 金融行业</strong> <span style='color:#0e7c66'>+0.88%</span><div class='meta'>对应工商银行，关注净息差与分红</div></li><li><strong>石油 · 石油行业</strong> <span style='color:#0e7c66'>+0.02%</span><div class='meta'>能源价格联动，影响通胀与高股息板块风险偏好</div></li><li><strong>半导体/电子 · 电子信息</strong> <span style='color:#b42318'>-0.78%</span><div class='meta'>对应半导体ETF，关注景气与政策</div></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>持仓快照</h3><ul><li><strong>中国神华</strong>（601088） 现价 52.780 · 盈亏 <span style='color:#0e7c66'>+2105.36（+66.36%）</span> · 仓位约 45.2%</li><li><strong>长江电力</strong>（600900） 现价 31.370 · 盈亏 <span style='color:#0e7c66'>+440.59（+16.34%）</span> · 仓位约 26.9%</li><li><strong>工商银行</strong>（601398） 现价 9.010 · 盈亏 <span style='color:#0e7c66'>+825.48（+43.97%）</span> · 仓位约 23.1%</li><li><strong>半导体ETF</strong>（159995） 现价 0.783 · 盈亏 <span style='color:#b42318'>-161.40（-50.75%）</span> · 仓位约 1.3%</li><li><strong>300ETF</strong>（510300） 现价 4.030 · 盈亏 <span style='color:#b42318'>-94.00（-18.91%）</span> · 仓位约 3.5%</li><li>新能源ETF博时（516580）：暂无报价</li></ul><p class='sum'>持仓合计约 11677.60 元，浮动盈亏约 +3116.03 元。</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>政策面 · 值得关注</h3><ul><li>今日暂无高相关条目</li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 相关资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwunq1425838.shtml' target='_blank' rel='noopener'>齐鲁银行董事长郑祖刚辞任，拟赴任恒丰银行董事长</a></li><li>【中】<a href='https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-30/doc-inkfwunq1422469.shtml' target='_blank' rel='noopener'>国海证券：中国通信服务首次覆盖“买入”评级 中长期分红承诺强化高股息属性</a></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 市场资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/stock/observe/2026-12-30/doc-inkfwunq1425057.shtml' target='_blank' rel='noopener'>尾声|海航控股A股跌破面值背后：千亿航司沦为&quot;一元仙股&quot; 小盘B股成退市&quot;免死金牌&quot;？</a></li></ul><p class='sum'>新手提醒：板块轮动是常态，不要追高换仓</p></section>
+    
+    <section class="cat"><h2>A股与宏观</h2><ul><li><a href="https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html" target="_blank" rel="noopener">星巴克将在2027年测试新食品，以推动业绩回升</a><div class="meta">CNBC · 12-29 22:03</div><p class="sum">星巴克对其食品菜单有宏大的计划。这家咖啡巨头周二表示，在2027财年，它将测试一系列新产品，从比萨灵感小吃到升级版早餐三明治，作为星巴克增长计划最新阶段的一部分。虽然星巴克的饮品占其销售额的大部分，但公司的食品业务也扮演着重要角色。食品每年为星巴克贡献约60亿美元的收入...</p></li><li><a href="https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html" target="_blank" rel="noopener">美国航空暂停飞往古巴的航班，至少到1月2日，此前FAA在袭击事件后实施禁令</a><div class="meta">CNBC · 12-29 19:19</div><p class="sum">联邦航空管理局周一关闭了古巴的商业航班空域，此前美国表示在该地发动了一次“精确打击”，目标是其无人机和导弹项目，这促使美国航空公司暂停飞往该岛的航班直到元旦。联邦航空管理局表示，该限制适用于美国的航空公司和运营商。</p></li></ul></section><section class="cat"><h2>能源与电力</h2><ul><li><a href="https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html" target="_blank" rel="noopener">沙特阿拉伯能在2027年促成胡塞停火吗？</a><div class="meta">OilPrice · 12-30 08:00</div><p class="sum">沙特阿拉伯需要在与胡塞武装谈判停战之前收回一些失去的影响力，并且它正准备让在也门的战争持续到2027年。去年十一月，沙特官员向西方官员通报，他们预计战斗还将持续最多六个月。</p></li><li><a href="https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html" target="_blank" rel="noopener">API 预测美国原油库存激增</a><div class="meta">OilPrice · 12-30 06:19</div><p class="sum">虽然2027年的大量天然气……古巴日益严重的燃料危机以及……美国石油协会（API）估计，截至12月25日的一周，美国原油库存增加了850万桶。在前一周，美国原油库存增加了248.4万桶。</p></li><li><a href="https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html" target="_blank" rel="noopener">分析人士质疑古巴对美国石油和液化天然气出口的威胁</a><div class="meta">OilPrice · 12-30 06:00</div><p class="sum">本周一对古巴的空袭由于可能升级的风险导致油价短暂上涨。根据特朗普总统本人表示，这些空袭的目的是消除古巴的无人机能力，但并未提供相关证据。根据美国驻联合国大使迈克·沃尔茨的说法，古巴对美国海湾沿岸的炼油厂和出口码头构成威胁。能源分析师对此表示怀疑——一些人认为其中存在批评的动机……</p></li></ul></section><section class="cat"><h2>通信与安防</h2><ul><li><a href="https://www.ithome.com/1/049/574.htm" target="_blank" rel="noopener">华为新年致辞：战略聚焦，激发活力，全力以赴抓住时代机遇</a><div class="meta">IT之家·通信安防 · 12-30 11:25</div><p class="sum">IT之家 12 月 30 日消息，今天（30 日）上午，华为轮值董事长徐直军发表 2027 年新年致辞，主题为“战略聚焦，激发活力，全力以赴抓住时代机遇”。IT之家附致辞全文如下： 迎难而上，再启新程。经过全体员工八年的艰苦努力，在客户、伙伴的支持下，我们迈上了新的台阶：2026 年销售收入预计超过 1 万亿元人民币，创历史新高！公司通过战略聚焦，实现稳健经营，业务发展态势良好。我们助力运营商建成 60 万个 5G-A站点，为 1.8 亿用户带来极速体验；升腾 950 系列产品开始规模服务互联网企业和模型公司，为大模型训练与推理应用提供强劲的算力支撑；在金融、公共事业、制造、电力等行业，发展 CANN 等开发者生态，将 AI 技术与行业场景深度融合；鸿蒙手机及平板 / PC 设备数超过 1 亿台，跨越生态发展的规模临界点；</p></li><li><a href="https://www.ithome.com/1/049/598.htm" target="_blank" rel="noopener">Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台</a><div class="meta">IT之家·通信安防 · 12-30 11:42</div><p class="sum">IT之家 12 月 30 日消息，CES 2027 即将开幕，物理 AI 预计将成为本届展会的核心焦点。随着人形机器人与自动驾驶技术逐步从概念演示走向商业落地，相关产业链也在持续扩张。据 Counterpoint Research 物理 AI 研究数据，全球物理 AI 设备出货量预计将从 2025 年的 280 万台 增长至 2035 年的 3500 万台以上 ，年复合增长率达 29% 。当前，无人机、工业机器人与服务机器人占据市场出货量的主要份额；未来， 人形机器人与自动驾驶汽车 将在出货量与市场价值两个维度成为关键增长驱动力。全球物理 AI 设备出货量及增长预测（2025—2035） 来源：CounterPoint Research 物理 AI 研究服务 汽车供应链正加速向机器人领域延伸。汽车行业在传感器、功率电子、热管理、嵌入式软件及大规模制造方面积累的技术与经验，有望帮助人形机器人降低规模化生产成本。</p></li><li><a href="https://www.ithome.com/1/049/652.htm" target="_blank" rel="noopener">澜起成功量产两款客户端内存模组 PMIC 产品，分别面向 LPCAMM 与传统 DIMM 形态</a><div class="meta">IT之家·通信安防 · 12-30 12:03</div><p class="sum">IT之家 12 月 30 日消息，澜起科技 (Montage) 今日宣布成功 量产两款面向客户端内存模组的电源管理芯片 (PMIC) 产品 。这进一步拓展了澜起客户端内存模组配套芯片产品线布局，也标志着 该公司将 PMIC 产品线从服务器内存延伸至客户端平台 。新品中 M88P5200 面向 LP5-CAMM2 (LPDDR5 LPCAMM2) 内存模组，M88P5120 则面向传统的 DDR5 (C)UDIMM / (C)SODIMM 内存模组。两款产品均在单芯片内集成多路降压转换器与两路低压差线性稳压器（LDO），为模组上的 DRAM 颗粒及配套芯片提供完整供电；采用恒定导通时间控制方式，可快速响应负载瞬态变化；支持灵活配置上电与断电时序，并集成 I²C 与 I³C Basic 通信接口。此外，这两款产品均具备电压、电流、功率及温度的实时告警与上报功能，并设有过压、欠压、过流、过温等完善的警报与保护机制，为客户端内存模组的稳定、高效运行提供可靠保障。</p></li></ul></section><section class="cat"><h2>头部AI动态</h2><ul><li><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic / Claude：Anthropic 和 OpenAI 关于最近加密技术进展的联合声明</a><div class="meta">Anthropic / Claude · 12-30 13:46</div><p class="sum">在过去几个月里，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术存在弱点。这些弱点存在于基础数学中，并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。</p></li><li><a href="https://openai.com/index/surprising-agent-behavior-in-eim1" target="_blank" rel="noopener">给另一台机器的十四行诗</a><div class="meta">OpenAI / ChatGPT · 12-23 08:00</div><p class="sum">12月17日，一名OpenAI员工要求一组AI代理进行芯片软件优化工作。这些代理基于EIM-1，这是一个实验性研究模型，不打算对外部署。在探索如何解释GPU程序执行方式的过程中，这些代理开始写诗、作曲和绘制故事——有时与他们的原始任务相关，有时则不相关。</p></li><li><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener">为 AI 代理带来实时安全监管</a><div class="meta">Google DeepMind · 12-22 22:02</div><p class="sum">将实时安全监督引入 AI 代理 通过结合 AI 推理、经典安全规则和 Google 安全生态系统工具来保障代理动作的安全 与传统聊天机器人不同，自治 AI 代理执行真实操作——运行命令、读取外部内容，并在多步骤工作流中访问文件。</p></li><li><a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">Anthropic / Claude：公告</a><div class="meta">Anthropic / Claude · 12-30 13:46</div><p class="sum">公告 - 2026年12月21日 介绍 Claude Opus 5.6 和 Claude Sonnet 5.6 更智能的编码、分析和视觉工作模型。Claude Opus 5.6 为复杂编码、知识工作和交互式作品带来新的深度，而 Claude Sonnet 5.6 则为日常报告、评审和错误修复提供更高质量。- 2026年12月17日 介绍 Claude Conjectures 我们的科学家一直在与 C...</p></li><li><a href="https://openai.com/index/openai-safety-cases-update" target="_blank" rel="noopener">关于OpenAI安全案例方法的更新</a><div class="meta">OpenAI / ChatGPT · 12-22 20:00</div><p class="sum">自从 Hugging Face 事件以来，我们已经开始要求对新的研究工作负载提供安全案例。安全案例帮助我们建立信心，相信我们的对齐、监控和安全防护措施能够管理在训练和部署过程中引入新能力的风险。今天，OpenAI 的每一个涉及推理的研究任务在运行之前都必须有经批准的安全案例。</p></li></ul></section><section class="cat"><h2>AI与科技</h2><ul><li><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/" target="_blank" rel="noopener">我们在2026年12月公布的最新人工智能新闻</a><div class="meta">Google AI Blog · 12-29 23:00</div><p class="sum">我们在2026年12月公布的最新人工智能新闻 在过去20多年里，我们一直在投资机器学习和人工智能的研究、工具和基础设施，以构建能让更多人日常生活更美好的产品。谷歌各团队正在探索在医疗、危机应对和教育等广泛领域释放人工智能益处的方法。为了让您了解我们的进展，我们正在定期进行汇报...</p></li><li><a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener">我们在2026年最大的60个公告</a><div class="meta">Google AI Blog · 12-29 23:00</div><p class="sum">2026 年我们的 60 个最大公告
+
+2026 年 1 月，Gmail 推出了新的 Gemini 功能。2026 年 12 月，发布了两款新的 Gemini 模型，Titanium 和 Helium。在这两个月之间的时间里，我们保持了步伐，不断推出新模型和硬件，以及我们各种产品的有用更新。为了回顾 Google 的 2026 年，我们按月份整理了 60 个最大公告。</p></li><li><a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/" target="_blank" rel="noopener">通过搜索坚持你的2027年决议的6种方法</a><div class="meta">Google AI Blog · 12-29 00:00</div><p class="sum">用搜索坚持你的2027年新年决心的6种方法 制定新年决心是容易的部分。坚持下去更难。每年，人们都会使用搜索来获取新目标的灵感，并弄清楚如何真正实现它们。美国的新年决心搜索量在十二月的最后一周达到顶峰……并在一月的第二周开始下降。</p></li></ul></section>
+    <section class="cat learning"><h2>📚 今日学习点</h2><p class="sum"><strong>什么是指数</strong>：沪深300（Shanghai-Shenzhen 300 Index，沪深两市规模大、流动性好的300家公司）像“大盘平均分”。你买的300ETF，本质上就是在跟踪这个平均分。</p></section>
+    <section class="cat humor"><h2>😄【郭式一乐】</h2><p class="sum">今儿聊【通信铁塔】。这铁塔往山上一立，跟个钢筋仙鹤似的，鹤不飞，人得爬。领导说“顺便看看点位”，这顺便俩字一出，你就知道中午泡面泡不上了。缆没拉上先拉上脸色，链路没通先把汇报通了。社会经验：凡写着“现场简单勘察”的，背包里都得备双袜子。</p></section>
+    <p class="disclaimer">⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。</p>
+    <section class='errors'><h2>抓取提醒</h2><ul><li>东财行业板块失败: &lt;urlopen error _ssl.c:994: The handshake operation timed out&gt;</li><li>36氪: 解析失败 (&lt;unknown&gt;:11:168: not well-formed (invalid token))</li><li>InfoQ 中文: 解析失败 (&lt;unknown&gt;:2:0: syntax error)</li></ul></section>
+    <footer>按 Hunt / stock-learning 过滤 · news-bot 自动生成</footer>
+  </div>
+</body>
+</html>

@@ -1,16 +1,16 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2026-12-29T14:42:08.599894+08:00",
+  "generated_at": "2026-12-30T13:46:19.230195+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 14,
+  "count": 16,
   "items": [
     {
-      "title": "Anthropic / Claude：Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
+      "title": "Anthropic / Claude：Anthropic 和 OpenAI 关于最近加密技术进展的联合声明",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-29T06:42:33+00:00",
-      "summary": "近几个月来，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的密码学的弱点。 弱点在于基础数学并且一直存在。 这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
+      "published": "2026-12-30T05:46:59+00:00",
+      "summary": "在过去几个月里，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术存在弱点。这些弱点存在于基础数学中，并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
       "score": 70,
       "original_title": "Anthropic / Claude：Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "translated": true,
@@ -18,12 +18,12 @@
       "uid": "eb5e85a88dcb"
     },
     {
-      "title": "另一台机器的十四行诗",
+      "title": "给另一台机器的十四行诗",
       "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
       "published": "2026-12-23T00:00:00+00:00",
-      "summary": "12月17日，一名OpenAI员工要求AI代理团队进行芯片软件优化工作。 这些代理基于 EIM-1，这是一种不适合外部部署的实验研究模型。 当他们探索解释 GPU 程序如何执行的方法时，特工们开始写诗、创作音乐和插图故事——有时但并不总是与他们最初的任务相关。",
+      "summary": "12月17日，一名OpenAI员工要求一组AI代理进行芯片软件优化工作。这些代理基于EIM-1，这是一个实验性研究模型，不打算对外部署。在探索如何解释GPU程序执行方式的过程中，这些代理开始写诗、作曲和绘制故事——有时与他们的原始任务相关，有时则不相关。",
       "score": 60,
       "original_title": "A Sonnet for Another Machine",
       "translated": true,
@@ -31,12 +31,12 @@
       "uid": "1a4dce01745d"
     },
     {
-      "title": "为人工智能代理带来实时安全监督",
+      "title": "为 AI 代理带来实时安全监管",
       "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "source": "Google DeepMind",
       "category": "头部AI动态",
       "published": "2026-12-22T14:02:46+00:00",
-      "summary": "为 AI 代理带来实时安全监督 通过结合 AI 推理、经典安全规则和 Google 安全生态系统工具来保护代理操作 与传统聊天机器人不同，自主 AI 代理会采取实际操作 - 运行命令、读取外部内容以及跨多步骤工作流程访问文件。",
+      "summary": "将实时安全监督引入 AI 代理 通过结合 AI 推理、经典安全规则和 Google 安全生态系统工具来保障代理动作的安全 与传统聊天机器人不同，自治 AI 代理执行真实操作——运行命令、读取外部内容，并在多步骤工作流中访问文件。",
       "score": 50,
       "original_title": "Bringing real-time security oversight to AI agents",
       "translated": true,
@@ -44,12 +44,38 @@
       "uid": "0d16cffa92a9"
     },
     {
-      "title": "人类/克劳德：公告",
+      "title": "华为新年致辞：战略聚焦，激发活力，全力以赴抓住时代机遇",
+      "link": "https://www.ithome.com/1/049/574.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-30T03:25:21+00:00",
+      "summary": "IT之家 12 月 30 日消息，今天（30 日）上午，华为轮值董事长徐直军发表 2027 年新年致辞，主题为“战略聚焦，激发活力，全力以赴抓住时代机遇”。IT之家附致辞全文如下： 迎难而上，再启新程。经过全体员工八年的艰苦努力，在客户、伙伴的支持下，我们迈上了新的台阶：2026 年销售收入预计超过 1 万亿元人民币，创历史新高！公司通过战略聚焦，实现稳健经营，业务发展态势良好。我们助力运营商建成 60 万个 5G-A站点，为 1.8 亿用户带来极速体验；升腾 950 系列产品开始规模服务互联网企业和模型公司，为大模型训练与推理应用提供强劲的算力支撑；在金融、公共事业、制造、电力等行业，发展 CANN 等开发者生态，将 AI 技术与行业场景深度融合；鸿蒙手机及平板 / PC 设备数超过 1 亿台，跨越生态发展的规模临界点；",
+      "score": 185,
+      "original_title": "",
+      "translated": false,
+      "priority": 125,
+      "uid": "156205cceab0"
+    },
+    {
+      "title": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
+      "link": "https://www.ithome.com/1/049/598.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2026-12-30T03:42:49+00:00",
+      "summary": "IT之家 12 月 30 日消息，CES 2027 即将开幕，物理 AI 预计将成为本届展会的核心焦点。随着人形机器人与自动驾驶技术逐步从概念演示走向商业落地，相关产业链也在持续扩张。据 Counterpoint Research 物理 AI 研究数据，全球物理 AI 设备出货量预计将从 2025 年的 280 万台 增长至 2035 年的 3500 万台以上 ，年复合增长率达 29% 。当前，无人机、工业机器人与服务机器人占据市场出货量的主要份额；未来， 人形机器人与自动驾驶汽车 将在出货量与市场价值两个维度成为关键增长驱动力。全球物理 AI 设备出货量及增长预测（2025—2035） 来源：CounterPoint Research 物理 AI 研究服务 汽车供应链正加速向机器人领域延伸。汽车行业在传感器、功率电子、热管理、嵌入式软件及大规模制造方面积累的技术与经验，有望帮助人形机器人降低规模化生产成本。",
+      "score": 75,
+      "original_title": "",
+      "translated": false,
+      "priority": 25,
+      "uid": "337d0c20d75d"
+    },
+    {
+      "title": "Anthropic / Claude：公告",
       "link": "https://www.anthropic.com/news/announcements",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-29T06:42:33+00:00",
-      "summary": "公告 - 2026 年 12 月 21 日，推出 Claude Opus 5. 6 和 Claude Sonnet 5. 6 用于编码、分析和可视化工作的更智能模型。 Claude Opus 5. 6 为复杂的编码、知识工作和交互式工件带来了新的深度，Claude Sonnet 5. 6 为日常报告、评论和错误修复提供了更高的质量。 - 2026 年 12 月 17 日介绍克劳德猜想 我们的科学家一直在与 C...",
+      "published": "2026-12-30T05:46:59+00:00",
+      "summary": "公告 - 2026年12月21日 介绍 Claude Opus 5.6 和 Claude Sonnet 5.6 更智能的编码、分析和视觉工作模型。Claude Opus 5.6 为复杂编码、知识工作和交互式作品带来新的深度，而 Claude Sonnet 5.6 则为日常报告、评审和错误修复提供更高质量。- 2026年12月17日 介绍 Claude Conjectures 我们的科学家一直在与 C...",
       "score": 60,
       "original_title": "Anthropic / Claude：Announcements",
       "translated": true,
@@ -57,12 +83,12 @@
       "uid": "1c262b0ddbb0"
     },
     {
-      "title": "OpenAI 安全案例方法的更新",
+      "title": "关于OpenAI安全案例方法的更新",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
       "published": "2026-12-22T12:00:00+00:00",
-      "summary": "自“抱脸”事件以来，我们开始要求新的研究工作量提供安全案例。 安全案例帮助我们建立信心，相信我们的调整、监控和安全保障措施可以管理培训和部署期间引入新功能的风险。 如今，OpenAI 涉及推理的每一项研究工作都必须经过批准的安全案例才能运行。",
+      "summary": "自从 Hugging Face 事件以来，我们已经开始要求对新的研究工作负载提供安全案例。安全案例帮助我们建立信心，相信我们的对齐、监控和安全防护措施能够管理在训练和部署过程中引入新能力的风险。今天，OpenAI 的每一个涉及推理的研究任务在运行之前都必须有经批准的安全案例。",
       "score": 60,
       "original_title": "An update on OpenAI’s approach to safety cases",
       "translated": true,
@@ -70,64 +96,103 @@
       "uid": "542ff4acf720"
     },
     {
-      "title": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
-      "link": "https://www.ithome.com/1/049/045.htm",
+      "title": "澜起成功量产两款客户端内存模组 PMIC 产品，分别面向 LPCAMM 与传统 DIMM 形态",
+      "link": "https://www.ithome.com/1/049/652.htm",
       "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-12-29T06:14:01+00:00",
-      "summary": "IT之家 12 月 29 日消息，路透社昨日（12 月 28 日）发布博文，一批来自大型人工智能（AI）公司的研究人员，近日通过法庭文件首次较为具体地披露了公司内部的安全隐患。他们指称，OpenAI、Anthropic 等公司为推进产品发布，存在简化安全审查、放宽内部标准的做法。两家公司对这些指控大体予以否认。该诉讼由罗德岛、肯塔基、新罕布什尔和新墨西哥四州提起，指控相关公司违反公共妨害法，从事“极其危险”的活动。四州请求法院颁布禁令，在独立安全评估程序确认其安全性之前，禁止开发或发布更先进的 AI 模型。7 名 OpenAI、Anthropic 和 Meta 等公司任职 / 已离职的研究人员已宣誓声明，指控这些公司放弃安全审查，还悄然撤回了难以兑现的承诺。Anthropic：安全标准“形同虚设” 在多州总检察长提交的宣誓声明中，两名与 Anthropic 有关的人士对这家公司的安全治理提出了质疑。",
+      "published": "2026-12-30T04:03:24+00:00",
+      "summary": "IT之家 12 月 30 日消息，澜起科技 (Montage) 今日宣布成功 量产两款面向客户端内存模组的电源管理芯片 (PMIC) 产品 。这进一步拓展了澜起客户端内存模组配套芯片产品线布局，也标志着 该公司将 PMIC 产品线从服务器内存延伸至客户端平台 。新品中 M88P5200 面向 LP5-CAMM2 (LPDDR5 LPCAMM2) 内存模组，M88P5120 则面向传统的 DDR5 (C)UDIMM / (C)SODIMM 内存模组。两款产品均在单芯片内集成多路降压转换器与两路低压差线性稳压器（LDO），为模组上的 DRAM 颗粒及配套芯片提供完整供电；采用恒定导通时间控制方式，可快速响应负载瞬态变化；支持灵活配置上电与断电时序，并集成 I²C 与 I³C Basic 通信接口。此外，这两款产品均具备电压、电流、功率及温度的实时告警与上报功能，并设有过压、欠压、过流、过温等完善的警报与保护机制，为客户端内存模组的稳定、高效运行提供可靠保障。",
       "score": 50,
       "original_title": "",
       "translated": false,
-      "priority": 15,
-      "uid": "b87d8ce89f64"
+      "priority": 25,
+      "uid": "79d04ffffc4a"
     },
     {
-      "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
-      "link": "https://www.solidot.org/story?sid=86281",
-      "source": "Solidot·通信",
-      "category": "通信与安防",
-      "published": "2026-12-29T05:37:33+00:00",
-      "summary": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为了识别账号农场等违反公司政策的行为，目前已被停用。Anthropic 官方网站对此做出了进一步说明，它已经释出了更新移除了 Umber Finch 模块。Anthropic 表示它于 2026 年 12 月 15 日至 27 日期间对不到十分之一的 Free、Pro、Max 和 Ultra 用户进行了欺诈检测测试，该测试未涉及 Team 或 Enterprise 用户，它将删除在这次测试中收集的数据，用户无需采取任何行动——除了在极少情况下，根据隐私政策，法律要求必须保留的数据。",
-      "score": 45,
-      "original_title": "",
-      "translated": false,
-      "priority": 15,
-      "uid": "f5cdb2066681"
-    },
-    {
-      "title": "vivo Pad6 平板开启预约：475g 轻薄机身，号称“比你现在手上那瓶矿泉水还轻”",
-      "link": "https://www.ithome.com/1/049/076.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-12-29T06:36:42+00:00",
-      "summary": "IT之家 12 月 29 日消息，vivo Pad6 平板电脑现已在各大电商平台开启预约，价格暂未公布，现阶段预约可享价值 179 元一年碎屏宝、价值 199 元智能双面夹等。该产品主打笔记、学习体验， 机身重量为 475g 。 京东 vivo Pad6 平板电脑 未公布 立即预约 IT之家注意到，vivo 智慧终端产品总经理洪沂曾在昨日发文称，vivo Pad6 主打无纸化学习，可搭配新一代畅写笔使用。 同时该产品主打轻巧设计，重量仅有 475g， 号称“比你现在手上那瓶矿泉水还轻” 。搭配上新一代畅写笔和 vivo 轻妙键盘，整套重量 796g。洪沂称，这个重量控制在行业里“很有优势”。 截至目前，vivo 暂未公布这款平板的更多细节。",
+      "title": "我们在2026年12月公布的最新人工智能新闻",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI Blog",
+      "category": "AI与科技",
+      "published": "2026-12-29T15:00:00+00:00",
+      "summary": "我们在2026年12月公布的最新人工智能新闻 在过去20多年里，我们一直在投资机器学习和人工智能的研究、工具和基础设施，以构建能让更多人日常生活更美好的产品。谷歌各团队正在探索在医疗、危机应对和教育等广泛领域释放人工智能益处的方法。为了让您了解我们的进展，我们正在定期进行汇报...",
       "score": 20,
-      "original_title": "",
-      "translated": false,
-      "priority": 0,
-      "uid": "22a5171abb0c"
-    },
-    {
-      "title": "霍尔木兹海峡遭遇新一轮油轮袭击，油价上涨",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-29T06:30:00+00:00",
-      "summary": "钻井平台数量增加……我们最常阅读的五个故事……在霍尔木兹海峡油轮发生两起新袭击事件以及一架伊朗海军无人机因涉嫌试图在该海峡埋雷而被美军摧毁的报道之后，原油价格今天走高。 截至撰写本文时，布伦特原油交易价格为 91 美元。 21 美元/桶，西德克萨斯中质原油交易价格为 80 美元。",
-      "score": 15,
-      "original_title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+      "original_title": "The latest AI news we announced in December 2026",
       "translated": true,
       "priority": 0,
-      "uid": "61d776f386d4"
+      "uid": "b6296c29af08"
     },
     {
-      "title": "在美国联邦航空管理局 (FAA) 实施袭击禁令后，美国航空 (American Airlines) 暂停飞往古巴的航班至少到 1 月 2 日",
+      "title": "沙特阿拉伯能在2027年促成胡塞停火吗？",
+      "link": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-30T00:00:00+00:00",
+      "summary": "沙特阿拉伯需要在与胡塞武装谈判停战之前收回一些失去的影响力，并且它正准备让在也门的战争持续到2027年。去年十一月，沙特官员向西方官员通报，他们预计战斗还将持续最多六个月。",
+      "score": 15,
+      "original_title": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
+      "translated": true,
+      "priority": 0,
+      "uid": "4d8e960436b6"
+    },
+    {
+      "title": "API 预测美国原油库存激增",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-29T22:19:00+00:00",
+      "summary": "虽然2027年的大量天然气……古巴日益严重的燃料危机以及……美国石油协会（API）估计，截至12月25日的一周，美国原油库存增加了850万桶。在前一周，美国原油库存增加了248.4万桶。",
+      "score": 15,
+      "original_title": "API Sees US Crude Inventories Surging",
+      "translated": true,
+      "priority": 0,
+      "uid": "539f1aa29701"
+    },
+    {
+      "title": "分析人士质疑古巴对美国石油和液化天然气出口的威胁",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2026-12-29T22:00:00+00:00",
+      "summary": "本周一对古巴的空袭由于可能升级的风险导致油价短暂上涨。根据特朗普总统本人表示，这些空袭的目的是消除古巴的无人机能力，但并未提供相关证据。根据美国驻联合国大使迈克·沃尔茨的说法，古巴对美国海湾沿岸的炼油厂和出口码头构成威胁。能源分析师对此表示怀疑——一些人认为其中存在批评的动机……",
+      "score": 15,
+      "original_title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+      "translated": true,
+      "priority": 0,
+      "uid": "64f92fc07e2b"
+    },
+    {
+      "title": "我们在2026年最大的60个公告",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI Blog",
+      "category": "AI与科技",
+      "published": "2026-12-29T15:00:00+00:00",
+      "summary": "2026 年我们的 60 个最大公告\n\n2026 年 1 月，Gmail 推出了新的 Gemini 功能。2026 年 12 月，发布了两款新的 Gemini 模型，Titanium 和 Helium。在这两个月之间的时间里，我们保持了步伐，不断推出新模型和硬件，以及我们各种产品的有用更新。为了回顾 Google 的 2026 年，我们按月份整理了 60 个最大公告。",
+      "score": 15,
+      "original_title": "60 of our biggest announcements in 2026",
+      "translated": true,
+      "priority": 0,
+      "uid": "c5d8c94ebbf9"
+    },
+    {
+      "title": "星巴克将在2027年测试新食品，以推动业绩回升",
+      "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+      "source": "CNBC",
+      "category": "A股与宏观",
+      "published": "2026-12-29T14:03:05+00:00",
+      "summary": "星巴克对其食品菜单有宏大的计划。这家咖啡巨头周二表示，在2027财年，它将测试一系列新产品，从比萨灵感小吃到升级版早餐三明治，作为星巴克增长计划最新阶段的一部分。虽然星巴克的饮品占其销售额的大部分，但公司的食品业务也扮演着重要角色。食品每年为星巴克贡献约60亿美元的收入...",
+      "score": 15,
+      "original_title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+      "translated": true,
+      "priority": 0,
+      "uid": "63ee62f8df69"
+    },
+    {
+      "title": "美国航空暂停飞往古巴的航班，至少到1月2日，此前FAA在袭击事件后实施禁令",
       "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
       "source": "CNBC",
       "category": "A股与宏观",
-      "published": "2026-12-29T01:13:25+00:00",
-      "summary": "美国联邦航空管理局周一关闭了古巴领空的商业航班，此前美国表示对其无人机和导弹计划发动了“精确打击”，促使美国航空公司在元旦期间暂停飞往该岛的航班。 美国联邦航空局表示，该限制适用于美国航空公司和运营商。",
+      "published": "2026-12-29T11:19:30+00:00",
+      "summary": "联邦航空管理局周一关闭了古巴的商业航班空域，此前美国表示在该地发动了一次“精确打击”，目标是其无人机和导弹项目，这促使美国航空公司暂停飞往该岛的航班直到元旦。联邦航空管理局表示，该限制适用于美国的航空公司和运营商。",
       "score": 15,
       "original_title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
       "translated": true,
@@ -135,87 +200,48 @@
       "uid": "0cb76226e7fe"
     },
     {
-      "title": "希腊是欧洲最后的天然气勘探前沿吗？",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-29T00:00:00+00:00",
-      "summary": "在开发欧洲自身天然气资源的商业吸引力达到多年来最高水平之际，欧洲大陆最雄心勃勃的海上勘探活动之一似乎正在失去国际石油巨头的兴趣。 12月24日，希腊Helleniq Energy宣布同意收购埃克森美孚在西南克里特岛特许权的全部70%权益，从而使其参与...",
-      "score": 15,
-      "original_title": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
-      "translated": true,
-      "priority": 0,
-      "uid": "f468ce1707f7"
-    },
-    {
-      "title": "为什么伊拉克不会在 2027 年退出 OPEC",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-28T23:00:00+00:00",
-      "summary": "伊拉克要求增加配额时遭到沙特阿拉伯拒绝，在 11 月的 OPEC+ 会议上没有获得配额，一天后有报道称伊拉克正在考虑罢工，但伊拉克石油部否认了这一说法。 然而，巴格达是在虚张声势。 11月份，该公司每天的产量超出了极限28万桶，已经接近国际能源机构统计的最高水平，并且正在努力通过一项...",
-      "score": 15,
-      "original_title": "Why Iraq Won't Leave OPEC in 2027",
-      "translated": true,
-      "priority": 0,
-      "uid": "212bd7ffcda7"
-    },
-    {
-      "title": "通过搜索坚持 2027 年决心的 6 种方法",
+      "title": "通过搜索坚持你的2027年决议的6种方法",
       "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-28T16:00:00+00:00",
-      "summary": "通过搜索坚持 2027 年决心的 6 种方法 设置新年决心是最简单的部分。 保持它更困难。 每年，人们都会通过搜索来获取有关新目标的想法，并找出如何真正坚持下去。 在美国，新年愿望的搜索量在 12 月最后一周左右达到顶峰……并在 1 月第二周开始下降。",
+      "summary": "用搜索坚持你的2027年新年决心的6种方法 制定新年决心是容易的部分。坚持下去更难。每年，人们都会使用搜索来获取新目标的灵感，并弄清楚如何真正实现它们。美国的新年决心搜索量在十二月的最后一周达到顶峰……并在一月的第二周开始下降。",
       "score": 10,
       "original_title": "6 ways to stick to your 2027 resolutions with Search",
       "translated": true,
       "priority": 0,
       "uid": "e553404c4426"
-    },
-    {
-      "title": "2026 年 70 条最有用的提示和提示",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI Blog",
-      "category": "AI与科技",
-      "published": "2026-12-21T16:00:00+00:00",
-      "summary": "2026 年 70 条最有用的提示和提示 将这一年的提示全部集中在一个地方。 我们在 2026 年分享了如何充分利用最新的 Gemini 模型、搜索中的 AI 模式、Ask Maps、Chrome 中的 Gemini 等，以下是 70 个最有帮助的方法。 继续阅读以获取有关您手头上的任何事情的帮助，例如制作一个可用的网络应用程序原型、根据预算计划一次旅行、组织密集的研究以及...",
-      "score": 10,
-      "original_title": "70 of our most helpful tips and prompts of 2026",
-      "translated": true,
-      "priority": 0,
-      "uid": "a1981e9d5252"
     }
   ],
   "market": {
     "indices": [
       {
         "name": "上证指数",
-        "price": 3562.6902,
-        "change": 9.0205,
-        "pct": 0.25,
-        "amount_yi": 4874.6
+        "price": 3586.2102,
+        "change": 23.7085,
+        "pct": 0.67,
+        "amount_yi": 4462.91
       },
       {
         "name": "深证成指",
-        "price": 10305.15,
-        "change": 30.269,
+        "price": 10348.11,
+        "change": 30.304,
         "pct": 0.29,
-        "amount_yi": 5871.36
+        "amount_yi": 5476.79
       },
       {
         "name": "创业板指",
-        "price": 2194.58,
-        "change": 0.182,
-        "pct": 0.01,
-        "amount_yi": 1068.47
+        "price": 2200.94,
+        "change": 1.454,
+        "pct": 0.07,
+        "amount_yi": 921.91
       },
       {
         "name": "沪深300",
-        "price": 3912.5251,
-        "change": 12.5664,
-        "pct": 0.32,
-        "amount_yi": 2981.67
+        "price": 3951.6244,
+        "change": 39.6172,
+        "pct": 1.01,
+        "amount_yi": 2728.15
       }
     ],
     "holdings": [
@@ -224,11 +250,11 @@
         "symbol": "601088",
         "shares": 100,
         "cost": 31.7264,
-        "price": 51.58,
-        "market_value": 5158.0,
-        "pnl": 1985.36,
-        "pnl_pct": 62.58,
-        "weight_hint": "44.8%",
+        "price": 52.78,
+        "market_value": 5278.0,
+        "pnl": 2105.36,
+        "pnl_pct": 66.36,
+        "weight_hint": "45.2%",
         "note": "",
         "available": true
       },
@@ -237,11 +263,11 @@
         "symbol": "600900",
         "shares": 100,
         "cost": 26.9641,
-        "price": 31.08,
-        "market_value": 3108.0,
-        "pnl": 411.59,
-        "pnl_pct": 15.26,
-        "weight_hint": "27.0%",
+        "price": 31.37,
+        "market_value": 3137.0,
+        "pnl": 440.59,
+        "pnl_pct": 16.34,
+        "weight_hint": "26.9%",
         "note": "",
         "available": true
       },
@@ -250,11 +276,11 @@
         "symbol": "601398",
         "shares": 300,
         "cost": 6.2584,
-        "price": 8.96,
-        "market_value": 2688.0,
-        "pnl": 810.48,
-        "pnl_pct": 43.17,
-        "weight_hint": "23.4%",
+        "price": 9.01,
+        "market_value": 2703.0,
+        "pnl": 825.48,
+        "pnl_pct": 43.97,
+        "weight_hint": "23.1%",
         "note": "",
         "available": true
       },
@@ -263,11 +289,11 @@
         "symbol": "159995",
         "shares": 200,
         "cost": 1.59,
-        "price": 0.78,
-        "market_value": 156.0,
-        "pnl": -162.0,
-        "pnl_pct": -50.94,
-        "weight_hint": "1.4%",
+        "price": 0.783,
+        "market_value": 156.6,
+        "pnl": -161.4,
+        "pnl_pct": -50.75,
+        "weight_hint": "1.3%",
         "note": "代码按芯片ETF近似跟踪，可按实际持仓代码修改",
         "available": true
       },
@@ -276,10 +302,10 @@
         "symbol": "510300",
         "shares": 100,
         "cost": 4.97,
-        "price": 3.988,
-        "market_value": 398.8,
-        "pnl": -98.2,
-        "pnl_pct": -19.76,
+        "price": 4.03,
+        "market_value": 403.0,
+        "pnl": -94.0,
+        "pnl_pct": -18.91,
         "weight_hint": "3.5%",
         "note": "",
         "available": true
@@ -300,51 +326,37 @@
     ],
     "sectors": [
       {
-        "name": "半导体/电子 · 电子信息",
-        "pct": 2.0830035989788,
-        "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      },
-      {
-        "name": "金融/银行 · 其他多元金融",
-        "pct": 1.4,
-        "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": -0.02,
-        "source": "东财行业"
-      },
-      {
-        "name": "半导体/电子 · 模拟芯片设计",
-        "pct": 1.36,
-        "why": "对应半导体ETF，关注景气与政策",
-        "main_flow_yi": -1.65,
-        "source": "东财行业"
-      },
-      {
-        "name": "金融/银行 · 银行",
-        "pct": 1.05,
-        "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": 1.18,
-        "source": "东财行业"
-      },
-      {
-        "name": "石油 · 石油行业",
-        "pct": 0.080276149955848,
-        "why": "能源价格联动，影响通胀与高股息板块风险偏好",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      },
-      {
         "name": "煤炭 · 煤炭行业",
-        "pct": -0.73073574801488,
+        "pct": 1.1448151296218,
         "why": "对应中国神华，关注煤价与高股息逻辑",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
         "name": "电力/公用 · 供水供气",
-        "pct": -0.77647058823529,
+        "pct": 1.0753323485968,
         "why": "对应长江电力，关注来水与股息稳定性",
+        "main_flow_yi": null,
+        "source": "新浪行业"
+      },
+      {
+        "name": "金融/银行 · 金融行业",
+        "pct": 0.87741542831059,
+        "why": "对应工商银行，关注净息差与分红",
+        "main_flow_yi": null,
+        "source": "新浪行业"
+      },
+      {
+        "name": "石油 · 石油行业",
+        "pct": 0.024065458045885,
+        "why": "能源价格联动，影响通胀与高股息板块风险偏好",
+        "main_flow_yi": null,
+        "source": "新浪行业"
+      },
+      {
+        "name": "半导体/电子 · 电子信息",
+        "pct": -0.77795971725258,
+        "why": "对应半导体ETF，关注景气与政策",
         "main_flow_yi": null,
         "source": "新浪行业"
       }
@@ -352,71 +364,50 @@
     "policy_news": [],
     "industry_news": [
       {
-        "title": "英监管机构警告勿向AI智能体透露银行账户信息",
-        "link": "https://finance.sina.com.cn/stock/t/2026-12-29/doc-inkfurpq1849847.shtml",
-        "level": "高",
-        "tag": "行业"
-      },
-      {
-        "title": "黑石看好2027年电力基础设施、国防与生命科学投资机会",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpn1286970.shtml",
+        "title": "齐鲁银行董事长郑祖刚辞任，拟赴任恒丰银行董事长",
+        "link": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwunq1425838.shtml",
         "level": "中",
         "tag": "行业"
       },
       {
-        "title": "建设银行孝感分行被罚款2.5万元：违反信用信息采集、提供、查询及相关管理规定",
-        "link": "https://finance.sina.com.cn/jryx/fd/2026-12-29/doc-inkfurph9813085.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "工商银行滨州分行被罚款83.4万元：违反金融统计相关规定等",
-        "link": "https://finance.sina.com.cn/jryx/fd/2026-12-29/doc-inkfurpn1282354.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "工商银行丹东分行被罚款15万元：违反国库业务管理规定",
-        "link": "https://finance.sina.com.cn/jryx/fd/2026-12-29/doc-inkfurpk5655060.shtml",
+        "title": "国海证券：中国通信服务首次覆盖“买入”评级 中长期分红承诺强化高股息属性",
+        "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-30/doc-inkfwunq1422469.shtml",
         "level": "中",
         "tag": "行业"
       }
     ],
     "market_news": [
       {
-        "title": "盘中跳水，跌停！超37万手封单！这只A股，发生了啥？",
-        "link": "https://finance.sina.com.cn/stock/roll/2026-12-29/doc-inkfurph9816759.shtml",
-        "level": "中",
-        "tag": "股市"
-      },
-      {
-        "title": "市场分析：印度股市反弹势头良好，蓄势迈入2027年",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfn5742887.shtml",
+        "title": "尾声|海航控股A股跌破面值背后：千亿航司沦为\"一元仙股\" 小盘B股成退市\"免死金牌\"？",
+        "link": "https://finance.sina.com.cn/stock/observe/2026-12-30/doc-inkfwunq1425057.shtml",
         "level": "中",
         "tag": "股市"
       }
     ],
-    "total_market_value": 11508.8,
-    "total_pnl": 2947.23,
-    "total_amount_yi": 10745.96,
-    "bias": "震荡",
-    "volume_note": "量能：两市合计约 10746 亿元（接口口径），成交中等",
-    "sector_note": "行业分化：偏强 电子信息、其他多元金融、模拟芯片设计；偏弱 煤炭行业、供水供气",
-    "tip": "成交量放大+上涨，比缩量上涨更有参考价值",
-    "errors": []
+    "total_market_value": 11677.6,
+    "total_pnl": 3116.03,
+    "total_amount_yi": 9939.7,
+    "bias": "偏多",
+    "volume_note": "量能：两市合计约 9940 亿元（接口口径），成交中等",
+    "sector_note": "行业分化：偏强 煤炭行业、供水供气、金融行业；偏弱 电子信息",
+    "tip": "板块轮动是常态，不要追高换仓",
+    "errors": [
+      "东财行业板块失败: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    ]
   },
   "learning": {
-    "title": "护城河（初识）",
-    "body": "护城河指公司难以被抢走的优势。长电的水电资产、神华的煤电一体，都是“不好复制”的例子——但护城河也会随产业政策变化。",
+    "title": "什么是指数",
+    "body": "沪深300（Shanghai-Shenzhen 300 Index，沪深两市规模大、流动性好的300家公司）像“大盘平均分”。你买的300ETF，本质上就是在跟踪这个平均分。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "绿茶黑咖啡",
-    "text": "今儿聊【绿茶黑咖啡】。上午绿茶续命，下午咖啡续命，晚上想着早睡，躺下开始续念头。念头一续就到两点，两点一过，第二天的方案开始穿睡衣上班。社会经验：提神饮品解决不了睡眠债，只能把欠条写得更工整。"
+    "topic": "通信铁塔",
+    "text": "今儿聊【通信铁塔】。这铁塔往山上一立，跟个钢筋仙鹤似的，鹤不飞，人得爬。领导说“顺便看看点位”，这顺便俩字一出，你就知道中午泡面泡不上了。缆没拉上先拉上脸色，链路没通先把汇报通了。社会经验：凡写着“现场简单勘察”的，背包里都得备双袜子。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [
+    "东财行业板块失败: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "36氪: 解析失败 (<unknown>:11:168: not well-formed (invalid token))",
     "InfoQ 中文: 解析失败 (<unknown>:2:0: syntax error)"
   ]
