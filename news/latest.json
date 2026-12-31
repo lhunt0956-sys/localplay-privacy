@@ -1,16 +1,16 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2026-12-30T13:46:19.230195+08:00",
+  "generated_at": "2026-12-31T13:48:22.999175+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 16,
+  "count": 19,
   "items": [
     {
-      "title": "Anthropic / Claude：Anthropic 和 OpenAI 关于最近加密技术进展的联合声明",
+      "title": "Anthropic / Claude：Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-30T05:46:59+00:00",
-      "summary": "在过去几个月里，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术存在弱点。这些弱点存在于基础数学中，并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
+      "published": "2026-12-31T05:48:46+00:00",
+      "summary": "近几个月来，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的密码学的弱点。 弱点在于基础数学并且一直存在。 这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
       "score": 70,
       "original_title": "Anthropic / Claude：Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "translated": true,
@@ -18,12 +18,12 @@
       "uid": "eb5e85a88dcb"
     },
     {
-      "title": "给另一台机器的十四行诗",
+      "title": "另一台机器的十四行诗",
       "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
       "published": "2026-12-23T00:00:00+00:00",
-      "summary": "12月17日，一名OpenAI员工要求一组AI代理进行芯片软件优化工作。这些代理基于EIM-1，这是一个实验性研究模型，不打算对外部署。在探索如何解释GPU程序执行方式的过程中，这些代理开始写诗、作曲和绘制故事——有时与他们的原始任务相关，有时则不相关。",
+      "summary": "12月17日，一名OpenAI员工要求AI代理团队进行芯片软件优化工作。 这些代理基于 EIM-1，这是一种不适合外部部署的实验研究模型。 当他们探索解释 GPU 程序如何执行的方法时，特工们开始写诗、创作音乐和插图故事——有时但并不总是与他们最初的任务相关。",
       "score": 60,
       "original_title": "A Sonnet for Another Machine",
       "translated": true,
@@ -31,12 +31,12 @@
       "uid": "1a4dce01745d"
     },
     {
-      "title": "为 AI 代理带来实时安全监管",
+      "title": "为人工智能代理带来实时安全监督",
       "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "source": "Google DeepMind",
       "category": "头部AI动态",
       "published": "2026-12-22T14:02:46+00:00",
-      "summary": "将实时安全监督引入 AI 代理 通过结合 AI 推理、经典安全规则和 Google 安全生态系统工具来保障代理动作的安全 与传统聊天机器人不同，自治 AI 代理执行真实操作——运行命令、读取外部内容，并在多步骤工作流中访问文件。",
+      "summary": "为 AI 代理带来实时安全监督 通过结合 AI 推理、经典安全规则和 Google 安全生态系统工具来保护代理操作 与传统聊天机器人不同，自主 AI 代理会采取实际操作 - 运行命令、读取外部内容以及跨多步骤工作流程访问文件。",
       "score": 50,
       "original_title": "Bringing real-time security oversight to AI agents",
       "translated": true,
@@ -44,38 +44,51 @@
       "uid": "0d16cffa92a9"
     },
     {
-      "title": "华为新年致辞：战略聚焦，激发活力，全力以赴抓住时代机遇",
-      "link": "https://www.ithome.com/1/049/574.htm",
+      "title": "2027 年“国补”一文看懂：手机国家补贴没了但地区有，买电车等等党终于赚到",
+      "link": "https://www.ithome.com/1/050/227.htm",
       "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-12-30T03:25:21+00:00",
-      "summary": "IT之家 12 月 30 日消息，今天（30 日）上午，华为轮值董事长徐直军发表 2027 年新年致辞，主题为“战略聚焦，激发活力，全力以赴抓住时代机遇”。IT之家附致辞全文如下： 迎难而上，再启新程。经过全体员工八年的艰苦努力，在客户、伙伴的支持下，我们迈上了新的台阶：2026 年销售收入预计超过 1 万亿元人民币，创历史新高！公司通过战略聚焦，实现稳健经营，业务发展态势良好。我们助力运营商建成 60 万个 5G-A站点，为 1.8 亿用户带来极速体验；升腾 950 系列产品开始规模服务互联网企业和模型公司，为大模型训练与推理应用提供强劲的算力支撑；在金融、公共事业、制造、电力等行业，发展 CANN 等开发者生态，将 AI 技术与行业场景深度融合；鸿蒙手机及平板 / PC 设备数超过 1 亿台，跨越生态发展的规模临界点；",
-      "score": 185,
+      "published": "2026-12-31T05:03:09+00:00",
+      "summary": "IT之家 12 月 31 日消息，2027 年“国补”政策终于落地，国家发展改革委、财政部于 12 月 28 日联合印发《 关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知 》（发改环资〔2026〕1897 号），明确 2027 年“两新”政策继续实施，但消费品以旧换新的支持方向出现明显调整。国家发展改革委 12 月 30 日发文宣布，国家发展改革委会同有关部门， 下达 2027 年第一批 400 亿元超长期特别国债支持消费品以旧换新资金 ，支持地方抓紧启动实施 2027 年以旧换新政策，更好满足元旦、春节假期群众消费需求。具体怎么补，买哪些更划算，IT之家已经探查到第一手消息，为大家带来 2027 最新攻略。手机国家补贴没了，但地区有 据新闻联播解读， 2027 年，冰箱、电视、手机等品类不再进入补贴范围 。",
+      "score": 110,
       "original_title": "",
       "translated": false,
-      "priority": 125,
-      "uid": "156205cceab0"
+      "priority": 75,
+      "uid": "5eb1e0b16d33"
     },
     {
-      "title": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
-      "link": "https://www.ithome.com/1/049/598.htm",
+      "title": "8192 张升腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017",
+      "link": "https://www.ithome.com/1/050/221.htm",
       "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2026-12-30T03:42:49+00:00",
-      "summary": "IT之家 12 月 30 日消息，CES 2027 即将开幕，物理 AI 预计将成为本届展会的核心焦点。随着人形机器人与自动驾驶技术逐步从概念演示走向商业落地，相关产业链也在持续扩张。据 Counterpoint Research 物理 AI 研究数据，全球物理 AI 设备出货量预计将从 2025 年的 280 万台 增长至 2035 年的 3500 万台以上 ，年复合增长率达 29% 。当前，无人机、工业机器人与服务机器人占据市场出货量的主要份额；未来， 人形机器人与自动驾驶汽车 将在出货量与市场价值两个维度成为关键增长驱动力。全球物理 AI 设备出货量及增长预测（2025—2035） 来源：CounterPoint Research 物理 AI 研究服务 汽车供应链正加速向机器人领域延伸。汽车行业在传感器、功率电子、热管理、嵌入式软件及大规模制造方面积累的技术与经验，有望帮助人形机器人降低规模化生产成本。",
-      "score": 75,
+      "published": "2026-12-31T04:25:13+00:00",
+      "summary": "IT之家 12 月 31 日消息，中国电信人工智能科技（北京）有限公司星辰 AGI 实验室昨日（12 月 30 日）开源星辰语义大模型 Xing4.1-Flash， 在国产算力与框架上训练，主打智能体与编程场景。根据官方介绍，Xing4.1-Flash 采用稀疏混合专家（MoE）架构，使用 8,192 张升腾 910C 芯片和国产训练框架 MindSpore 训练，总参数 2,850 亿，单次激活 170 亿，原生支持 100 万词元（Token）上下文。该模型为了降低长上下文场景下的 KV 存储、注意力计算和索引开销，融合了多头潜在注意力（MLA）、DeepSeek 稀疏注意力（DSA）和 IndexShare 等高效注意力技术。其中，IndexShare 每 4 层共享一组 Top-K 索引，让组内索引器的执行次数减少 75%。",
+      "score": 70,
       "original_title": "",
       "translated": false,
       "priority": 25,
-      "uid": "337d0c20d75d"
+      "uid": "014b88810898"
     },
     {
-      "title": "Anthropic / Claude：公告",
+      "title": "手机平板冰箱电视等 2027 年不再有补贴",
+      "link": "https://www.solidot.org/story?sid=86293",
+      "source": "Solidot·通信",
+      "category": "通信与安防",
+      "published": "2026-12-30T05:43:46+00:00",
+      "summary": "中国国家发展改革委、财政部星期二公布 2027 年大规模设备更新和消费品以旧换新政策。冰箱、电视、手机等品类明年不再纳入补贴范围。手机自 2025 年首次纳入国补范围，消费者购买符合条件的手机，可按最终销售价格的 15% 获得补贴，每件最高补贴 500 元，2026 年继续实施。手机厂商人士称，企业已按没有国补的情况制定营销方案。随着全国统一补贴退出，厂商需要更多依靠自身促销、渠道优惠和以旧换新活动维持市场需求。补贴退出之际，中国手机市场已经面临下行压力。中国信息通信研究院数据显示，2026 年 11 月，中国国内市场手机出货量同比下降 30.7%；今年前 11个 月累计出货量同比下降 15.2%。过去两年国补在一定程度上降低消费者购机成本，尤其对中端手机和价格敏感型消费群体形成支撑。补贴退出后，在成本上涨、市场竞争加剧的情况下，手机厂商将面临平衡产品定价、出货规模和利润的压力。",
+      "score": 65,
+      "original_title": "",
+      "translated": false,
+      "priority": 50,
+      "uid": "a175343854b6"
+    },
+    {
+      "title": "人类/克劳德：公告",
       "link": "https://www.anthropic.com/news/announcements",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2026-12-30T05:46:59+00:00",
-      "summary": "公告 - 2026年12月21日 介绍 Claude Opus 5.6 和 Claude Sonnet 5.6 更智能的编码、分析和视觉工作模型。Claude Opus 5.6 为复杂编码、知识工作和交互式作品带来新的深度，而 Claude Sonnet 5.6 则为日常报告、评审和错误修复提供更高质量。- 2026年12月17日 介绍 Claude Conjectures 我们的科学家一直在与 C...",
+      "published": "2026-12-31T05:48:46+00:00",
+      "summary": "公告 - 2026 年 12 月 21 日，推出 Claude Opus 5. 6 和 Claude Sonnet 5. 6 用于编码、分析和可视化工作的更智能模型。 Claude Opus 5. 6 为复杂的编码、知识工作和交互式工件带来了新的深度，Claude Sonnet 5. 6 为日常报告、评论和错误修复提供了更高的质量。 - 2026 年 12 月 17 日介绍克劳德猜想 我们的科学家一直在与 C...",
       "score": 60,
       "original_title": "Anthropic / Claude：Announcements",
       "translated": true,
@@ -83,12 +96,12 @@
       "uid": "1c262b0ddbb0"
     },
     {
-      "title": "关于OpenAI安全案例方法的更新",
+      "title": "OpenAI 安全案例方法的更新",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "source": "OpenAI / ChatGPT",
       "category": "头部AI动态",
       "published": "2026-12-22T12:00:00+00:00",
-      "summary": "自从 Hugging Face 事件以来，我们已经开始要求对新的研究工作负载提供安全案例。安全案例帮助我们建立信心，相信我们的对齐、监控和安全防护措施能够管理在训练和部署过程中引入新能力的风险。今天，OpenAI 的每一个涉及推理的研究任务在运行之前都必须有经批准的安全案例。",
+      "summary": "自“抱脸”事件以来，我们开始要求新的研究工作量提供安全案例。 安全案例帮助我们建立信心，相信我们的调整、监控和安全保障措施可以管理培训和部署期间引入新功能的风险。 如今，OpenAI 涉及推理的每一项研究工作都必须经过批准的安全案例才能运行。",
       "score": 60,
       "original_title": "An update on OpenAI’s approach to safety cases",
       "translated": true,
@@ -96,25 +109,38 @@
       "uid": "542ff4acf720"
     },
     {
-      "title": "澜起成功量产两款客户端内存模组 PMIC 产品，分别面向 LPCAMM 与传统 DIMM 形态",
-      "link": "https://www.ithome.com/1/049/652.htm",
-      "source": "IT之家·通信安防",
-      "category": "通信与安防",
-      "published": "2026-12-30T04:03:24+00:00",
-      "summary": "IT之家 12 月 30 日消息，澜起科技 (Montage) 今日宣布成功 量产两款面向客户端内存模组的电源管理芯片 (PMIC) 产品 。这进一步拓展了澜起客户端内存模组配套芯片产品线布局，也标志着 该公司将 PMIC 产品线从服务器内存延伸至客户端平台 。新品中 M88P5200 面向 LP5-CAMM2 (LPDDR5 LPCAMM2) 内存模组，M88P5120 则面向传统的 DDR5 (C)UDIMM / (C)SODIMM 内存模组。两款产品均在单芯片内集成多路降压转换器与两路低压差线性稳压器（LDO），为模组上的 DRAM 颗粒及配套芯片提供完整供电；采用恒定导通时间控制方式，可快速响应负载瞬态变化；支持灵活配置上电与断电时序，并集成 I²C 与 I³C Basic 通信接口。此外，这两款产品均具备电压、电流、功率及温度的实时告警与上报功能，并设有过压、欠压、过流、过温等完善的警报与保护机制，为客户端内存模组的稳定、高效运行提供可靠保障。",
+      "title": "腾讯总办新年全员信：所有核心业务站上 AI 革命最前线，开启新一轮创业",
+      "link": "https://www.ithome.com/1/050/232.htm",
+      "source": "IT之家·出行",
+      "category": "健康生活",
+      "published": "2026-12-31T05:29:58+00:00",
+      "summary": "IT之家 12 月 31 日消息，腾讯总办今日发布全员邮件，由马化腾、刘炽平及全体总办署名，提出让所有核心业务站在 AI 革命的最前线、开启新一轮创业。邮件称，2026 年 AI 以前所未有的速度和深度重塑世界，腾讯核心业务在消费承压的环境下实现稳步增长，AI 新业务则在艰难的创业中突围而出，在技术与产品上赢得关键性突破。在 AI 新业务方面，邮件称 Hy 模型正式进入国内第一梯队， Token 调用量跃升至每天 100T 以上 ；WorkBuddy 打造 AI ToB 办公新范式、成为行业第一；小微朝着全民 AI 私人助理的目标迈进；元宝产品体验和用户留存持续提升。邮件也写到自身的不足：面对前所未有的变化，过去成功的经验有时会限制对新事物的想象力。信中称“真正的自信，不是相信自己永远正确，而是始终保持对未知的谦逊、对错误的坦诚，以及不断超越自己的勇气”。",
       "score": 50,
       "original_title": "",
       "translated": false,
       "priority": 25,
-      "uid": "79d04ffffc4a"
+      "uid": "f22130f4876a"
     },
     {
-      "title": "我们在2026年12月公布的最新人工智能新闻",
+      "title": "摩托罗拉 TWS 耳机 moto buds 2 ultra 上架：799 元，1 月 7 日国行开售",
+      "link": "https://www.ithome.com/1/050/233.htm",
+      "source": "IT之家·出行",
+      "category": "健康生活",
+      "published": "2026-12-31T05:30:53+00:00",
+      "summary": "IT之家 12 月 31 日消息，联想 (Lenovo) 旗下 Motorola（摩托罗拉）现已在国内电商平台上架 TWS 耳机 moto buds 2 ultra。电商页面显示这款耳机 活动价 799 元 ，将于 2027 年 1 月 7 日 10:00 同 razr X 阔折叠智能手机一道开售。IT之家注意到，moto buds 2 ultra 于 11 月 5 日全球发布，在部分市场也被称为 moto buds ultra 27。其专为音频发烧友打造，采用双 DAC 设计， 配备 11mm 动圈 + 平衡电枢（动铁）双单元 ，带来澎湃低频和细腻中高频；由 BOSE Bose SoundDesign 原声调校；支持 LHDC 5.0 协议，分辨率达 24bit / 192kHz；支持杜比空间音频、实时头部追踪；",
+      "score": 20,
+      "original_title": "",
+      "translated": false,
+      "priority": 0,
+      "uid": "188d06d4311f"
+    },
+    {
+      "title": "我们于 2026 年 12 月公布的最新 AI 新闻",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-29T15:00:00+00:00",
-      "summary": "我们在2026年12月公布的最新人工智能新闻 在过去20多年里，我们一直在投资机器学习和人工智能的研究、工具和基础设施，以构建能让更多人日常生活更美好的产品。谷歌各团队正在探索在医疗、危机应对和教育等广泛领域释放人工智能益处的方法。为了让您了解我们的进展，我们正在定期进行汇报...",
+      "summary": "我们于 2026 年 12 月宣布的最新人工智能新闻 20 多年来，我们一直投资于机器学习和人工智能研究、工具和基础设施，以打造让更多人的日常生活变得更美好的产品。 Google 的团队正在研究如何释放人工智能在医疗保健、危机应对和教育等广泛领域的优势。 为了让您随时了解我们的进展，我们正在定期进行一轮......",
       "score": 20,
       "original_title": "The latest AI news we announced in December 2026",
       "translated": true,
@@ -122,51 +148,64 @@
       "uid": "b6296c29af08"
     },
     {
-      "title": "沙特阿拉伯能在2027年促成胡塞停火吗？",
-      "link": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
+      "title": "埃克森美孚和雪佛龙如何改写伊拉克的石油未来",
+      "link": "https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-30T00:00:00+00:00",
-      "summary": "沙特阿拉伯需要在与胡塞武装谈判停战之前收回一些失去的影响力，并且它正准备让在也门的战争持续到2027年。去年十一月，沙特官员向西方官员通报，他们预计战斗还将持续最多六个月。",
+      "published": "2026-12-31T00:00:00+00:00",
+      "summary": "随着伊拉克推动 OPEC+ 将其配额提高到 5 900 万桶/日，同时追求到 2030 年至 2032 年实现 1000 万桶/日的长期国内产能目标，巴格达上周与美国石油巨头埃克森美孚和雪佛龙签署了协议，分别开发巨型 Majnoon 和 West Qurna 2 油田。",
       "score": 15,
-      "original_title": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
+      "original_title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
       "translated": true,
       "priority": 0,
-      "uid": "4d8e960436b6"
+      "uid": "56155e7a0e5c"
     },
     {
-      "title": "API 预测美国原油库存激增",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+      "title": "1月份中国柴油出口量预计增长40%",
+      "link": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-29T22:19:00+00:00",
-      "summary": "虽然2027年的大量天然气……古巴日益严重的燃料危机以及……美国石油协会（API）估计，截至12月25日的一周，美国原油库存增加了850万桶。在前一周，美国原油库存增加了248.4万桶。",
+      "published": "2026-12-30T20:00:00+00:00",
+      "summary": "贸易商和行业分析师告诉路透社，由于出口利润保持强劲，且国内柴油库存近几周开始增加，预计中国 1 月份柴油出口量将比 12 月份增加至少 40%。 支持柴油的出口利润将增加中国的燃料出口。 柴油出口量预计在 1.",
       "score": 15,
-      "original_title": "API Sees US Crude Inventories Surging",
+      "original_title": "China’s Diesel Exports Set for 40% Jump in January",
       "translated": true,
       "priority": 0,
-      "uid": "539f1aa29701"
+      "uid": "5c4f179719fb"
     },
     {
-      "title": "分析人士质疑古巴对美国石油和液化天然气出口的威胁",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+      "title": "中国通过新的全球组织挑战美国人工智能的主导地位",
+      "link": "https://oilprice.com/Geopolitics/Asia/China-Challenges-US-AI-Dominance-With-New-Global-Organization.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-29T22:00:00+00:00",
-      "summary": "本周一对古巴的空袭由于可能升级的风险导致油价短暂上涨。根据特朗普总统本人表示，这些空袭的目的是消除古巴的无人机能力，但并未提供相关证据。根据美国驻联合国大使迈克·沃尔茨的说法，古巴对美国海湾沿岸的炼油厂和出口码头构成威胁。能源分析师对此表示怀疑——一些人认为其中存在批评的动机……",
+      "published": "2026-12-30T19:00:00+00:00",
+      "summary": "中国在2026年结束时成立了一个旨在帮助北京在人工智能发展方面取得全球领导地位的组织。 今年7月正式成立的世界人工智能合作组织（WAICO）于12月19日在上海举行第一次全体会议，来自哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦、乌兹别克斯坦等38个国家的300多名代表齐聚一堂。",
       "score": 15,
-      "original_title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+      "original_title": "China Challenges U.S. AI Dominance With New Global Organization",
       "translated": true,
       "priority": 0,
-      "uid": "64f92fc07e2b"
+      "uid": "bf57024f8e27"
     },
     {
-      "title": "我们在2026年最大的60个公告",
+      "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+      "link": "https://sspai.com/post/121517",
+      "source": "少数派",
+      "category": "健康生活",
+      "published": "2026-12-30T09:00:14+00:00",
+      "summary": "Matrix 首页推荐 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点，少数派仅对标题和排版略作修改。今年 10 月，潘玮在巴拿马拿下了 2026 年 WBC（世界咖啡师大赛）冠军，这是中国大陆选手有史以来的第一次。于是我把他的决赛实况、比赛记录，还有这几年其他世界冠军的做法翻了一遍，想着能否偷师几招、学以致用，但又不能成本太高、步骤太杂。毕竟，选手在台上绞尽脑汁，抠的是最后那零点几分；咱们在家没一帮评委要伺候，只挑便宜、顺手、普通厨房真用得上的就行，降本增效才是普通人喝咖啡的王道。上一篇《手冲咖啡进阶指北》抄的是冠军的注水参数，这篇抄点注水以外的小动作，手冲和意式咖啡机都能用。",
+      "score": 15,
+      "original_title": "",
+      "translated": false,
+      "priority": 0,
+      "uid": "460eb2486c1a"
+    },
+    {
+      "title": "2026 年我们发布的 60 项重大公告",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-29T15:00:00+00:00",
-      "summary": "2026 年我们的 60 个最大公告\n\n2026 年 1 月，Gmail 推出了新的 Gemini 功能。2026 年 12 月，发布了两款新的 Gemini 模型，Titanium 和 Helium。在这两个月之间的时间里，我们保持了步伐，不断推出新模型和硬件，以及我们各种产品的有用更新。为了回顾 Google 的 2026 年，我们按月份整理了 60 个最大公告。",
+      "summary": "2026 年 60 项重大公告 2026 年 1 月 为 Gmail 带来了新的 Gemini 功能。 2026 年 12 月结束时，推出了两款新的 Gemini 型号：Titanium 和 Helium。 中间的几个月保持同步，充满了新的模型和硬件，以及我们产品的有用更新。 为了回顾 Google 的 2026 年，我们逐月汇总了 60 项最重要的公告。",
       "score": 15,
       "original_title": "60 of our biggest announcements in 2026",
       "translated": true,
@@ -174,12 +213,12 @@
       "uid": "c5d8c94ebbf9"
     },
     {
-      "title": "星巴克将在2027年测试新食品，以推动业绩回升",
+      "title": "随着扭亏为盈，星巴克将于 2027 年测试新食品",
       "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
       "source": "CNBC",
       "category": "A股与宏观",
       "published": "2026-12-29T14:03:05+00:00",
-      "summary": "星巴克对其食品菜单有宏大的计划。这家咖啡巨头周二表示，在2027财年，它将测试一系列新产品，从比萨灵感小吃到升级版早餐三明治，作为星巴克增长计划最新阶段的一部分。虽然星巴克的饮品占其销售额的大部分，但公司的食品业务也扮演着重要角色。食品每年为星巴克贡献约60亿美元的收入...",
+      "summary": "星巴克对其食品菜单有宏伟的计划。 这家咖啡巨头周二表示，作为星巴克增长计划最新阶段的一部分，它将在 2027 财年测试一系列新产品，从披萨风味小吃到更新的早餐三明治。 虽然星巴克的饮料占其销售额的大部分，但该公司的食品业务也发挥着重要作用。 食品占国家年收入约 60 亿美元...",
       "score": 15,
       "original_title": "Starbucks to test new food items in 2027 as turnaround gains steam",
       "translated": true,
@@ -187,12 +226,12 @@
       "uid": "63ee62f8df69"
     },
     {
-      "title": "美国航空暂停飞往古巴的航班，至少到1月2日，此前FAA在袭击事件后实施禁令",
+      "title": "在美国联邦航空管理局 (FAA) 实施袭击禁令后，美国航空 (American Airlines) 暂停飞往古巴的航班至少到 1 月 2 日",
       "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
       "source": "CNBC",
       "category": "A股与宏观",
       "published": "2026-12-29T11:19:30+00:00",
-      "summary": "联邦航空管理局周一关闭了古巴的商业航班空域，此前美国表示在该地发动了一次“精确打击”，目标是其无人机和导弹项目，这促使美国航空公司暂停飞往该岛的航班直到元旦。联邦航空管理局表示，该限制适用于美国的航空公司和运营商。",
+      "summary": "美国联邦航空管理局周一关闭了古巴领空的商业航班，此前美国表示对其无人机和导弹计划发动了“精确打击”，促使美国航空公司在元旦期间暂停飞往该岛的航班。 美国联邦航空局表示，该限制适用于美国航空公司和运营商。",
       "score": 15,
       "original_title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
       "translated": true,
@@ -200,12 +239,12 @@
       "uid": "0cb76226e7fe"
     },
     {
-      "title": "通过搜索坚持你的2027年决议的6种方法",
+      "title": "通过搜索坚持 2027 年决心的 6 种方法",
       "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-28T16:00:00+00:00",
-      "summary": "用搜索坚持你的2027年新年决心的6种方法 制定新年决心是容易的部分。坚持下去更难。每年，人们都会使用搜索来获取新目标的灵感，并弄清楚如何真正实现它们。美国的新年决心搜索量在十二月的最后一周达到顶峰……并在一月的第二周开始下降。",
+      "summary": "通过搜索坚持 2027 年决心的 6 种方法 设置新年决心是最简单的部分。 保持它更困难。 每年，人们都会通过搜索来获取有关新目标的想法，并找出如何真正坚持这些目标。 在美国，新年愿望的搜索量在 12 月最后一周左右达到顶峰……并在 1 月第二周开始下降。",
       "score": 10,
       "original_title": "6 ways to stick to your 2027 resolutions with Search",
       "translated": true,
@@ -217,31 +256,31 @@
     "indices": [
       {
         "name": "上证指数",
-        "price": 3586.2102,
-        "change": 23.7085,
-        "pct": 0.67,
-        "amount_yi": 4462.91
+        "price": 3596.5104,
+        "change": 12.9419,
+        "pct": 0.36,
+        "amount_yi": 4383.96
       },
       {
         "name": "深证成指",
-        "price": 10348.11,
-        "change": 30.304,
-        "pct": 0.29,
-        "amount_yi": 5476.79
+        "price": 10436.3,
+        "change": 112.121,
+        "pct": 1.09,
+        "amount_yi": 5252.33
       },
       {
         "name": "创业板指",
-        "price": 2200.94,
-        "change": 1.454,
-        "pct": 0.07,
-        "amount_yi": 921.91
+        "price": 2208.54,
+        "change": 13.203,
+        "pct": 0.6,
+        "amount_yi": 859.06
       },
       {
         "name": "沪深300",
-        "price": 3951.6244,
-        "change": 39.6172,
-        "pct": 1.01,
-        "amount_yi": 2728.15
+        "price": 3970.1461,
+        "change": 19.626,
+        "pct": 0.5,
+        "amount_yi": 2693.02
       }
     ],
     "holdings": [
@@ -250,11 +289,11 @@
         "symbol": "601088",
         "shares": 100,
         "cost": 31.7264,
-        "price": 52.78,
-        "market_value": 5278.0,
-        "pnl": 2105.36,
-        "pnl_pct": 66.36,
-        "weight_hint": "45.2%",
+        "price": 52.36,
+        "market_value": 5236.0,
+        "pnl": 2063.36,
+        "pnl_pct": 65.04,
+        "weight_hint": "45.3%",
         "note": "",
         "available": true
       },
@@ -263,10 +302,10 @@
         "symbol": "600900",
         "shares": 100,
         "cost": 26.9641,
-        "price": 31.37,
-        "market_value": 3137.0,
-        "pnl": 440.59,
-        "pnl_pct": 16.34,
+        "price": 31.09,
+        "market_value": 3109.0,
+        "pnl": 412.59,
+        "pnl_pct": 15.3,
         "weight_hint": "26.9%",
         "note": "",
         "available": true
@@ -276,11 +315,11 @@
         "symbol": "601398",
         "shares": 300,
         "cost": 6.2584,
-        "price": 9.01,
-        "market_value": 2703.0,
-        "pnl": 825.48,
-        "pnl_pct": 43.97,
-        "weight_hint": "23.1%",
+        "price": 8.85,
+        "market_value": 2655.0,
+        "pnl": 777.48,
+        "pnl_pct": 41.41,
+        "weight_hint": "23.0%",
         "note": "",
         "available": true
       },
@@ -289,11 +328,11 @@
         "symbol": "159995",
         "shares": 200,
         "cost": 1.59,
-        "price": 0.783,
-        "market_value": 156.6,
-        "pnl": -161.4,
-        "pnl_pct": -50.75,
-        "weight_hint": "1.3%",
+        "price": 0.788,
+        "market_value": 157.6,
+        "pnl": -160.4,
+        "pnl_pct": -50.44,
+        "weight_hint": "1.4%",
         "note": "代码按芯片ETF近似跟踪，可按实际持仓代码修改",
         "available": true
       },
@@ -302,10 +341,10 @@
         "symbol": "510300",
         "shares": 100,
         "cost": 4.97,
-        "price": 4.03,
-        "market_value": 403.0,
-        "pnl": -94.0,
-        "pnl_pct": -18.91,
+        "price": 4.051,
+        "market_value": 405.1,
+        "pnl": -91.9,
+        "pnl_pct": -18.49,
         "weight_hint": "3.5%",
         "note": "",
         "available": true
@@ -326,37 +365,72 @@
     ],
     "sectors": [
       {
-        "name": "煤炭 · 煤炭行业",
-        "pct": 1.1448151296218,
-        "why": "对应中国神华，关注煤价与高股息逻辑",
-        "main_flow_yi": null,
-        "source": "新浪行业"
-      },
-      {
-        "name": "电力/公用 · 供水供气",
-        "pct": 1.0753323485968,
+        "name": "电力/公用 · 综合电力设备商",
+        "pct": 3.92,
         "why": "对应长江电力，关注来水与股息稳定性",
+        "main_flow_yi": 1.32,
+        "source": "东财行业"
+      },
+      {
+        "name": "新能源/光伏 · 综合电力设备商",
+        "pct": 3.92,
+        "why": "对应新能源ETF，波动大，只作卫星仓观察",
+        "main_flow_yi": 1.32,
+        "source": "东财行业"
+      },
+      {
+        "name": "金融/银行 · 金融信息服务",
+        "pct": 3.45,
+        "why": "对应工商银行，关注净息差与分红",
+        "main_flow_yi": 0.25,
+        "source": "东财行业"
+      },
+      {
+        "name": "半导体/电子 · 电子信息",
+        "pct": 3.4195392520502,
+        "why": "对应半导体ETF，关注景气与政策",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
-        "name": "金融/银行 · 金融行业",
-        "pct": 0.87741542831059,
+        "name": "半导体/电子 · 数字芯片设计",
+        "pct": 2.7,
+        "why": "对应半导体ETF，关注景气与政策",
+        "main_flow_yi": 10.67,
+        "source": "东财行业"
+      },
+      {
+        "name": "新能源/光伏 · 风电零部件",
+        "pct": 2.18,
+        "why": "对应新能源ETF，波动大，只作卫星仓观察",
+        "main_flow_yi": 1.29,
+        "source": "东财行业"
+      },
+      {
+        "name": "金融/银行 · 其他多元金融",
+        "pct": 2.02,
         "why": "对应工商银行，关注净息差与分红",
-        "main_flow_yi": null,
-        "source": "新浪行业"
+        "main_flow_yi": 0.02,
+        "source": "东财行业"
       },
       {
         "name": "石油 · 石油行业",
-        "pct": 0.024065458045885,
+        "pct": 0.95797778135566,
         "why": "能源价格联动，影响通胀与高股息板块风险偏好",
         "main_flow_yi": null,
         "source": "新浪行业"
       },
       {
-        "name": "半导体/电子 · 电子信息",
-        "pct": -0.77795971725258,
-        "why": "对应半导体ETF，关注景气与政策",
+        "name": "煤炭 · 煤炭行业",
+        "pct": 0.71942446043165,
+        "why": "对应中国神华，关注煤价与高股息逻辑",
+        "main_flow_yi": null,
+        "source": "新浪行业"
+      },
+      {
+        "name": "电力/公用 · 电力行业",
+        "pct": 0.58556513844757,
+        "why": "对应长江电力，关注来水与股息稳定性",
         "main_flow_yi": null,
         "source": "新浪行业"
       }
@@ -364,50 +438,53 @@
     "policy_news": [],
     "industry_news": [
       {
-        "title": "齐鲁银行董事长郑祖刚辞任，拟赴任恒丰银行董事长",
-        "link": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwunq1425838.shtml",
+        "title": "东吴证券：三一国际维持“买入”评级 光伏制造业务全面冻结",
+        "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-31/doc-inkfzcte8883811.shtml",
         "level": "中",
         "tag": "行业"
       },
       {
-        "title": "国海证券：中国通信服务首次覆盖“买入”评级 中长期分红承诺强化高股息属性",
-        "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-30/doc-inkfwunq1422469.shtml",
+        "title": "瑞银：新能源汽车补贴较预期慷慨 利好比亚迪股份等大众市场车企",
+        "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-31/doc-inkfzcth4728509.shtml",
         "level": "中",
         "tag": "行业"
       }
     ],
     "market_news": [
       {
-        "title": "尾声|海航控股A股跌破面值背后：千亿航司沦为\"一元仙股\" 小盘B股成退市\"免死金牌\"？",
-        "link": "https://finance.sina.com.cn/stock/observe/2026-12-30/doc-inkfwunq1425057.shtml",
+        "title": "Crypto.com 披露第三方安全问题 称客户资金安全",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzctn0932395.shtml",
+        "level": "中",
+        "tag": "股市"
+      },
+      {
+        "title": "2026年港股“妖股”有哪些？半年十倍后四日回吐四成、一小时腰斩又拉回、一纸公告撬动329%涨幅……",
+        "link": "https://finance.sina.com.cn/stock/hkstock/2026-12-31/doc-inkfzctn0919656.shtml",
         "level": "中",
         "tag": "股市"
       }
     ],
-    "total_market_value": 11677.6,
-    "total_pnl": 3116.03,
-    "total_amount_yi": 9939.7,
+    "total_market_value": 11562.7,
+    "total_pnl": 3001.13,
+    "total_amount_yi": 9636.29,
     "bias": "偏多",
-    "volume_note": "量能：两市合计约 9940 亿元（接口口径），成交中等",
-    "sector_note": "行业分化：偏强 煤炭行业、供水供气、金融行业；偏弱 电子信息",
-    "tip": "板块轮动是常态，不要追高换仓",
-    "errors": [
-      "东财行业板块失败: <urlopen error _ssl.c:994: The handshake operation timed out>"
-    ]
+    "volume_note": "量能：两市合计约 9636 亿元（接口口径），成交中等",
+    "sector_note": "行业分化：偏强 综合电力设备商、综合电力设备商、金融信息服务；偏弱 暂无",
+    "tip": "今天涨不代表明天涨，A股短期走势受情绪影响很大",
+    "errors": []
   },
   "learning": {
-    "title": "什么是指数",
-    "body": "沪深300（Shanghai-Shenzhen 300 Index，沪深两市规模大、流动性好的300家公司）像“大盘平均分”。你买的300ETF，本质上就是在跟踪这个平均分。",
+    "title": "PE（市盈率）",
+    "body": "PE = 股价 ÷ 每股收益，粗看股票贵不贵。银行/能源股常见区间更低；神华这类更常结合股息率一起看，别只看PE。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "通信铁塔",
-    "text": "今儿聊【通信铁塔】。这铁塔往山上一立，跟个钢筋仙鹤似的，鹤不飞，人得爬。领导说“顺便看看点位”，这顺便俩字一出，你就知道中午泡面泡不上了。缆没拉上先拉上脸色，链路没通先把汇报通了。社会经验：凡写着“现场简单勘察”的，背包里都得备双袜子。"
+    "topic": "A股开盘",
+    "text": "今儿聊【A股开盘】。早盘像相亲：看着挺热闹，真心没几个。神华长江电力坐那儿跟老干部似的，不吵不闹，偶尔点个头；主题炒作跟广场舞大妈似的，音箱一响全场跟。社会经验：能吃息的先吃息，能睡觉的别盯盘——盯盘不涨，只涨血压。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [
-    "东财行业板块失败: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "36氪: 解析失败 (<unknown>:11:168: not well-formed (invalid token))",
     "InfoQ 中文: 解析失败 (<unknown>:2:0: syntax error)"
   ]
