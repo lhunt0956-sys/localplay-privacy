@@ -1,15 +1,15 @@
 {
   "title": "Hunt 每日简报",
-  "generated_at": "2027-01-01T14:09:54.498432+08:00",
+  "generated_at": "2027-01-02T13:38:28.639271+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 20,
+  "count": 18,
   "items": [
     {
       "title": "Anthropic / Claude：Anthropic 和 OpenAI 关于最近加密技术进展的联合声明",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2027-01-01T06:10:12+00:00",
+      "published": "2027-01-02T05:38:46+00:00",
       "summary": "在过去几个月里，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术存在弱点。这些弱点存在于基础数学中，并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
       "score": 70,
       "original_title": "Anthropic / Claude：Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -18,37 +18,24 @@
       "uid": "eb5e85a88dcb"
     },
     {
-      "title": "给另一台机器的十四行诗",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI / ChatGPT",
-      "category": "头部AI动态",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "12月17日，一名OpenAI员工要求一组AI代理进行芯片软件优化工作。这些代理基于EIM-1，这是一个实验性研究模型，不打算对外部署。在探索如何解释GPU程序执行方式的过程中，这些代理开始写诗、作曲和绘制故事——有时与他们的原始任务相关，有时则不相关。",
-      "score": 60,
-      "original_title": "A Sonnet for Another Machine",
-      "translated": true,
-      "priority": 0,
-      "uid": "1a4dce01745d"
-    },
-    {
-      "title": "为 AI 代理带来实时安全监管",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "title": "专用的双子座密码分析保护",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "source": "Google DeepMind",
       "category": "头部AI动态",
-      "published": "2026-12-22T14:02:46+00:00",
-      "summary": "将实时安全监督引入 AI 代理 通过结合 AI 推理、经典安全规则和 Google 安全生态系统工具来保障代理动作 与传统聊天机器人不同，自治 AI 代理会执行实际操作——运行命令、读取外部内容，并在多步骤工作流中访问文件。",
-      "score": 50,
-      "original_title": "Bringing real-time security oversight to AI agents",
+      "published": "2026-12-27T14:50:31+00:00",
+      "summary": "专门的密码分析保护用于双子座，防止双子座被用于破解广泛使用的加密方案。现代密码学支撑着互联网的安全，保护从私人通信和金融系统到软件更新与云基础设施的一切。",
+      "score": 45,
+      "original_title": "Dedicated cryptanalysis safeguards for Gemini",
       "translated": true,
       "priority": 0,
-      "uid": "0d16cffa92a9"
+      "uid": "02aaa5108daa"
     },
     {
       "title": "Anthropic / Claude：公告",
       "link": "https://www.anthropic.com/news/announcements",
       "source": "Anthropic / Claude",
       "category": "头部AI动态",
-      "published": "2027-01-01T06:10:12+00:00",
+      "published": "2027-01-02T05:38:46+00:00",
       "summary": "公告 - 2026年12月21日 介绍 Claude Opus 5.6 和 Claude Sonnet 5.6 更智能的编码、分析和视觉工作模型。Claude Opus 5.6 为复杂编码、知识工作和交互式作品带来新的深度，而 Claude Sonnet 5.6 则为日常报告、评审和漏洞修复提供更高质量。 - 2026年12月17日 介绍 Claude Conjectures 我们的科学家一直在与 C...",
       "score": 60,
       "original_title": "Anthropic / Claude：Announcements",
@@ -57,82 +44,82 @@
       "uid": "1c262b0ddbb0"
     },
     {
-      "title": "关于OpenAI安全案例方法的更新",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI / ChatGPT",
-      "category": "头部AI动态",
-      "published": "2026-12-22T12:00:00+00:00",
-      "summary": "自从 Hugging Face 事件以来，我们已经开始要求对新的研究工作负载提供安全案例。安全案例帮助我们建立信心，相信我们的对齐、监控和安全防护措施能够管理在训练和部署过程中引入新能力的风险。今天，OpenAI 的每一个涉及推理的研究任务在运行之前都必须有经批准的安全案例。",
-      "score": 60,
-      "original_title": "An update on OpenAI’s approach to safety cases",
-      "translated": true,
-      "priority": 0,
-      "uid": "542ff4acf720"
-    },
-    {
-      "title": "东风本田 2026 年累计销量超 22 万辆，12 月销量 19851 辆环比增长 49.8%",
-      "link": "https://www.ithome.com/1/050/718.htm",
+      "title": "小程序购物“维权难”？三部门印发合规经营指引，要求平台设置便捷投诉渠道",
+      "link": "https://www.ithome.com/1/050/884.htm",
       "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2027-01-01T03:05:09+00:00",
-      "summary": "IT之家 1 月 1 日消息，东风本田今日官宣，2026 年全系终端累计销量 220,378 辆； 2026 年 12 月全系累计销量 19,851 辆，环比增长 49.8% 。 IT之家注意到，东风本田官方 2026 年 12 月 18 日发文披露， 原岚图汽车董事长卢放出任东风本田董事长 。 据未来汽车 Daily 消息，东风本田在卢放的牵头下， 内部正在筹划关于产品、流程以及决策权的多项变革 。报道称，东风本田针对 2027-2029 年的新能源转型， 规划了三款全新车型 ，分别为 MPV、SUV 和轿车车型，三款车型均挂本田的“H 标识”，并搭载 800V 高压平台和 5C 超充，并且在智能座舱和智能驾驶上， 同步引入华为和 Momenta 方案 。 相关阅读： 《 2026 年全年及 12 月汽车销量 / 交付汇总 》 2026 年 12 月汽车销量榜",
-      "score": 55,
-      "original_title": "",
-      "translated": false,
-      "priority": 25,
-      "uid": "3580babbcd08"
-    },
-    {
-      "title": "2999 → 2369 元：苹果 Apple Watch S12 手表京东自营再补 3 天",
-      "link": "https://www.ithome.com/1/050/739.htm",
-      "source": "IT之家·出行",
-      "category": "健康生活",
-      "published": "2027-01-01T04:59:15+00:00",
-      "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 42mm 定价 2999 元，46mm 定价 3399 元。 今日京东自营再续补 3 天，各款低至： 京东 Apple Watch Series 12 GPS 款 42 毫米 国补后 2369 元 领 350 元券 京东 Apple Watch Series 12 GPS 款 46 毫米 国补后 2728 元 领 350 元券 Apple Watch Series 12 搭载全新健康感测系统和 S11 芯片，采用更大面积的光学心率传感器，可实现全天每 5 秒一次的心率测量，其心率变异性（HRV）的测量频率较上一代提升最高 24 倍。 基于新的健康感测数据，Series 12 引入了“准备状态”评分功能，通过分析近期活动量、训练负荷、生命体征和睡眠评分，以 0 至 10 分的数值呈现用户的身体恢复状态，并提供“需要恢复”“适度调整”“准备就绪”等建议。",
+      "published": "2027-01-02T02:48:25+00:00",
+      "summary": "IT之家 1 月 2 日消息，今天（2 日）上午，据央视新闻报道，市场监管总局、税务总局、国家网信办联合印发 《网络交易小程序平台合规经营指引》 （以下简称《指引》）， 为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。《指引》根据《中华人民共和国电子商务法》《中华人民共和国消费者权益保护法》《网络交易监督管理办法》《网络交易平台规则监督管理办法》等有关规定，对网络交易小程序平台经营者提出具体合规要求，指导平台建立健全管理制度，落实主体责任，维护网络交易市场秩序。一是落实小程序平台资质信息审核责任，要求小程序平台经营者 对进入平台的网络交易小程序经营者真实信息进行审核 ，并 至少每六个月 更新核验，对于未依法取得行政许可的经营活动，平台不得为其提供相应服务；二是推动建立小程序平台检查监控制度，特别是对于 经营类目风险较高、信用状况较差 的网络交易小程序经营者，引导小程序平台 提高其检查监控比例或频次 ，加大风险防控力度，以保障交易安全；",
       "score": 50,
       "original_title": "",
       "translated": false,
-      "priority": 25,
-      "uid": "cfcdca3a0c63"
+      "priority": 35,
+      "uid": "64742ac9c358"
     },
     {
-      "title": "2026 年全年及 12 月汽车销量 / 交付汇总：蔚来超 40 万辆创历史新高（实时更新）",
+      "title": "2026 年全年及 12 月汽车销量 / 交付汇总：比亚迪 460 万辆、上汽 451 万辆、吉利 312 万辆（实时更新）",
       "link": "https://www.ithome.com/1/050/695.htm",
       "source": "IT之家·出行",
       "category": "健康生活",
       "published": "2027-01-01T01:32:06+00:00",
-      "summary": "IT之家 1 月 1 日消息，2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。上汽通用五菱： 全年销量 1,570,066 台，其中新能源 979,385 台，海外出口年销 41.7 万台 / 套。上汽乘用车 ：2026 年全年销量超 123.9 万辆，累计同比增长近 40%。2026 年 MG 品牌全球累计销量突破 111 万辆。零跑汽车： 超额达成年度百万目标，全球交付 1,003,337 辆，同比增长超 68%；海外出口超 24 万辆。广汽丰田 ：2026 年销量 660,106 辆，铂智品牌全年交付 118,236 辆，占比达 17.长安启源 ：2026 年全球销量突破 50 万辆，达到 509,829 辆，AQ 系列同比增长 141%。",
+      "summary": "IT之家 1 月 1 日消息，2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。比亚迪 ：2026 年全年销售 4605774 辆同比增长 0.073%，其中乘用车销售 4531885 辆，乘用车及皮卡海外销售 1852552 辆同比增长 76.上汽集团 ：2026 年全年销售整车 451.3 万辆，自主品牌销量占比超过七成，新能源车销量 221.9 万辆同比增长超 35%，海外市场销售 164.5 万辆同比增长超 53%。吉利汽车集团 ：2026 年全年累计销量 3120533 辆创历史新高，同比增长 3%；同期海外出口累计 1080242 辆，同比增长 157%；新能源累计销量 1959603 辆，同比增长 16%，两项均创历史新高。",
       "score": 50,
       "original_title": "",
       "translated": false,
       "priority": 25,
-      "uid": "a17de3a58c66"
+      "uid": "e6ee0c324280"
     },
     {
-      "title": "NSA验证ECC、DSA和Diffie-Hellman加密技术存在缺陷",
-      "link": "https://www.solidot.org/story?sid=86304",
-      "source": "Solidot·通信",
-      "category": "通信与安防",
-      "published": "2026-12-31T08:18:49+00:00",
-      "summary": "美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、国家安全局（NSA）、网络安全与基础设施安全局（CISA）以及国家标准与技术研究院（NIST）五个美国联邦机构发表联合声明，称 AI 实验室分享了对现有公钥加密体系构成风险的新发现，呼吁加快过渡到后量子加密技术。声明列出了存在弱点需要加快更换的加密技术名单，其中包括：DSA（Digital Signature Algorithm），已弃用的 Diffie-Hellman（DH）参数组（如 IKE 第 22、23 和 24 组），除 P-384 或 P-521 之外的 ECC 密码学如 EC DH P-256、EC DSA P-256 或 Ed25519。其中椭圆曲线 ECC 加密技术的影响范围最为广泛，P-256 是很多 TLS 连接和数字证书的基础，Ed25519 则常用于 SSH 密钥和软件签名。",
-      "score": 25,
-      "original_title": "NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点",
-      "translated": true,
-      "priority": 0,
-      "uid": "f1b170c4b1a5"
-    },
-    {
-      "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
-      "link": "https://www.ithome.com/1/050/732.htm",
+      "title": "艾利和推出 AK HC5 便携 USB-C 解码小尾巴：搭 AK4499EX DAC，3399 元",
+      "link": "https://www.ithome.com/1/050/938.htm",
       "source": "IT之家·通信安防",
       "category": "通信与安防",
-      "published": "2027-01-01T04:15:45+00:00",
-      "summary": "IT之家 1 月 1 日消息，天钡 (AOOSTAR) 现已启动 AI 迷你主机 NEX S 的预售。其基于非 \"PRO\" 的 AMD 锐龙 AI Max+ 495 处理器，配备 192GB LPDDR5X-8533 内存、2TB PCIe Gen4 存储，预售价 39,999 元。 NEX S 三维 195×150×85 (mm)， 体积约 2.5L ；拥有 CNC 工艺全金属铝合金一体机身，内置 3 热管 3 风扇冰山 4.0 散热系统；外置电源， 本体质量约 2kg 。 该机型内部具备 3 个 M.2 2280 (PCIe Gen4 ×4) M.2 插槽，搭载 Wi-Fi 7 无线网卡。其前方提供 1 个 USB-C 40Gbps、麦克风；后方提供 1 个 USB-C 40Gbps、3 个 USB-A 10Gbps、1 个 USB-A 480Mbps、HDMI 2.1、DisplayPort 2.1、 10GbE RJ-45 、2.5GbE RJ-45、音频插孔。 京东 天钡 NEX S 迷你主机 39999 元 直达链接",
-      "score": 20,
+      "published": "2027-01-02T05:08:06+00:00",
+      "summary": "IT之家 1 月 2 日消息，艾利和现已在京东上架 AK HC5 便携式 USB-C 解码小尾巴，其支持 UAC 2.0 传输协议，配备 AK4499EX DAC， 定价为 3399 元 。京东 艾利和 AK HC5 解码耳放小尾巴 3399 元 直达链接 AK HC5 采用铝制机身，提机身尺寸为 32 x 64.3 x 16mm，重量约为 46g。机身正面配备一块 1.62 英寸 OLED 显示屏，可直观显示当前音量、采样率及功能设置信息；产品侧面设有滚轮式 150 级音量旋钮与实体按键，配备 3.5mm 非平衡与 4.4mm 平衡（仅支持 5 极）双耳机输出接口。规格方面，AK HC5 搭载 AKM AK4191EQ 数字处理器与 AK4499EX DAC 芯片，解码码率支持最高 PCM 768kHz（32bit）以及原生 DSD512（22.",
+      "score": 45,
+      "original_title": "",
+      "translated": false,
+      "priority": 25,
+      "uid": "a9fe81692f60"
+    },
+    {
+      "title": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意",
+      "link": "https://www.ithome.com/1/050/935.htm",
+      "source": "IT之家·通信安防",
+      "category": "通信与安防",
+      "published": "2027-01-02T04:40:45+00:00",
+      "summary": "IT之家 1 月 2 日消息，据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至 对外提供 AI 模型和算力服务 。▲ 图源阿达尼集团官网 当地时间 1 月 1 日，阿达尼在 X 平台透露，另外四大布局方向分别是 可再生能源与电池储能、核电、铝业和飞机制造 。阿达尼集团此前承诺斥资 1,000 亿美元 （IT之家注：现汇率约合 6,679.5 亿元人民币） ，到 2035 年建成 总容量达 5GW 的绿电数据中心 。对于身为亚洲第二大富豪、印度首富的阿达尼而言，进军 AI 服务领域也符合他 走出传统基建领域、推动集团业务多元化 的构想。随着在美国的法律纠纷得到解决，集团海外融资更加便利，扩张计划也随之提速。",
+      "score": 25,
       "original_title": "",
       "translated": false,
       "priority": 0,
-      "uid": "a1863a2d87a9"
+      "uid": "dce9be484fb4"
+    },
+    {
+      "title": "Anthropic表示其“无意中”将聊天和位置信息发送给第三方",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "category": "头部AI动态",
+      "published": "2027-01-01T16:56:47+00:00",
+      "summary": "Anthropic表示，它在超过两年的时间里“无意中”将Claude聊天标题和位置信息发送给第三方欺诈防范平台Sift。在周五的一次更新中，Anthropic写道，“Sift并不需要所有这些数据，我们不应该发送这些数据，”此前Axios和Business Insider报道称。Sift的网站显示，它",
+      "score": 25,
+      "original_title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "translated": true,
+      "priority": 0,
+      "uid": "2f135a6bb263"
+    },
+    {
+      "title": "如何让 Google 文档中的 AI 弹出窗口消失",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "category": "头部AI动态",
+      "published": "2026-12-30T15:27:00+00:00",
+      "summary": "这事发生在我身上：我打开一个 Google 文档准备写一篇文章，结果立刻弹出一个文本框，邀请我“使用 Gemini 写作”。我寻找某个按钮想要把这显眼的 AI 界面关掉，但找不到。这让我很生气。现在，我不是在写我本应该写的文章，而是在写如何把 AI 弹窗从你的 Google 文档屏幕上去掉。",
+      "score": 25,
+      "original_title": "How to get the AI pop-ups in your Google Docs to go away",
+      "translated": true,
+      "priority": 0,
+      "uid": "d63787d20158"
     },
     {
       "title": "我们在2026年12月公布的最新人工智能新闻",
@@ -140,7 +127,7 @@
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-29T15:00:00+00:00",
-      "summary": "我们在2026年12月公布的最新人工智能新闻 20多年来，我们一直在机器学习和人工智能研究、工具及基础设施上进行投资，以构建能让更多人日常生活更美好的产品。谷歌各团队正在探索在医疗、危机应对和教育等广泛领域释放人工智能益处的方法。为了让您了解我们的进展，我们正在定期进行汇报...",
+      "summary": "我们在2026年12月公布的最新人工智能新闻 在过去20多年里，我们一直在投资机器学习和人工智能的研究、工具和基础设施，以构建能让更多人日常生活更美好的产品。谷歌各团队正在探索在医疗、危机应对和教育等广泛领域释放人工智能益处的方法。为了让您了解我们的进展，我们正在定期进行汇报...",
       "score": 20,
       "original_title": "The latest AI news we announced in December 2026",
       "translated": true,
@@ -148,30 +135,56 @@
       "uid": "b6296c29af08"
     },
     {
-      "title": "利比亚石油复苏面临信心危机",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2027-01-01T00:00:00+00:00",
-      "summary": "利比亚拥有非洲最大的已探明原油储量和仍有大量未勘探的地区，仍然是非洲石油和天然气勘探最有前景的前沿之一。2月份的许可轮（于2025年初启动，为17年来的第一次）取得了有限的成功。数十家符合条件的公司未参与拍卖，在提供的20个区块中，塞尔特盆地只有5个区块找到买家。",
+      "title": "叫上 5 个好友一起闯罪城，《GTA: VCS》民间 PC 版迎来免费联机 MOD",
+      "link": "https://www.ithome.com/1/050/890.htm",
+      "source": "IT之家·出行",
+      "category": "健康生活",
+      "published": "2027-01-02T03:26:16+00:00",
+      "summary": "IT之家 1 月 2 日消息，《GTA：罪恶都市传奇（VCS）》迎来全新玩家自制模组 VCS Multiplayer，支持 2 至 6 名玩家在 PC 上联机通关全部剧情 ，还带回了曾经由 PSP 独占的 10 种多人模式。该模组仅适用于 玩家自行移植的非官方 PC 版 ，首个版本也明确标注为测试版。《GTA：罪恶都市传奇》此前全平台均不支持多人合作游玩剧情，模组作者 Cavalier 推出的免费模组 VCS Multiplayer 填补了这一空白，最多可容纳 6 人在线游玩。IT之家附链接： https://github.com/Karimov-Akbar/vcs-multiplayer VCS Multiplayer 于去年 12 月 31 日登陆 GitHub，首发版本号为 0.0，适配玩家社区打造的《罪恶都市传奇 20 周年纪念版》，即 2006 年 PSP 原作的原生 PC 移植版。",
       "score": 15,
-      "original_title": "Libya’s Oil Revival Faces a Crisis of Confidence",
-      "translated": true,
+      "original_title": "",
+      "translated": false,
       "priority": 0,
-      "uid": "fcbfef79c3e1"
+      "uid": "83eebd968c7d"
     },
     {
-      "title": "特朗普提出的50%关税威胁北美汽车工业",
-      "link": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
+      "title": "古巴的关键矿产在美国打击后受到审查",
+      "link": "https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html",
       "source": "OilPrice",
       "category": "能源与电力",
-      "published": "2026-12-31T22:00:00+00:00",
-      "summary": "根据CBC报道，汽车行业领导者正与加拿大同行一起警告称，总统唐纳德·特朗普提议的关税增加可能严重扰乱两国边境的制造业。特朗普在八月威胁要将加拿大车辆、汽车零部件和钢铁的进口关税加倍至50%，自一月起生效。然而，白宫尚未发布正式命令，也未明确是否存在...",
+      "published": "2027-01-01T23:00:00+00:00",
+      "summary": "对古巴的打击使古巴与中国在关键矿产和能源方面的贸易成为关注焦点，分析人士质疑古巴的钴和镍矿床是否可能在特朗普政府决定攻击哈瓦那的海军造船厂和军事设施中起了作用。美国总统唐纳德·特朗普在周一的打击行动后表示，他希望看到“理想情况下，一个自由的古巴，这就是这一切的核心。”",
       "score": 15,
-      "original_title": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+      "original_title": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike",
       "translated": true,
       "priority": 0,
-      "uid": "6832d34417d7"
+      "uid": "fcc2a1eee128"
+    },
+    {
+      "title": "民主党人准备挑战特朗普对美国外交政策的控制",
+      "link": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2027-01-01T22:00:00+00:00",
+      "summary": "当第120届美国国会于1月3日宣誓就职时，民主党将掌控两院，他们在众议院的多数席位是几十年来最多的，参议院的多数席位是自2009年以来最多的，这将在华盛顿日益激烈的关于唐纳德·特朗普总统外交和防务政策的辩论中开启一个新的战线。",
+      "score": 15,
+      "original_title": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
+      "translated": true,
+      "priority": 0,
+      "uid": "24e0eddab8fa"
+    },
+    {
+      "title": "墨西哥在多年石油和天然气主导之后押注数十亿美元于可再生能源",
+      "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+      "source": "OilPrice",
+      "category": "能源与电力",
+      "published": "2027-01-01T18:00:00+00:00",
+      "summary": "墨西哥正在走上扩大可再生能源容量的正轨，但在过去几年主要专注于石油和天然气开发之后，这个拉丁美洲国家现在在清洁能源方面正努力追赶其他几个国家。然而，最近的政策变化和重新投资可能有助于加速这一转型，前提是电网基础设施和监管确定性能够跟上增长的步伐...",
+      "score": 15,
+      "original_title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+      "translated": true,
+      "priority": 0,
+      "uid": "92dd0d363a10"
     },
     {
       "title": "FAA与人工智能公司Air Space Intelligence达成潜在股权交易",
@@ -187,19 +200,6 @@
       "uid": "afddc78087f6"
     },
     {
-      "title": "中亚在能源危机加剧之际吸引全球投资者",
-      "link": "https://oilprice.com/Energy/Energy-General/Central-Asia-Courts-Global-Investors-as-Its-Energy-Crisis-Deepens.html",
-      "source": "OilPrice",
-      "category": "能源与电力",
-      "published": "2026-12-31T16:00:00+00:00",
-      "summary": "乌兹别克斯坦日益增长的国际形象与其许多公民在国内面临的经济困境形成鲜明对比。整个2026年，国家电视台和社交媒体上充斥着总统沙夫卡特·米尔济约耶夫及其长女赛达·米尔济约耶娃与全球权力经纪人交往的画面。八月份，米尔济约耶夫在比什凯克会见了中国国家主席习近平。",
-      "score": 15,
-      "original_title": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
-      "translated": true,
-      "priority": 0,
-      "uid": "b9eca25e983a"
-    },
-    {
       "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
       "link": "https://sspai.com/post/121517",
       "source": "少数派",
@@ -213,7 +213,7 @@
       "uid": "460eb2486c1a"
     },
     {
-      "title": "我们在2026年最大的60个公告",
+      "title": "我们在2026年最大的60项公告",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
       "source": "Google AI Blog",
       "category": "AI与科技",
@@ -226,38 +226,12 @@
       "uid": "c5d8c94ebbf9"
     },
     {
-      "title": "星巴克将在2027年测试新食品，以推动业绩回升",
-      "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-      "source": "CNBC",
-      "category": "A股与宏观",
-      "published": "2026-12-29T14:03:05+00:00",
-      "summary": "星巴克对其食品菜单有宏大的计划。这家咖啡巨头周二表示，在2027财年，它将测试一系列新的餐饮产品，从比萨灵感的小吃到升级版早餐三明治，作为星巴克增长计划最新阶段的一部分。虽然星巴克的饮品占据了大部分销售额，但公司的食品业务也起着重要作用。食品业务为星巴克每年的收入贡献约60亿美元。",
-      "score": 15,
-      "original_title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-      "translated": true,
-      "priority": 0,
-      "uid": "63ee62f8df69"
-    },
-    {
-      "title": "美国航空暂停飞往古巴的航班，至少到1月2日，此前FAA在袭击事件后实施禁令",
-      "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "source": "CNBC",
-      "category": "A股与宏观",
-      "published": "2026-12-29T11:19:30+00:00",
-      "summary": "联邦航空管理局周一关闭了古巴的商业航班空域，此前美国表示在该地发动了一次“精确打击”，目标是其无人机和导弹项目，这促使美国航空公司暂停飞往该岛的航班直到元旦。联邦航空管理局表示，该限制适用于美国的航空公司和运营商。",
-      "score": 15,
-      "original_title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-      "translated": true,
-      "priority": 0,
-      "uid": "0cb76226e7fe"
-    },
-    {
       "title": "通过搜索坚持你的2027年决议的6种方法",
       "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "source": "Google AI Blog",
       "category": "AI与科技",
       "published": "2026-12-28T16:00:00+00:00",
-      "summary": "用搜索坚持你的2027年新年决心的6种方法 制定新年决心是容易的部分。坚持下去更难。每年，人们都会使用搜索来获取新的目标创意，并弄清楚如何真正坚持下去。美国的新年决心搜索量在十二月的最后一周达到顶峰……并在一月的第二周开始下降。",
+      "summary": "用搜索坚持你的2027年新年决心的6种方法 制定新年决心是容易的部分。坚持下去更难。每年，人们都会使用搜索来获取新目标的灵感，并弄清楚如何真正实现它们。美国的新年决心搜索量在12月的最后一周达到顶峰……并在1月的第二周开始下降。",
       "score": 10,
       "original_title": "6 ways to stick to your 2027 resolutions with Search",
       "translated": true,
@@ -451,34 +425,16 @@
     "policy_news": [],
     "industry_news": [
       {
-        "title": "晓数点丨券商1月金股出炉，涉及消费、半导体等领域",
-        "link": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcnym5444636.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "大摩最新预测：2027年全球AI领域芯片融资规模将突破3500亿美元 同比暴涨135%",
-        "link": "https://finance.sina.com.cn/stock/bxjj/2027-01-01/doc-inkhchsi9921044.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "速览！新能源车企2026年成绩单出炉",
-        "link": "https://finance.sina.com.cn/stock/auto/2027-01-01/doc-inkhchsh4286092.shtml",
-        "level": "中",
-        "tag": "行业"
-      },
-      {
-        "title": "韩国五大金融集团负责人：预计2027年半导体行业上行周期将持续",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhchsn0459500.shtml",
+        "title": "新能源车企，年度成绩单揭晓",
+        "link": "https://finance.sina.com.cn/wm/2027-01-02/doc-inkhfrxf9178893.shtml",
         "level": "中",
         "tag": "行业"
       }
     ],
     "market_news": [
       {
-        "title": "2026年A股收官：40股翻倍，九州一轨成“涨幅王”，贵州茅台仍是唯一千元股",
-        "link": "https://finance.sina.com.cn/stock/relnews/cn/2027-01-01/doc-inkhchsi9924658.shtml",
+        "title": "分析师：亚洲股市将承压，美元或因伊朗局势走强",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhfmrp4918894.shtml",
         "level": "中",
         "tag": "股市"
       }
@@ -489,18 +445,18 @@
     "bias": "偏多",
     "volume_note": "量能：两市合计约 13094 亿元（接口口径），成交偏活跃",
     "sector_note": "行业分化：偏强 综合电力设备商、综合电力设备商、电子信息；偏弱 金融行业",
-    "tip": "成交量放大+上涨，比缩量上涨更有参考价值",
+    "tip": "板块轮动是常态，不要追高换仓",
     "errors": []
   },
   "learning": {
-    "title": "PB（市净率）",
-    "body": "PB = 股价 ÷ 每股净资产。工行常长期低于1，意思是市价比账面净资产还低——不等于一定便宜，但银行股里 PB 往往比 PE 更常用。",
+    "title": "股息率",
+    "body": "股息率 = 每股分红 ÷ 股价。偏防守时，高于约4%常被看作有一定现金回报缓冲。神华、工行的观察重点之一就是分红是否稳定。",
     "section": "📚 今日学习点"
   },
   "humor": {
     "title": "😄【郭式一乐】",
-    "topic": "视频监控方案",
-    "text": "今儿聊【视频监控方案】。甲方要“全覆盖、全天候、全智能”，就差没要求镜头会做饭了。你算带宽算到小数点后两位，人家一句“再加个AI”，公式当场失业。专线按80%负载留余量，余量留给谁呢？留给临时加的点位和临时加的领导。社会经验：参数写得越满，变更写得越勤。"
+    "topic": "定额套用",
+    "text": "今儿聊【定额套用】。451跟陕西安装定额放一块，像俩表亲开会：看着都姓定，细问各算各的。你刚把边界理清，人家说“这块能不能合并”——合并的是定额，分裂的是头发。社会经验：重复计取这事，定额怕，审计更怕，最怕的是你自己半夜突然想起来。"
   },
   "disclaimer": "⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。",
   "errors": [

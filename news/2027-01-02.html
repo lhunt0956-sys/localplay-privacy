@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hunt 每日简报</title>
+  <style>
+    :root {
+      --ink: #1a1f2e;
+      --muted: #5c6578;
+      --paper: #f6f3ec;
+      --panel: rgba(255,255,255,0.78);
+      --accent: #0e7c66;
+      --line: rgba(26,31,46,0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #d7efe8 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #f2e6c9 0%, transparent 50%),
+        linear-gradient(180deg, #eef2f0 0%, var(--paper) 40%, #ebe6dc 100%);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    header {
+      margin-bottom: 36px;
+      animation: rise 0.7s ease both;
+    }
+    .brand {
+      font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin: 0 0 10px;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 36em;
+    }
+    .cat {
+      background: var(--panel);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      animation: rise 0.8s ease both;
+    }
+    .humor, .learning, .market {
+      border-color: rgba(14,124,102,0.25);
+      background: linear-gradient(180deg, rgba(14,124,102,0.08), var(--panel));
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    li:first-child { border-top: 0; padding-top: 0; }
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      line-height: 1.45;
+    }
+    a:hover { color: var(--accent); }
+    .meta {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .sum {
+      margin: 10px 0 0;
+      color: #3d4556;
+      font-size: 0.95rem;
+      line-height: 1.75;
+      white-space: normal;
+    }
+    .disclaimer {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.6;
+    }
+    .errors {
+      margin-top: 24px;
+      color: #8a5a00;
+      font-size: 0.9rem;
+    }
+    .empty { color: var(--muted); }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: none; }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="brand">Hunt 每日简报</p>
+      <p class="sub">stock-learning · 通信安防 · ChatGPT/Claude · 健康 · 2027年01月02日 13:38 · 共 18 条</p>
+    </header>
+    <section class="cat market"><h2>📈 A股晨间雷达</h2><p class='sum'><strong>结论：</strong>今日整体倾向 偏多；量能：两市合计约 13094 亿元（接口口径），成交偏活跃；行业分化：偏强 综合电力设备商、综合电力设备商、电子信息；偏弱 金融行业</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 指数</h3><ul><li><strong>上证指数</strong> 3610.97 <span style='color:#0e7c66'>+0.76%</span> · 约6041亿</li><li><strong>深证成指</strong> 10497.77 <span style='color:#0e7c66'>+1.68%</span> · 约7053亿</li><li><strong>创业板指</strong> 2227.20 <span style='color:#0e7c66'>+1.45%</span> · 约1204亿</li><li><strong>沪深300</strong> 3985.80 <span style='color:#0e7c66'>+0.89%</span> · 约3848亿</li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 你关注的板块</h3><ul><li><strong>电力/公用 · 综合电力设备商</strong> <span style='color:#0e7c66'>+4.34%</span> · 净流入约2.19亿<div class='meta'>对应长江电力，关注来水与股息稳定性</div></li><li><strong>新能源/光伏 · 综合电力设备商</strong> <span style='color:#0e7c66'>+4.34%</span> · 净流入约2.19亿<div class='meta'>对应新能源ETF，波动大，只作卫星仓观察</div></li><li><strong>半导体/电子 · 电子信息</strong> <span style='color:#0e7c66'>+4.12%</span><div class='meta'>对应半导体ETF，关注景气与政策</div></li><li><strong>半导体/电子 · 数字芯片设计</strong> <span style='color:#0e7c66'>+3.67%</span> · 净流入约12.96亿<div class='meta'>对应半导体ETF，关注景气与政策</div></li><li><strong>金融/银行 · 金融信息服务</strong> <span style='color:#0e7c66'>+3.46%</span> · 净流入约0.21亿<div class='meta'>对应工商银行，关注净息差与分红</div></li><li><strong>新能源/光伏 · 风电零部件</strong> <span style='color:#0e7c66'>+2.77%</span> · 净流入约1.48亿<div class='meta'>对应新能源ETF，波动大，只作卫星仓观察</div></li><li><strong>石油 · 石油行业</strong> <span style='color:#0e7c66'>+1.33%</span><div class='meta'>能源价格联动，影响通胀与高股息板块风险偏好</div></li><li><strong>煤炭 · 煤炭行业</strong> <span style='color:#0e7c66'>+1.02%</span><div class='meta'>对应中国神华，关注煤价与高股息逻辑</div></li><li><strong>电力/公用 · 电力行业</strong> <span style='color:#0e7c66'>+0.86%</span><div class='meta'>对应长江电力，关注来水与股息稳定性</div></li><li><strong>金融/银行 · 金融行业</strong> <span style='color:#b42318'>-0.17%</span><div class='meta'>对应工商银行，关注净息差与分红</div></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>持仓快照</h3><ul><li><strong>中国神华</strong>（601088） 现价 52.490 · 盈亏 <span style='color:#0e7c66'>+2076.36（+65.45%）</span> · 仓位约 45.2%</li><li><strong>长江电力</strong>（600900） 现价 31.170 · 盈亏 <span style='color:#0e7c66'>+420.59（+15.60%）</span> · 仓位约 26.9%</li><li><strong>工商银行</strong>（601398） 现价 8.900 · 盈亏 <span style='color:#0e7c66'>+792.48（+42.21%）</span> · 仓位约 23.0%</li><li><strong>半导体ETF</strong>（159995） 现价 0.795 · 盈亏 <span style='color:#b42318'>-159.00（-50.00%）</span> · 仓位约 1.4%</li><li><strong>300ETF</strong>（510300） 现价 4.067 · 盈亏 <span style='color:#b42318'>-90.30（-18.17%）</span> · 仓位约 3.5%</li><li>新能源ETF博时（516580）：暂无报价</li></ul><p class='sum'>持仓合计约 11601.70 元，浮动盈亏约 +3040.13 元。</p><h3 style='margin:14px 0 8px;font-size:0.95rem'>政策面 · 值得关注</h3><ul><li>今日暂无高相关条目</li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>行业面 · 相关资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/wm/2027-01-02/doc-inkhfrxf9178893.shtml' target='_blank' rel='noopener'>新能源车企，年度成绩单揭晓</a></li></ul><h3 style='margin:14px 0 8px;font-size:0.95rem'>股市面 · 市场资讯</h3><ul><li>【中】<a href='https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhfmrp4918894.shtml' target='_blank' rel='noopener'>分析师：亚洲股市将承压，美元或因伊朗局势走强</a></li></ul><p class='sum'>新手提醒：板块轮动是常态，不要追高换仓</p></section>
+    
+    <section class="cat"><h2>A股与宏观</h2><ul><li><a href="https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html" target="_blank" rel="noopener">FAA与人工智能公司Air Space Intelligence达成潜在股权交易</a><div class="meta">CNBC · 01-01 05:18</div><p class="sum">根据周四发布的一份新闻稿，联邦航空管理局与人工智能公司空域智能达成了一项协议，该协议赋予联邦机构购买该公司股票的权利。FAA表示，该交易不会对美国纳税人产生前期成本，但会让他们“有机会从该机构在这一新技术上的投资中受益。”</p></li></ul></section><section class="cat"><h2>能源与电力</h2><ul><li><a href="https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html" target="_blank" rel="noopener">古巴的关键矿产在美国打击后受到审查</a><div class="meta">OilPrice · 01-02 07:00</div><p class="sum">对古巴的打击使古巴与中国在关键矿产和能源方面的贸易成为关注焦点，分析人士质疑古巴的钴和镍矿床是否可能在特朗普政府决定攻击哈瓦那的海军造船厂和军事设施中起了作用。美国总统唐纳德·特朗普在周一的打击行动后表示，他希望看到“理想情况下，一个自由的古巴，这就是这一切的核心。”</p></li><li><a href="https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html" target="_blank" rel="noopener">民主党人准备挑战特朗普对美国外交政策的控制</a><div class="meta">OilPrice · 01-02 06:00</div><p class="sum">当第120届美国国会于1月3日宣誓就职时，民主党将掌控两院，他们在众议院的多数席位是几十年来最多的，参议院的多数席位是自2009年以来最多的，这将在华盛顿日益激烈的关于唐纳德·特朗普总统外交和防务政策的辩论中开启一个新的战线。</p></li><li><a href="https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html" target="_blank" rel="noopener">墨西哥在多年石油和天然气主导之后押注数十亿美元于可再生能源</a><div class="meta">OilPrice · 01-02 02:00</div><p class="sum">墨西哥正在走上扩大可再生能源容量的正轨，但在过去几年主要专注于石油和天然气开发之后，这个拉丁美洲国家现在在清洁能源方面正努力追赶其他几个国家。然而，最近的政策变化和重新投资可能有助于加速这一转型，前提是电网基础设施和监管确定性能够跟上增长的步伐...</p></li></ul></section><section class="cat"><h2>通信与安防</h2><ul><li><a href="https://www.ithome.com/1/050/884.htm" target="_blank" rel="noopener">小程序购物“维权难”？三部门印发合规经营指引，要求平台设置便捷投诉渠道</a><div class="meta">IT之家·通信安防 · 01-02 10:48</div><p class="sum">IT之家 1 月 2 日消息，今天（2 日）上午，据央视新闻报道，市场监管总局、税务总局、国家网信办联合印发 《网络交易小程序平台合规经营指引》 （以下简称《指引》）， 为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。《指引》根据《中华人民共和国电子商务法》《中华人民共和国消费者权益保护法》《网络交易监督管理办法》《网络交易平台规则监督管理办法》等有关规定，对网络交易小程序平台经营者提出具体合规要求，指导平台建立健全管理制度，落实主体责任，维护网络交易市场秩序。一是落实小程序平台资质信息审核责任，要求小程序平台经营者 对进入平台的网络交易小程序经营者真实信息进行审核 ，并 至少每六个月 更新核验，对于未依法取得行政许可的经营活动，平台不得为其提供相应服务；二是推动建立小程序平台检查监控制度，特别是对于 经营类目风险较高、信用状况较差 的网络交易小程序经营者，引导小程序平台 提高其检查监控比例或频次 ，加大风险防控力度，以保障交易安全；</p></li><li><a href="https://www.ithome.com/1/050/938.htm" target="_blank" rel="noopener">艾利和推出 AK HC5 便携 USB-C 解码小尾巴：搭 AK4499EX DAC，3399 元</a><div class="meta">IT之家·通信安防 · 01-02 13:08</div><p class="sum">IT之家 1 月 2 日消息，艾利和现已在京东上架 AK HC5 便携式 USB-C 解码小尾巴，其支持 UAC 2.0 传输协议，配备 AK4499EX DAC， 定价为 3399 元 。京东 艾利和 AK HC5 解码耳放小尾巴 3399 元 直达链接 AK HC5 采用铝制机身，提机身尺寸为 32 x 64.3 x 16mm，重量约为 46g。机身正面配备一块 1.62 英寸 OLED 显示屏，可直观显示当前音量、采样率及功能设置信息；产品侧面设有滚轮式 150 级音量旋钮与实体按键，配备 3.5mm 非平衡与 4.4mm 平衡（仅支持 5 极）双耳机输出接口。规格方面，AK HC5 搭载 AKM AK4191EQ 数字处理器与 AK4499EX DAC 芯片，解码码率支持最高 PCM 768kHz（32bit）以及原生 DSD512（22.</p></li><li><a href="https://www.ithome.com/1/050/935.htm" target="_blank" rel="noopener">砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意</a><div class="meta">IT之家·通信安防 · 01-02 12:40</div><p class="sum">IT之家 1 月 2 日消息，据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至 对外提供 AI 模型和算力服务 。▲ 图源阿达尼集团官网 当地时间 1 月 1 日，阿达尼在 X 平台透露，另外四大布局方向分别是 可再生能源与电池储能、核电、铝业和飞机制造 。阿达尼集团此前承诺斥资 1,000 亿美元 （IT之家注：现汇率约合 6,679.5 亿元人民币） ，到 2035 年建成 总容量达 5GW 的绿电数据中心 。对于身为亚洲第二大富豪、印度首富的阿达尼而言，进军 AI 服务领域也符合他 走出传统基建领域、推动集团业务多元化 的构想。随着在美国的法律纠纷得到解决，集团海外融资更加便利，扩张计划也随之提速。</p></li></ul></section><section class="cat"><h2>头部AI动态</h2><ul><li><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic / Claude：Anthropic 和 OpenAI 关于最近加密技术进展的联合声明</a><div class="meta">Anthropic / Claude · 01-02 13:38</div><p class="sum">在过去几个月里，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术存在弱点。这些弱点存在于基础数学中，并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。</p></li><li><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener">专用的双子座密码分析保护</a><div class="meta">Google DeepMind · 12-27 22:50</div><p class="sum">专门的密码分析保护用于双子座，防止双子座被用于破解广泛使用的加密方案。现代密码学支撑着互联网的安全，保护从私人通信和金融系统到软件更新与云基础设施的一切。</p></li><li><a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">Anthropic / Claude：公告</a><div class="meta">Anthropic / Claude · 01-02 13:38</div><p class="sum">公告 - 2026年12月21日 介绍 Claude Opus 5.6 和 Claude Sonnet 5.6 更智能的编码、分析和视觉工作模型。Claude Opus 5.6 为复杂编码、知识工作和交互式作品带来新的深度，而 Claude Sonnet 5.6 则为日常报告、评审和漏洞修复提供更高质量。 - 2026年12月17日 介绍 Claude Conjectures 我们的科学家一直在与 C...</p></li><li><a href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank" rel="noopener">Anthropic表示其“无意中”将聊天和位置信息发送给第三方</a><div class="meta">The Verge AI · 01-02 00:56</div><p class="sum">Anthropic表示，它在超过两年的时间里“无意中”将Claude聊天标题和位置信息发送给第三方欺诈防范平台Sift。在周五的一次更新中，Anthropic写道，“Sift并不需要所有这些数据，我们不应该发送这些数据，”此前Axios和Business Insider报道称。Sift的网站显示，它</p></li><li><a href="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/" target="_blank" rel="noopener">如何让 Google 文档中的 AI 弹出窗口消失</a><div class="meta">TechCrunch AI · 12-30 23:27</div><p class="sum">这事发生在我身上：我打开一个 Google 文档准备写一篇文章，结果立刻弹出一个文本框，邀请我“使用 Gemini 写作”。我寻找某个按钮想要把这显眼的 AI 界面关掉，但找不到。这让我很生气。现在，我不是在写我本应该写的文章，而是在写如何把 AI 弹窗从你的 Google 文档屏幕上去掉。</p></li></ul></section><section class="cat"><h2>AI与科技</h2><ul><li><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/" target="_blank" rel="noopener">我们在2026年12月公布的最新人工智能新闻</a><div class="meta">Google AI Blog · 12-29 23:00</div><p class="sum">我们在2026年12月公布的最新人工智能新闻 在过去20多年里，我们一直在投资机器学习和人工智能的研究、工具和基础设施，以构建能让更多人日常生活更美好的产品。谷歌各团队正在探索在医疗、危机应对和教育等广泛领域释放人工智能益处的方法。为了让您了解我们的进展，我们正在定期进行汇报...</p></li><li><a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener">我们在2026年最大的60项公告</a><div class="meta">Google AI Blog · 12-29 23:00</div><p class="sum">2026 年我们的 60 个最大公告
+
+2026 年 1 月，Gmail 推出了新的 Gemini 功能。2026 年 12 月，发布了两款新的 Gemini 模型，Titanium 和 Helium。在这两个月之间的时间里，我们保持了步伐，不断推出新模型和硬件，以及我们各种产品的有用更新。为了回顾 Google 的 2026 年，我们按月份整理了 60 个最大公告。</p></li><li><a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/" target="_blank" rel="noopener">通过搜索坚持你的2027年决议的6种方法</a><div class="meta">Google AI Blog · 12-29 00:00</div><p class="sum">用搜索坚持你的2027年新年决心的6种方法 制定新年决心是容易的部分。坚持下去更难。每年，人们都会使用搜索来获取新目标的灵感，并弄清楚如何真正实现它们。美国的新年决心搜索量在12月的最后一周达到顶峰……并在1月的第二周开始下降。</p></li></ul></section><section class="cat"><h2>健康生活</h2><ul><li><a href="https://www.ithome.com/1/050/695.htm" target="_blank" rel="noopener">2026 年全年及 12 月汽车销量 / 交付汇总：比亚迪 460 万辆、上汽 451 万辆、吉利 312 万辆（实时更新）</a><div class="meta">IT之家·出行 · 01-01 09:32</div><p class="sum">IT之家 1 月 1 日消息，2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。比亚迪 ：2026 年全年销售 4605774 辆同比增长 0.073%，其中乘用车销售 4531885 辆，乘用车及皮卡海外销售 1852552 辆同比增长 76.上汽集团 ：2026 年全年销售整车 451.3 万辆，自主品牌销量占比超过七成，新能源车销量 221.9 万辆同比增长超 35%，海外市场销售 164.5 万辆同比增长超 53%。吉利汽车集团 ：2026 年全年累计销量 3120533 辆创历史新高，同比增长 3%；同期海外出口累计 1080242 辆，同比增长 157%；新能源累计销量 1959603 辆，同比增长 16%，两项均创历史新高。</p></li><li><a href="https://www.ithome.com/1/050/890.htm" target="_blank" rel="noopener">叫上 5 个好友一起闯罪城，《GTA: VCS》民间 PC 版迎来免费联机 MOD</a><div class="meta">IT之家·出行 · 01-02 11:26</div><p class="sum">IT之家 1 月 2 日消息，《GTA：罪恶都市传奇（VCS）》迎来全新玩家自制模组 VCS Multiplayer，支持 2 至 6 名玩家在 PC 上联机通关全部剧情 ，还带回了曾经由 PSP 独占的 10 种多人模式。该模组仅适用于 玩家自行移植的非官方 PC 版 ，首个版本也明确标注为测试版。《GTA：罪恶都市传奇》此前全平台均不支持多人合作游玩剧情，模组作者 Cavalier 推出的免费模组 VCS Multiplayer 填补了这一空白，最多可容纳 6 人在线游玩。IT之家附链接： https://github.com/Karimov-Akbar/vcs-multiplayer VCS Multiplayer 于去年 12 月 31 日登陆 GitHub，首发版本号为 0.0，适配玩家社区打造的《罪恶都市传奇 20 周年纪念版》，即 2006 年 PSP 原作的原生 PC 移植版。</p></li><li><a href="https://sspai.com/post/121517" target="_blank" rel="noopener">抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道</a><div class="meta">少数派 · 12-30 17:00</div><p class="sum">Matrix 首页推荐 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点，少数派仅对标题和排版略作修改。今年 10 月，潘玮在巴拿马拿下了 2026 年 WBC（世界咖啡师大赛）冠军，这是中国大陆选手有史以来的第一次。于是我把他的决赛实况、比赛记录，还有这几年其他世界冠军的做法翻了一遍，想着能否偷师几招、学以致用，但又不能成本太高、步骤太杂。毕竟，选手在台上绞尽脑汁，抠的是最后那零点几分；咱们在家没一帮评委要伺候，只挑便宜、顺手、普通厨房真用得上的就行，降本增效才是普通人喝咖啡的王道。上一篇《手冲咖啡进阶指北》抄的是冠军的注水参数，这篇抄点注水以外的小动作，手冲和意式咖啡机都能用。</p></li></ul></section>
+    <section class="cat learning"><h2>📚 今日学习点</h2><p class="sum"><strong>股息率</strong>：股息率 = 每股分红 ÷ 股价。偏防守时，高于约4%常被看作有一定现金回报缓冲。神华、工行的观察重点之一就是分红是否稳定。</p></section>
+    <section class="cat humor"><h2>😄【郭式一乐】</h2><p class="sum">今儿聊【定额套用】。451跟陕西安装定额放一块，像俩表亲开会：看着都姓定，细问各算各的。你刚把边界理清，人家说“这块能不能合并”——合并的是定额，分裂的是头发。社会经验：重复计取这事，定额怕，审计更怕，最怕的是你自己半夜突然想起来。</p></section>
+    <p class="disclaimer">⚡ 免责：以上内容仅供学习参考，不构成投资建议；投资有风险，决策需谨慎。</p>
+    <section class='errors'><h2>抓取提醒</h2><ul><li>36氪: 解析失败 (&lt;unknown&gt;:11:168: not well-formed (invalid token))</li><li>InfoQ 中文: 解析失败 (&lt;unknown&gt;:2:0: syntax error)</li></ul></section>
+    <footer>按 Hunt / stock-learning 过滤 · news-bot 自动生成</footer>
+  </div>
+</body>
+</html>
